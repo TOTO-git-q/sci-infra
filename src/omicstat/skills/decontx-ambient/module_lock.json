@@ -1,0 +1,33 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "decontx-ambient",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/decontx-ambient/scripts/run_decontx_ambient.R": "8ec18b18a031faf97d61b39f5df7ffb88607ba19d30514c6caa938a4399812c1",
+    "skills/decontx-ambient/scripts/calls_registry.json": "d82636cc17ad0743de24c13e276e407b579a133b5860c6fd484bcc591b029ca1",
+    "skills/decontx-ambient/tests/golden_manifest.csv": "161125fa5ea335f321924fa1475e7c7afa8f25517877550c860d12e7fd2163e7"
+  },
+  "doc_hashes": {
+    "skills/decontx-ambient/SKILL.md": "21782b33e4302b9b0a5505b4d36e1052ee1cff536066a6b1767686a025cf759d",
+    "skills/decontx-ambient/references/parameters.md": "a28c9b240c61ea72a03b0787853427a59c8fb402314791b4e3bf838c6afdd3d3",
+    "skills/decontx-ambient/tests/make_inputs.R": "b014a5d8bdc8522a1ec8f63f3a61f9a535ba0db419cf989c4021fc231a31cbea",
+    "skills/decontx-ambient/tests/run_smoke_test.R": "12f1d718638f5d3aa05b3868fca5cfbeb4ac2cf8a01fba992e80ac1c0b526067"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "celda": "1.28.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

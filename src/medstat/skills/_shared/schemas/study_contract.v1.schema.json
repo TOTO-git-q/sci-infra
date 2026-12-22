@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medstat.local/schemas/study_contract.v1.schema.json",
+  "title": "StudyContract v1",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "study_design",
+    "analysis_population",
+    "estimand",
+    "exposure_or_intervention",
+    "comparator",
+    "outcomes",
+    "covariates",
+    "missing_data",
+    "multiplicity",
+    "analysis_sets"
+  ],
+  "properties": {
+    "schema_version": {"const": "medstat.study-contract.v1"},
+    "study_design": {"$ref": "#/$defs/meaningfulString"},
+    "analysis_population": {"$ref": "#/$defs/nonemptyDescription"},
+    "estimand": {"$ref": "#/$defs/nonemptyDescription"},
+    "exposure_or_intervention": {"$ref": "#/$defs/nonemptyDescription"},
+    "comparator": {"$ref": "#/$defs/nonemptyDescription"},
+    "outcomes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/outcomeDescription"}
+    },
+    "covariates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/nonemptyDescription"}
+    },
+    "missing_data": {"$ref": "#/$defs/nonemptyDescription"},
+    "multiplicity": {"$ref": "#/$defs/nonemptyDescription"},
+    "analysis_sets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/nonemptyDescription"}
+    },
+    "semantic_declarations": {
+      "description": "Machine-checkable declarations required before a contract can support ready status. Legacy descriptive fields remain accepted but are not sufficient by themselves.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["study_design", "population", "estimand", "exposure", "comparator", "outcomes", "missing_data", "multiplicity"],
+      "properties": {
+        "study_design": {"type": "object", "additionalProperties": false, "required": ["design_type"], "properties": {"design_type": {"$ref": "#/$defs/meaningfulString"}}},
+        "population": {"type": "object", "additionalProperties": false, "required": ["definition"], "properties": {"definition": {"$ref": "#/$defs/meaningfulString"}}},
+        "estimand": {"type": "object", "additionalProperties": false, "required": ["measure", "target"], "properties": {"measure": {"$ref": "#/$defs/meaningfulString"}, "target": {"$ref": "#/$defs/meaningfulString"}}},
+        "exposure": {"type": "object", "additionalProperties": false, "required": ["variable_or_intervention"], "properties": {"variable_or_intervention": {"$ref": "#/$defs/meaningfulString"}}},
+        "comparator": {"type": "object", "additionalProperties": false, "required": ["definition"], "properties": {"definition": {"$ref": "#/$defs/meaningfulString"}}},
+        "outcomes": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["identity", "timing"], "properties": {"identity": {"$ref": "#/$defs/meaningfulString"}, "timing": {"$ref": "#/$defs/meaningfulString"}}}},
+        "missing_data": {"type": "object", "additionalProperties": false, "required": ["strategy"], "properties": {"strategy": {"$ref": "#/$defs/meaningfulString"}}},
+        "multiplicity": {"type": "object", "additionalProperties": false, "required": ["strategy"], "properties": {"strategy": {"$ref": "#/$defs/meaningfulString"}}}
+      }
+    }
+  },
+  "$defs": {
+    "nonemptyDescription": {
+      "oneOf": [
+        {"$ref": "#/$defs/meaningfulString"},
+        {"type": "object", "minProperties": 1, "propertyNames": {"pattern": "\\S"}, "additionalProperties": {"$ref": "#/$defs/meaningfulValue"}}
+      ]
+    },
+    "meaningfulString": {"type": "string", "pattern": "\\S"},
+    "meaningfulValue": {
+      "oneOf": [
+        {"$ref": "#/$defs/meaningfulString"},
+        {"type": "number"},
+        {"type": "object", "minProperties": 1, "propertyNames": {"pattern": "\\S"}, "additionalProperties": {"$ref": "#/$defs/meaningfulValue"}},
+        {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/meaningfulValue"}}
+      ]
+    },
+    "outcomeDescription": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "\\S"},
+      "additionalProperties": {"$ref": "#/$defs/meaningfulValue"},
+      "allOf": [
+        {"anyOf": [{"required": ["name"]}, {"required": ["definition"]}]},
+        {"anyOf": [{"required": ["timepoint"]}, {"required": ["time_horizon"]}]},
+        {"properties": {
+          "name": {"$ref": "#/$defs/nonemptyDescription"},
+          "definition": {"$ref": "#/$defs/nonemptyDescription"},
+          "timepoint": {"$ref": "#/$defs/nonemptyDescription"},
+          "time_horizon": {"$ref": "#/$defs/nonemptyDescription"}
+        }}
+      ]
+    }
+  }
+}

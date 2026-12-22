@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medstat.local/schemas/baseline_table.v1.schema.json",
+  "title": "Typed baseline-table v1 row (CSV NA converted to null)",
+  "type": "object",
+  "required": [
+    "variable",
+    "level",
+    "row_type",
+    "var_type",
+    "summary_stat",
+    "n_groups",
+    "test_name",
+    "test_r_call",
+    "p_value",
+    "p_adjusted",
+    "p_adj_method",
+    "smd",
+    "smd_type",
+    "missing_n",
+    "missing_pct",
+    "missing_pct_weighted",
+    "weighted",
+    "notes"
+  ],
+  "properties": {
+    "variable": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "level": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "row_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "var_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "summary_stat": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "n_groups": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "test_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "test_r_call": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "p_value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_adjusted": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_adj_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "smd": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "smd_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "missing_n": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "missing_pct": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "missing_pct_weighted": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "weighted": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "p_trend": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "trend_test": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "overall": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    }
+  },
+  "patternProperties": {
+    "^grp_.+$": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "dependentRequired": {
+    "p_trend": [
+      "trend_test"
+    ],
+    "trend_test": [
+      "p_trend"
+    ]
+  }
+}

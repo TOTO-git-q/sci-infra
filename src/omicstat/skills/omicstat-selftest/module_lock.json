@@ -1,0 +1,37 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "omicstat-selftest",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/omicstat-selftest/scripts/omicstat_selftest_core.R": "977fa5046198a316b3fb137667707c02026c80bb3468dc889af78f49a3711237",
+    "skills/omicstat-selftest/scripts/omicstat_selftest_qc.R": "1717568f833d156dc36cfb097d6a12f099f7046d6eebc2db19f239c480a1589a",
+    "skills/omicstat-selftest/scripts/omicstat_selftest_report.R": "b6c4e0b622a83f49b8e3116a03938553972fea0c4f58fecbc169dc49f4768787",
+    "skills/omicstat-selftest/scripts/run_omicstat_selftest.R": "58378424a2eac4ede331bf39e3d0f390f9779d6d4dba53ff959d108105c4d5e9",
+    "skills/omicstat-selftest/scripts/calls_registry.json": "834d07a731f797c0595716a7a48ea9c24920c3edcd9523e80802f3d44fe61593",
+    "skills/omicstat-selftest/tests/golden_manifest.csv": "9e1a708bf4b63a6a3944b9c242f2648b3754d081a5b92a901e5c1af5ef93f336"
+  },
+  "doc_hashes": {
+    "skills/omicstat-selftest/SKILL.md": "2c8c458a927e693f7fa2a1d75fc3b32bbc8f4b9fa091749791066a82a6b80a69",
+    "skills/omicstat-selftest/references/method-basis.md": "02ff0ea367622058b9b8c3e3e891275af023ca1b7f5df09196236342a5b0f5a5",
+    "skills/omicstat-selftest/references/parameters.md": "fbe28d094c4bd3e075f0e0989a351f317f4f600d2748bed6be5a9f2cf2950855",
+    "skills/omicstat-selftest/references/qc-rules.md": "3f3663aed61a99d20d75beeb0536e8b249890e55bdb0678d5791882492f926bc",
+    "skills/omicstat-selftest/references/reporting-templates.md": "2c05f5c7d4a6597640c91221965f7dfcc9c53a767741f2c6f02b2d695a980545",
+    "skills/omicstat-selftest/references/troubleshooting.md": "1ebacd9b6da0a620ac3510682282eaf1772ae154a5a16ae730d77ecefa781f7c",
+    "skills/omicstat-selftest/tests/run_smoke_test.R": "ed00a30fd1ab3552f4628d1fa2ce1200c7ec5378e29780e77ceecbe9d2e8d245"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {},
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

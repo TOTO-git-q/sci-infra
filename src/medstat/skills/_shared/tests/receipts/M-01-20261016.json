@@ -1,0 +1,1055 @@
+{
+  "work_package": "M-01",
+  "baseline_commit": "8af00bdbd4597986f58bac827cab5f5bde0a15bd",
+  "module_contracts": 34,
+  "python": {
+    "passed": 90,
+    "skipped": 6,
+    "subtests_passed": 49
+  },
+  "r_declaration_check": {
+    "passed": 34,
+    "failed": 0
+  },
+  "engine_sources_unchanged": 258,
+  "engine_source_sha256": [
+    {
+      "path": "skills/_shared/scripts/effect_table.R",
+      "sha256": "8c90d441ef9f526587913604be8a34e4579c2ed3bcc2cdcdd08c21776543fc3c"
+    },
+    {
+      "path": "skills/_shared/scripts/forest.R",
+      "sha256": "ca95b0b4933bb661f2e765dce90031de9e56679e86701ee5105333397b9a15ff"
+    },
+    {
+      "path": "skills/_shared/scripts/model_diagnostics.R",
+      "sha256": "f55e878f4fe87cd040fd765615c0ab05db7df4c25b99b1483f0561afd35a2915"
+    },
+    {
+      "path": "skills/_shared/scripts/render_docx.R",
+      "sha256": "85462a47952575c847db8e8823cb243c9ab0371d0129ffbd739f42627bdde4ab"
+    },
+    {
+      "path": "skills/_shared/scripts/render_md.R",
+      "sha256": "b282d6985469bcb804646b6d3e1a9903ef9ff6a5bce02dc096f2ad909bd2687d"
+    },
+    {
+      "path": "skills/_shared/scripts/report_engine.R",
+      "sha256": "3c4662e08297a62dc74815eba5298190b36e3257006a9f3a9cc55b8649cb0932"
+    },
+    {
+      "path": "skills/_shared/scripts/run_record.R",
+      "sha256": "2ec4936b7bc1284c73b0fb5d0c21f5458660fc1ccb96f0e30d30d909500bb72a"
+    },
+    {
+      "path": "skills/_shared/scripts/spec.R",
+      "sha256": "2864c16621a81a35cc53fc776b0355b17ee934c27459ed649f80e55414d73c12"
+    },
+    {
+      "path": "skills/_shared/scripts/survey_design.R",
+      "sha256": "e289f5169b97457bf76c851e4edabc4f2a8a5e9c36ad58c5739ef42b6790fe68"
+    },
+    {
+      "path": "skills/_shared/scripts/validate_effect_table_cli.R",
+      "sha256": "118b1c9ae6a63ecc15c3cf918d74879399fd93d79d4ed2fe60666507f54c2b2a"
+    },
+    {
+      "path": "skills/_shared/scripts/var_typing.R",
+      "sha256": "98bc07063c83ad45f8b980394536eaa475ec186052035ff6a2c67b3fe9f962cf"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a1_cycles.R",
+      "sha256": "d5b9a30e5f64bb505d79231eccf5a9474319d0ddc99bfc4b5969a7c543da5151"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a2_domain.R",
+      "sha256": "5ac94dfce9cd1484a8d124da7fa087c4e571ccf46b1eda3b5371fa6d955b23b5"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a3_audit.R",
+      "sha256": "57bbe1dc62c59eee35fa473ce2ae573bdd84d883ff10451b7af19e1468523e7a"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a4_mi_weights.R",
+      "sha256": "df9633514922ebd3ebf0a8cb3d756f93821954b6ea81fc4dfcb8a42908fc94b6"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a5_vartyping.R",
+      "sha256": "e3fe4dbec11eaee9d0e2e7e566946e1d539376005a8176cc12b514b8064a9225"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a6_misc.R",
+      "sha256": "ed879678fabf6fd9f8714c39be6aeeb0626db87061a48e7662e4de0b5da7a704"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a7_pooling.R",
+      "sha256": "8f7e6dd6f680f5a1d36ad3ad968dd3c7e02bf5ef0e4751271a9a2b677cb38f55"
+    },
+    {
+      "path": "skills/_shared/tests/_audit_evidence/a8_zeroweight.R",
+      "sha256": "c7ad5d166d7fc2f48bf95b9cff19d85016b8745b41d27e9ee0e2a09eae00a8fc"
+    },
+    {
+      "path": "skills/_shared/tests/test_effect_table.R",
+      "sha256": "86398f3d2f17f5174269e40df184f728397b6fcfd9a0e3dafb9af24f6788310a"
+    },
+    {
+      "path": "skills/_shared/tests/test_forest.R",
+      "sha256": "7bb45574f401a617bbc816a4822eba510b395eab2213ec74434f59a988cf23f9"
+    },
+    {
+      "path": "skills/_shared/tests/test_integration.R",
+      "sha256": "d256b579b93eee4944bc68300a57964126cf11bb7747fa33cad302babf240d7b"
+    },
+    {
+      "path": "skills/_shared/tests/test_primitives.R",
+      "sha256": "24e05946f0cd412c836d23082f2dd345e8a34a424c06ab559844c6cea5c94dc3"
+    },
+    {
+      "path": "skills/_shared/tests/test_render.R",
+      "sha256": "66eccb510de68ebc365ae11f2eb510f6a27aa3435732a55f7de31968cc32277b"
+    },
+    {
+      "path": "skills/_shared/tests/test_run_record.R",
+      "sha256": "ff87b53b1e4315feac82e0f70d6100308f1cd3b0bd71e4955dd9706db3b15625"
+    },
+    {
+      "path": "skills/_shared/tests/test_spec.R",
+      "sha256": "8038f2255271a2cbe52494d1ab7f521779860043916cd676df8120eefe699a3b"
+    },
+    {
+      "path": "skills/_shared/tests/test_survey_design.R",
+      "sha256": "bb542203c470682f674a11058cc90af4103255df44be0be247958c16569ac98e"
+    },
+    {
+      "path": "skills/_shared/tests/test_var_typing.R",
+      "sha256": "ac6561f7d01aa4770237cc56d5825bf29445f0d7b98aa42bcff27d75af8fc7b6"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_core.R",
+      "sha256": "6f73250bced29eefba47762cf71eb4cd66ce7d9bd58737ad7e7ce43b12e9296a"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_plot.R",
+      "sha256": "ef137eec45d64583e10b22b1de73c02a558bc939f1a27229de142df76f441fec"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_qc.R",
+      "sha256": "941b1758e9835902852f79e5f4d06613ae84304a0c388334a9a68baefd49f11e"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_report.R",
+      "sha256": "60e57f4b6f323321f9741026fbc4f7b816c53cb57d095a0573fac181256dd27e"
+    },
+    {
+      "path": "skills/agreement/scripts/run_agreement.R",
+      "sha256": "24fffe6befa695c1c1690eaac9b5a22d9e5ee8e20bdc2217bb53ae206f57594d"
+    },
+    {
+      "path": "skills/agreement/tests/run_smoke_test.R",
+      "sha256": "b434961cf421371dabb658d183166bc1e4b9e73d88bd5f6687ab0ad3a6291300"
+    },
+    {
+      "path": "skills/agreement/tests/verified/run_verified.R",
+      "sha256": "09a60531ca26aea8b71d37b4b974586eeeeab4d57297e1705160b1ea10adc8ff"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_core.R",
+      "sha256": "794635d02454a3ca9797ce0daa088a79e773eec99cbaae60624c618227351878"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_grouped.R",
+      "sha256": "0aa8b215bf0c05bec33c2e195e12d39d95070c8b083558b26ab92fb65b613c2f"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_qc.R",
+      "sha256": "4b34dc2fc6473378e81606c42e4dab0aafd7b232491005066c0bd26b6027003f"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_report.R",
+      "sha256": "279fc66acb414e0a5e98c0a9910f90b1b8154312c7c87a50bb13a6491a5d9b80"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/run_assoc.R",
+      "sha256": "0099b62fe05e7cbcc921bdefd6572456eb3ad6f50aa0bd526f2f86e177ea4fd7"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/run_smoke_test.R",
+      "sha256": "dceba1b8686e28aeba6b32a8baf387347ce8ec6cfbbb1f977edc878e24dad584"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/verified/run_verified.R",
+      "sha256": "b5a3c975b71233004a148dc8f8ea7cf03dbf82e5bedd304818afcedcca8335d4"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_paired.R",
+      "sha256": "5cc1df1e1e029ab846312ffffa61793f10249a1e22802c00cf5f05342fbac5ed"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_qc.R",
+      "sha256": "dc5a55360711357fef0b925a55df54da39665b97648803bff1e8b38856023e7f"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_table.R",
+      "sha256": "a534b8e64d06dcbeba22e95e5eb3e92007173c1b03e8f15d9db03b886e3378e6"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_trend.R",
+      "sha256": "eb3e6c12f945387fe53af511ee93578efed91da71ef6d0048bdd6ba16c218cde"
+    },
+    {
+      "path": "skills/baseline-table/scripts/run_table1.R",
+      "sha256": "3f8714c8cfb7c5da08aea575a4bd040a7e76cde65a292ad8527c88d6be5f9c9c"
+    },
+    {
+      "path": "skills/baseline-table/tests/run_smoke_test.R",
+      "sha256": "b7aae8ccb84b57b862a0777851efc580a57d6dd68868d1e7798bc29910098a7d"
+    },
+    {
+      "path": "skills/baseline-table/tests/verified/run_verified.R",
+      "sha256": "d32c02db1723f2763c09d94d6860ce046306868f43f89a565c7c8f9b580b1504"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_core.R",
+      "sha256": "21017e7da8488b9a31b8912568cb82df204a1b64f985ca7f5d2908562dd94189"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_qc.R",
+      "sha256": "1704ea64dfabaf03d52c200c16aa5bd59b4482522a86a4e5a78001c8ac645d30"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_report.R",
+      "sha256": "8b960ddbb82f5c9020d931b4d3e24aba4dbff1a1a844e5bb672792414352f419"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/run_mediation.R",
+      "sha256": "fc586697e9b054a6fe8b81fef6241fb2162769b637831d2d41945bb0e0e07ecd"
+    },
+    {
+      "path": "skills/causal-mediation/tests/run_smoke_test.R",
+      "sha256": "c07b5f058911dc9559b14732e63d69890ceec263c1038796981939ec19bc76cb"
+    },
+    {
+      "path": "skills/causal-mediation/tests/verified/run_verified.R",
+      "sha256": "da24f8c392582acc1618d2dccea6226046b78b8d1403e261cead4f7332faf6d9"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_core.R",
+      "sha256": "d27cb99ecfc90e71b305cb5eec93ce44505ed9a96dc4c26cf0304762ae9086f1"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_qc.R",
+      "sha256": "2c6f549426d0202bb67142c94a0647fbff32a373748a085c962ef5b930c03885"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_report.R",
+      "sha256": "0846e7ae46a57e09b958b8b5582517aa7161c564bdf7c0229fbde57a225d80fa"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_core.R",
+      "sha256": "5106178568d054066fdee3779dddf89a5d9287857fb8f90ba198a53561b648f5"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_report.R",
+      "sha256": "6201db8764552df56df8d0dbb334a1d3f0cfb7eb98e8f84477945afd449f450a"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_run.R",
+      "sha256": "d67af674942cbc0254158fcdaf5828134f6d4c9281b1aaeb4c54b5af9018c989"
+    },
+    {
+      "path": "skills/competing-risks/scripts/run_cmprsk.R",
+      "sha256": "2f6b9f93b90d987241108e7328164511ade85128b432a5e77d6937c5587ea8db"
+    },
+    {
+      "path": "skills/competing-risks/tests/run_smoke_test.R",
+      "sha256": "a27464c2b7955750eb48222cbc2c18d354802791f8db90707fb4b57f6c358e42"
+    },
+    {
+      "path": "skills/competing-risks/tests/verified/run_verified.R",
+      "sha256": "144aeacffc26cf2e132402e75b1e18f46a98f22f9928ced774a5b6c5119c4ea3"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_core.R",
+      "sha256": "08ab01c3df20f3e1ccf37c1cc44db4b7a560ee06238c489e4f03bbef470865ab"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_qc.R",
+      "sha256": "1423fdfc16a5a59367a6024ab9eba3c080c99ca251d40094d65dfab14318d97f"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_report.R",
+      "sha256": "cf6af83f44f2218264e9b039b86fcdaf9ea6f9d9ca2221b5958b21687ba840e5"
+    },
+    {
+      "path": "skills/corr-structure/scripts/run_corrstruct.R",
+      "sha256": "41771114bd9298c5eba45012931b38a4132aa98465fa33958edef2452f9c09e3"
+    },
+    {
+      "path": "skills/corr-structure/tests/run_smoke_test.R",
+      "sha256": "2fd9823517baa67008896b78ecdce9f786526b8171f45fe8c575521a24b0438a"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_core.R",
+      "sha256": "821680911f0ccea3da21f985edccd12c29ce6bf0b522b606818a5f3d9fe4c441"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_nested.R",
+      "sha256": "77b24b6118983d09cd04f2ec5ebc09b773286380e96ca3a44f54457eb9a5be8d"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_qc.R",
+      "sha256": "86fe6abc8c08a77ae0d4b03c53735d847df0ea6957a2e3eda08a9721e8fe04d7"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_report.R",
+      "sha256": "ba48faaf555735470edabc10d932338f5d4a8b7699eee43e3b61bff4fe994c01"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/run_cpm.R",
+      "sha256": "68b56769fac9f3b701ebfafcd56c3334e458e270e0d2817f1377a01cac91f067"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/run_smoke_test.R",
+      "sha256": "3c297d8d41a10450a69fafc23e7b6a4ec53386e161546dabc8f2b3b0925b241c"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/verified/run_verified.R",
+      "sha256": "da0dcefc43150739036ec41723000c975b4bf6acf332837eb1a22ecb1da3e32a"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/descdist_cli.R",
+      "sha256": "b098cac83431fe3f5b44e414848ada379ddb2d4c59cd33767eceec3629fe3393"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/descdist_core.R",
+      "sha256": "6921df86f86d4e22b145b29358bc72146da41edbf12a2d4c424acd048492d9fb"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/run_descdist.R",
+      "sha256": "241b57e0390765c93037d41c3cbcc7f98e4460bce1217b6006617486eb745fe1"
+    },
+    {
+      "path": "skills/descriptive-distribution/tests/run_tests.R",
+      "sha256": "4af4dddd684cc3a98330060b25f0b9086b7ee25493a98f2c134099002b727c81"
+    },
+    {
+      "path": "skills/descriptive-distribution/tests/test_harness.R",
+      "sha256": "b0212e576e2da2537d456215abc574d23368a77ddd364d27c3533cc4807243a3"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_core.R",
+      "sha256": "ccda977966f804f2e0cf9ab0425c0d3e913637d1bb0b4a7afa026b18f046635b"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_plot.R",
+      "sha256": "a69ca42308ec6ee5a3ec02b91ec0aeb06f298e7433aae9bc644ee28d4c4932fa"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_qc.R",
+      "sha256": "b941517f97cbb1f0bff8246188226e1311e6dd41d1e114b5469e884b18ab1ee5"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_report.R",
+      "sha256": "a148e76d7fae640822a55281fb8b84587cc6fed2fc383a967e74c7b4734a0910"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_spec.R",
+      "sha256": "0f8839bca57e98e8512bf5933cf88cba2583396b4f1b9ca80c9d878d4d918cbd"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/run_diagacc.R",
+      "sha256": "d90cd69dcfcb57645c10e588bea575068ef0cccb60566cb4f684201b8d720a1f"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/tests/run_smoke_test.R",
+      "sha256": "7ab4b5fe9e8fb8c9adfe95743719aa8e198c2491437f814a1b8ab19b2ca86a7f"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/tests/verified/run_verified.R",
+      "sha256": "9ad51192adcbb04418dc531bfbf982572d5e3a14c5ace910f635b229db529e92"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_core.R",
+      "sha256": "5a24ee5927bb66aed15c63cfae64ac604324f6911ea5a337173089bf06d51892"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_qc.R",
+      "sha256": "34255153e63e68ac112678a56563b4fff7840f8f8f6a66f7b1f206091ddd0001"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_report.R",
+      "sha256": "4399fe2dba71e00376f22360f8a434e572477bee55b86c05a96aa8a475e415f6"
+    },
+    {
+      "path": "skills/did-analysis/scripts/run_did.R",
+      "sha256": "7dbf9390b3813a614c104fb2991b2f01b581c2e96c324ad1a34b1c2fbcbefd09"
+    },
+    {
+      "path": "skills/did-analysis/tests/run_smoke_test.R",
+      "sha256": "968a88d45580fa1ac440d67c6e21a1158b7e0684bc02df4228f393f46561d361"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/drmeta_core.R",
+      "sha256": "9c7f814c43fa52898a2ceae07c5c3e91ae4ee9770d8641db5878f18d1e16a4fb"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/drmeta_report.R",
+      "sha256": "960c225b6061257b348a3dafb9a71592bae01c049ae3b4309c6ae93517c835fd"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/install_dependencies.R",
+      "sha256": "1dfffe4215a699c1df2702b06d4bbaa61693dcac5eb22de8d1262932f253b9fe"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/run_drmeta.R",
+      "sha256": "2579ed7449ae39170688c7c46480d1ac6b43190d4ae938756c73974b77e0497a"
+    },
+    {
+      "path": "skills/dose-response-meta/tests/run_smoke_test.R",
+      "sha256": "d4ab8d08b99d11aa716f64a317559be54f6f5498d2969f063bb83b28a1002837"
+    },
+    {
+      "path": "skills/dose-response-meta/tests/verified/run_verified.R",
+      "sha256": "ffaf29b9ceb1d2e9d048512d1ac005bc2c9d917351f69670c2905a0892c8828c"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_core.R",
+      "sha256": "92eeb91c88433feacef0c3e4bd0de557eeb0ab53e83b9bf4ccee658aaefc504e"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_qc.R",
+      "sha256": "1d7262143e944d6336f0312f85dcd63ee78f322cbdeb7a3d6bd44cdf077a3a75"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_report.R",
+      "sha256": "6b625f8e2703d24d64774a7aa918363ab3b9088a04c5b1566716f75d1806a743"
+    },
+    {
+      "path": "skills/dta-meta/scripts/run_dtameta.R",
+      "sha256": "2aef08041f2332a939d9b558e858cf887b47f009a788b3706c8646767f1c0d8b"
+    },
+    {
+      "path": "skills/dta-meta/tests/run_smoke_test.R",
+      "sha256": "1e0af0ec3db9109b4b5074c474ee6dc2fe20f66cf5f160f9ae1be6af3c4017b5"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_core.R",
+      "sha256": "eeb4a5f3278e19b37d8b12229453d21f2b2f58b3f9faeb9481e0bcf8fbaeae45"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_plot.R",
+      "sha256": "c051943fd86a6ad292db4d470a459332dac3eb1e2864503d58447cdc73e2a930"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_qc.R",
+      "sha256": "4f291e5f7419326b9ace63830c59d588af4e635746d20f3289cbf080433f4d71"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_render.R",
+      "sha256": "099ceb59dc2e78272035a5a575c4e0929368937ded1acef02cee9c17655c5ee6"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_report.R",
+      "sha256": "cf1f09ce54f54a1544b5f0c31374d8245fa64324ba56ecada01faefbb82f5a35"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/run_hce.R",
+      "sha256": "5a5279be9612c28ff54177111ad0d25867ceb7af13a3e0d94a82e6784cde3aa0"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/run_smoke_test.R",
+      "sha256": "64c724e9a32361aec3f582a14581e89370350ee6dea89c260c2fe7af3a03718a"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/verified/run_verified.R",
+      "sha256": "7d5a61f693b2a54b091e0799aa61254430f268ae47c94b4b4f61bf0579d14466"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_core.R",
+      "sha256": "20a55d00574332c89562652c1187e143151f06db28fb516e329e34343f69b71b"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_qc.R",
+      "sha256": "ba751b1595b85271d03291cda65c3580102f49842fc879b5bb89c7d410e686bc"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_report.R",
+      "sha256": "9642dbca646706d7c61d5ab3c8fafeddda8986a0d9d36d27c25f55d532c21927"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/run_interaction.R",
+      "sha256": "c89361b3622a3f4b2a79a8d4362cb5cc729fa1c45b415ce4994f087e0b554bfb"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/run_smoke_test.R",
+      "sha256": "cbcaa36f88a00c8ee5cfc3cb66d1a338c5c23969dcb58e40981ce0d1929823a8"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/test_ci_level.R",
+      "sha256": "75a3343d11b1422c8592d8e6cb9fa4fbedfc46ef33d48748843b9becdab05df7"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/test_scale_claim.R",
+      "sha256": "0b72ab848dab7612b5acaca8560f68a5d435f3b7c4b772200286f254b13a83a7"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/verified/run_verified.R",
+      "sha256": "604b31dacd1b7c6de962b052cb32b29be12dd0b8c0beb23a1ff09904e45d0aec"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_core.R",
+      "sha256": "3bde3d6a194aaf7ba8a6826257013993f4243e66059928c9d959cccc72c976b2"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_qc.R",
+      "sha256": "2b1a7e95e32ebd8d599beeb1c1f3c574133f3c06e094b12c1516431db779b57a"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_report.R",
+      "sha256": "cd1a0f4e04fd8fe9234266313cf14d36f03d18969b75444a99079e837eb97103"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/run_icsurv.R",
+      "sha256": "6d98a17538acbd48463c13d8cb09426d2768e12738ddca44b936cef23b839562"
+    },
+    {
+      "path": "skills/interval-censored-survival/tests/run_smoke_test.R",
+      "sha256": "0a588a32037163b60150db135fd676d670f34c30978dc40696f00f6adea7b7a0"
+    },
+    {
+      "path": "skills/its-analysis/scripts/install_dependencies.R",
+      "sha256": "a5502b51904ce4dd506cafe623db61fca34be0ce1ad96f9c1c286d8f05afc815"
+    },
+    {
+      "path": "skills/its-analysis/scripts/its_core.R",
+      "sha256": "0c1147483e58de0389e3acb7d73c3baddcf6507d5ec743e4d7a0bfed22816dd3"
+    },
+    {
+      "path": "skills/its-analysis/scripts/its_report.R",
+      "sha256": "f07731e56cfaca982391500519b153abac9bc1948be6efe0a1b0427bc492bcd4"
+    },
+    {
+      "path": "skills/its-analysis/scripts/run_its.R",
+      "sha256": "0eb693292ab45d056107734bfa91d54c65e65d797eaa2ec20b19f6c24a13a11e"
+    },
+    {
+      "path": "skills/its-analysis/tests/run_smoke_test.R",
+      "sha256": "a2be866a88e882b31744cb0b9eefc653bd1704db0b80b5d7c6653a032aa21754"
+    },
+    {
+      "path": "skills/its-analysis/tests/verified/run_verified.R",
+      "sha256": "8530fb5abdf8433f5e9a70b49eac42809be5581ff4c541fae539a5a390f75e5a"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_core.R",
+      "sha256": "2807215d3102df402e1fb77a64eebfb8c5bbdd83875d62fa67f045f4cba48021"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_qc.R",
+      "sha256": "33788ed6b084b9284c131c7f4b5d02894a55e323967653915bb2d1d8d146d117"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_report.R",
+      "sha256": "b2bd3826eaebf004380096e1102b1e2160a88182e650dda9d614b493a4364c5c"
+    },
+    {
+      "path": "skills/latent-class/scripts/run_lca.R",
+      "sha256": "ec3049d148ab30021c025f3c055fafd1b774f2ce662a5c55573f009cc75b233b"
+    },
+    {
+      "path": "skills/latent-class/tests/run_smoke_test.R",
+      "sha256": "b47fd95a961c8b08dce809cf59a79830570c25550b19409653ef6cf344a50033"
+    },
+    {
+      "path": "skills/latent-class/tests/verified/run_verified.R",
+      "sha256": "f56ebf59034a41b73e2722102e91dad75ac527bb48fecf74123df55293ce6389"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_core.R",
+      "sha256": "7d6b307976e04978bbd1ad6382add1aa14b35556c98aae052ffa00219d798a8a"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_glmm.R",
+      "sha256": "e1a4eeff18b4bf29d0ca29714f2214f81c42bc7ee208f035661419a74a1683c2"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_qc.R",
+      "sha256": "def104aaa19f658d0f8b19d7c0a5217545ea342be4bf08ec922accefe2de2aef"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_report.R",
+      "sha256": "ce8864484251d616ba4ded2093d964ecdb8a40a68f298b6c0364a9edc04dd814"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/run_longitudinal.R",
+      "sha256": "94ef2c43739e3f77e3317e3d643875c1db05bb3a5942d2a783c75b7a834c75a7"
+    },
+    {
+      "path": "skills/longitudinal-change/tests/run_smoke_test.R",
+      "sha256": "a13a90150ca95e247201e11e0d0150304048bb2cde93642ca034552ea353d01a"
+    },
+    {
+      "path": "skills/longitudinal-change/tests/verified/run_verified.R",
+      "sha256": "d507bf287f9e393e5bc986f9d1c7b84710ffe08f4f4c7c47e9f0a35a6908f5a9"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_core.R",
+      "sha256": "463e51c3cab6de910bd41f909f7560a0b53c08c17cc475f51bf23138041330e8"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_plots.R",
+      "sha256": "81ea3ee098725a1ce003fe03b49293294ea0cf5b9ab81ffb6605467928657793"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_report.R",
+      "sha256": "2701fa2aec7288a9114534c3df89247968aaa4a151a88268c7eb730e4354d5dc"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/run_mr.R",
+      "sha256": "97db76677486fbf3a4c78577731576d437eae96a08bb5f833324be03aa16dabb"
+    },
+    {
+      "path": "skills/mendelian-randomization/tests/run_smoke_test.R",
+      "sha256": "63226f654dd504c805288122bdd194bbcc8f7c537b2a25ff20a1a2ccf6a60da8"
+    },
+    {
+      "path": "skills/mendelian-randomization/tests/verified/run_verified.R",
+      "sha256": "2a9f3aa08b2848e412bb1961431059959524b2f12e286ab7e482c849d829f76e"
+    },
+    {
+      "path": "skills/meta-engine/scripts/meta_core.R",
+      "sha256": "aac366fd2d9a10c199debde0fd171711058c81a95b8a5a0e8a80f6ed28dbe031"
+    },
+    {
+      "path": "skills/meta-engine/scripts/meta_report.R",
+      "sha256": "bfa4bd68e2143e616b568a31a9f75312780b4135583ef5fcff8c4af74a4cd319"
+    },
+    {
+      "path": "skills/meta-engine/scripts/run_meta.R",
+      "sha256": "e483a3f2a2a1db27b3c06b7954b395d1737b0a0360b1b023eb0bf1291a8ead71"
+    },
+    {
+      "path": "skills/meta-engine/tests/run_smoke_test.R",
+      "sha256": "dc37a7d0301d87014ccdfcf91b61f8d11912cb23c49fe5ee164af072e7ef8511"
+    },
+    {
+      "path": "skills/meta-engine/tests/verified/run_verified.R",
+      "sha256": "68d1691ef50bcb6a870010b2d66d67a25cb608a6e0ebd6ef5c3d11cf67a85502"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_core.R",
+      "sha256": "c63e8afe7bb7e4ec34563eb545f5fa226aa08d01e083184477f408b9157fe606"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_qc.R",
+      "sha256": "f40ab2365b6d03463da3af1c2998075e7a8a15cda7d56ac881fdfff92ddb1b63"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_report.R",
+      "sha256": "73481efaa9ef817e0a31660ed4e00c696369b185821efe83963f8913ac6f6f57"
+    },
+    {
+      "path": "skills/missing-data/scripts/run_mi.R",
+      "sha256": "d3c58caa0f7895437322e0e90b663aba502fa576f3b793486d9bb0e27509ddba"
+    },
+    {
+      "path": "skills/missing-data/tests/run_smoke_test.R",
+      "sha256": "32d87b0c5fbd0a8d3c5e84f41825ddec062cab4d31f70e5045dde464617e88a2"
+    },
+    {
+      "path": "skills/missing-data/tests/verified/run_verified.R",
+      "sha256": "33cbf4a114db8d1c49e1482602ae6b025845d15c2e95f3dd0d6f677343d880e0"
+    },
+    {
+      "path": "skills/network-meta/scripts/install_dependencies.R",
+      "sha256": "c7c8e3cbde6defe909d2207001a21a250cb2cb5bfc021a2e009f04fb91b6afd0"
+    },
+    {
+      "path": "skills/network-meta/scripts/nma_core.R",
+      "sha256": "bd52d47afc3e483bb9ec2a81340d820a0217233d96ec4a829946359e9ebaab98"
+    },
+    {
+      "path": "skills/network-meta/scripts/nma_report.R",
+      "sha256": "fc31f77030e1c13e9df7ade28751a3561a25b62b38a2ff8c1bbb12074fd07873"
+    },
+    {
+      "path": "skills/network-meta/scripts/run_nma.R",
+      "sha256": "489bbd6922a1251b10e4f5bc544daad4cf53b40824dc5004ebf345059a4c5ebd"
+    },
+    {
+      "path": "skills/network-meta/tests/run_smoke_test.R",
+      "sha256": "59e90ea5ecfbc08d753d034266a047e2ecb288426e1f2ca1cda79b07c4efef7d"
+    },
+    {
+      "path": "skills/network-meta/tests/verified/run_verified.R",
+      "sha256": "2c0d2a211a3167f6bbf36475fc891cb5dc0a5377f5264f16776c4d9b79892411"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_core.R",
+      "sha256": "560c8444e325eb773ef19b6ab1d498f99710c46e359707124cfa526b91b61818"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_qc.R",
+      "sha256": "f36f5195fef68bc7908ca9e172ea473b5a048273eaaafe50d22792962ffb1eb2"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_report.R",
+      "sha256": "38492cf1804f6387ee25e7834b74e920f1eb512922a492aa527f204e5d5124f2"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/run_ordinal.R",
+      "sha256": "da13821fab4f2113a30cda16a268c5f3bd59e9a3cb936919418a7caf846392f9"
+    },
+    {
+      "path": "skills/ordinal-regression/tests/run_smoke_test.R",
+      "sha256": "2153f8042b5d5b6eb0ac68d5a91f01ec71dada28e21f53458427583d67b6f50e"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_core.R",
+      "sha256": "2c015d0ed71e9008cb62cbf47038dc1594cb12c0e71437f68996051c3bcc6e7b"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_qc.R",
+      "sha256": "7b0d374c2bef8153e4cfa0bc2440ab6a3b9ac546026f3ddde399927f89ebfc3b"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_report.R",
+      "sha256": "d4d00489180edc7a74fa1dc4882bf4673fcec3cea4c6e5f4f4267308dd5b81a0"
+    },
+    {
+      "path": "skills/propensity-score/scripts/run_ps.R",
+      "sha256": "68d86c01c292395c5f74f473d19643c71196af66e049d28f3a6b015b9363bd43"
+    },
+    {
+      "path": "skills/propensity-score/tests/run_smoke_test.R",
+      "sha256": "2d14af6e2667edcbced391199fabceafc0a03dd94eb202d1c075b75265634cbe"
+    },
+    {
+      "path": "skills/propensity-score/tests/verified/run_verified.R",
+      "sha256": "5626b053b2c48c58c1f42e19d66a03f595944e758c58efdb8074e47ed89aee23"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_core.R",
+      "sha256": "d402bb3038c5e432bbfc478b7f9bc23d3981eb7fb94915ad035fdaa1abeb44e3"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_qc.R",
+      "sha256": "f22cfee01b618ad4f860a141626459bbaea6a076d56af606f3b149f4c09a5695"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_report.R",
+      "sha256": "7c65dae0de726d73e508e85f71b87f7d8d93e48a17fd7ad0c4af34f7bedcbdc2"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/run_qreg.R",
+      "sha256": "02c01081bddda9817441995710fda2a2d5c793a5ce53ec5ffecfa77fb12dfd5b"
+    },
+    {
+      "path": "skills/quantile-regression/tests/run_smoke_test.R",
+      "sha256": "91987ac5c249fdfb663a7114b6dd7f572500a24a5e618cac2ef78b812cd445b2"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_core.R",
+      "sha256": "9cd979ebd255fcc24ac616a2c2dd241aa98e5ada45fe3abb1400e6ba16bb6fd9"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_report.R",
+      "sha256": "6a24afeefb7b60cb8710252806859daaf176d13c409d0e7457a744659de2b7b0"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_run.R",
+      "sha256": "74d2065f00fe6e2bdf758518029d93a0109c0f714dc0ddda6c80570e6b885645"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/install_dependencies.R",
+      "sha256": "a736ab1e98428b5ca674bbcbed83c4e4fe1e79380f5140d7f09944dfb85f2a4b"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_core.R",
+      "sha256": "74c59c0163139de11d787dbe1fede8e0180748d855e1c9fad7a7667920b27542"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_plot.R",
+      "sha256": "ee44282b782c3b1ad03eb4371f88f001b1dfaf0b99b999d3a75caf5426a37f31"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_qc.R",
+      "sha256": "568aeebef630accae53d85c3da082af53594bed410b24554e2037bded9d8dee4"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_report.R",
+      "sha256": "c020d5d304da65116f4d41c7a047a02f4d87e91d976fa17f099275f4c034b5cd"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/run_rcs.R",
+      "sha256": "95dfe32af6fbf9e9bca7045572eedf7ff4aade5730920d6d89137f257e24c0f0"
+    },
+    {
+      "path": "skills/rcs-analysis/tests/run_smoke_test.R",
+      "sha256": "e165b109fece9deaee42459b888b301c089b72a6ef531ff737e8c8c536a257d3"
+    },
+    {
+      "path": "skills/rcs-analysis/tests/verified/run_verified.R",
+      "sha256": "8c3b988cdd40e97979646a67d1b4f385bc73e8565fa76add4e5a524299e3f349"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_core.R",
+      "sha256": "a90dbeb9fbd3203da0eb448f226a2d6004505e377b73b6bfb4ba1b553af3ff29"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_qc.R",
+      "sha256": "c63edad7dde94a435768034de4e8b16aedc4043967bc84cf996a044ffc6a61d8"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_report.R",
+      "sha256": "896f51ecac6da9ff525f760d15d2ca784d1629d766094bacba1f0aba05723aee"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/run_recur.R",
+      "sha256": "af4960a9a201652454f6e04169ddc29b3ab41c67fe198fe2f5a55b0e2fa3fb1d"
+    },
+    {
+      "path": "skills/recurrent-events/tests/recur_testdata.R",
+      "sha256": "2a4897588b89aa4927ee937419991ba63fffbcc321b9090187377b573b86420e"
+    },
+    {
+      "path": "skills/recurrent-events/tests/run_smoke_test.R",
+      "sha256": "50431f941d9ad838a1a9f481319e8708836c9b70010f1ff9cad5b8c9c25684a1"
+    },
+    {
+      "path": "skills/recurrent-events/tests/verified/run_verified.R",
+      "sha256": "0ef570768a48403d143d9e0df93f4fabd5ad33e987345c7c1526f2b5111c87f3"
+    },
+    {
+      "path": "skills/sample-size/scripts/run_samplesize.R",
+      "sha256": "3e8a55b1f740b724f089682adb94768f563163b663139d724dfb5101a1f7a255"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_engines.R",
+      "sha256": "d4fb09eba35346047ce4f7a10e8f759a3c87e2b308088a3b37b56952cd1c98bc"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_engines_designs.R",
+      "sha256": "0e34f3dc456cc4920b415d950e014fce9c7f79cc418e3b0732706c31aaf66ff5"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_qc.R",
+      "sha256": "927b67fbf967b24dc68bfb8f487aacb0d2ac2451d18905b2dc7ef0f1b9c4a02d"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_report.R",
+      "sha256": "a57a06c4ccc0a675dc9e47a9205baf1bbf729f205d4fd31c33af383e935d0903"
+    },
+    {
+      "path": "skills/sample-size/tests/run_smoke_test.R",
+      "sha256": "2de0cc96f556d1e44a7ba050a81ed8218da52d0be89d6eca15fc38a31f945aaf"
+    },
+    {
+      "path": "skills/sample-size/tests/verified/run_verified.R",
+      "sha256": "796b5f06fa762745ca7df9eab4c4488ab0e7bc72d6e5b597dbf88f8d37acca4e"
+    },
+    {
+      "path": "skills/self-controlled/scripts/run_selfctrl.R",
+      "sha256": "2b0b51a19ca001c4b9bdbb98ec21aa2e0dd97359f553e8a80dbd45584081a759"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_core.R",
+      "sha256": "ef7bbb5f2abc92b2e6731b2b02a068ee00b47527d91b4be20419356972a330da"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_qc.R",
+      "sha256": "230e72d396a6946d32e69efd405577113c408c8700424076e1031ee2a947ce8a"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_report.R",
+      "sha256": "07bbbe04b88b09bddbc9eb1ffe1bcaf9442be5a3dd038d8f68b8f98d14b244bb"
+    },
+    {
+      "path": "skills/self-controlled/tests/run_smoke_test.R",
+      "sha256": "80d801cbd035606686419cc0ccda942afb87b92617a24de6b94529c44d8e6cd6"
+    },
+    {
+      "path": "skills/self-controlled/tests/selfctrl_testdata.R",
+      "sha256": "207387cf3859a8eab63f96cf603b024b6591a34660e88a7cad287593f6a46a78"
+    },
+    {
+      "path": "skills/self-controlled/tests/verified/run_verified.R",
+      "sha256": "a80324fb29195515241f10c0b4bf7c410262d72d902a7babc55a64e4f4d5df16"
+    },
+    {
+      "path": "skills/survey-design/scripts/install_dependencies.R",
+      "sha256": "ae3fe790b2efca0ac7736eb35f27e2862dcbf3512e7c432c75a67270c2d16bec"
+    },
+    {
+      "path": "skills/survey-design/scripts/run_survey_audit.R",
+      "sha256": "ff142ab7b48ff79a6fdc5b34fb87416f9799766f3fa66f4510e0c11fc33a5ce2"
+    },
+    {
+      "path": "skills/survey-design/scripts/survey_qc.R",
+      "sha256": "7edb27d24a68b8fd5b50ea957bfc22275c9ea77bd9ca84091799c7c478719a12"
+    },
+    {
+      "path": "skills/survey-design/scripts/survey_report.R",
+      "sha256": "5b5da0d5a194a9869c5366241b8531b2638ad9cc45b035dd828fca5fbe751436"
+    },
+    {
+      "path": "skills/survey-design/tests/run_smoke_test.R",
+      "sha256": "f9cd6d2ef493f9d707b187cbdf3514fbaa54b1a0c28678ef68b2bb187ad133db"
+    },
+    {
+      "path": "skills/survey-design/tests/verified/run_verified.R",
+      "sha256": "0baa3c8e6189dd4323540209564dbb32598aab8345e6150f4c8a75bdac894663"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/km_descriptive.R",
+      "sha256": "da4d1d6e07fc942097c803a13580b03a29089a744da0ed2e10c1d61411c60ea7"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_core.R",
+      "sha256": "7b9bc7db2e286f05a9e341712235adc4ea2784cea882d390064bcf52d9c2bc04"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_qc.R",
+      "sha256": "71bcc1b0c3a2ad178f0fdd8efe313d7a1b90361872370b3c50c66d3bc2969a3d"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_report.R",
+      "sha256": "aa3a08f34c6928fbc20a1a861003e0b712d5b161be4ae616a16cce651cf91758"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_core.R",
+      "sha256": "6b22aa61b45c3879e3873f2952eebc04e29e4953da3a05d43787101bf3a399ae"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_engine.R",
+      "sha256": "2516aece7406eea2f34bf6cca7863027aaeeb536576f51fb740c241cd91be2d6"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_report.R",
+      "sha256": "8dc6174a9737bdd43888c2456201e931e5bf3dcaf07e15de2c3effac1de6af55"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/run_nonph.R",
+      "sha256": "717c8a16313f184e868c8a411646ba3cba54afdbd20276c410622ee240a848e0"
+    },
+    {
+      "path": "skills/survival-nonph/tests/run_rp_smoke_test.R",
+      "sha256": "0800287f0d545ec63cae30f79d17c8430af777bf802fa43c17a2d422a4b54e4e"
+    },
+    {
+      "path": "skills/survival-nonph/tests/run_smoke_test.R",
+      "sha256": "521e97096b116da47ebd31bce480fc9a6fa1ee1dae0e6ed3972533fe60b2c3dc"
+    },
+    {
+      "path": "skills/survival-nonph/tests/verified/run_verified.R",
+      "sha256": "f93b0d40e3c3ceb5d26b4529adba46bf62963b089490e3ecc15f0915998e9e86"
+    },
+    {
+      "path": "skills/target-trial/scripts/run_targettrial.R",
+      "sha256": "12a7323efb1185b8d1e34d35c2cb313f3b261f56e0ed92ff0120cc4f77e0cff7"
+    },
+    {
+      "path": "skills/target-trial/scripts/run_tte.R",
+      "sha256": "6792f29882fbcc9af72dc44cee12316c771855fc114030fc486125a0b49dd675"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_core.R",
+      "sha256": "d8bc78b95efa9fd2044c1cbaca1e6e31dd88e16e8d01048c8e44d0e88938b20d"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_qc.R",
+      "sha256": "a23c7c24edb777e16c58eb2a5c3cf73139f92b5c50be682de5a5df830ab80572"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_report.R",
+      "sha256": "317bb3e6e64c8e434a6e2abebdcd0776041f45cc333a3bf39317ddf84746637b"
+    },
+    {
+      "path": "skills/target-trial/tests/run_smoke_test.R",
+      "sha256": "43bbf8b09b47403a60d8fdb1ca8d44feec157f0723ec40c7dd4c92f82ac8ac58"
+    },
+    {
+      "path": "skills/target-trial/tests/tte_testdata.R",
+      "sha256": "8f37600b841504c8e45f39eaf12860c4f1e2e5a3a4591e87a9e3b8ffa8db9c7a"
+    },
+    {
+      "path": "skills/target-trial/tests/verified/run_verified.R",
+      "sha256": "beccc6fb0b356c8ec22ffc5d1de05b8efe066f1336cedaa8cabfa7424486fb7e"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/run_tde.R",
+      "sha256": "33ef167c73c74ebce356ad07e7693eda3c64eae7cb86222ca3448546884f47ca"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/run_tdexp.R",
+      "sha256": "942238e3ea94e93ded0a61fa6d69156111795c195f60638a77bba2f1df5114c9"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_core.R",
+      "sha256": "16f4b55797e986647185c0604301e58b4f5da13635053579329f5bdfdbac91db"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_ms.R",
+      "sha256": "10626aefdd12c18234580ec9b1ff0fd3948ae0fab370535a4ccc2ddf09b8b14c"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_qc.R",
+      "sha256": "ec1cc2cbcab4c793752f1e9a4c1cb5292158191c1dabd5e01fd1f363f9c0f4ca"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_report.R",
+      "sha256": "89723647f3fc6ebb88858db5d54c1685d40519494599e1049f0dedaf5b76c25d"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/run_smoke_test.R",
+      "sha256": "566e7f5ac2be63890ba1b25502e47032f692fea4f1e2a71379691952622c73b8"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/tde_testdata.R",
+      "sha256": "7d560a83236d0badfcdfe9c886afa89f6c3ae1887e1a53d7b8546518adce61d2"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/verified/run_verified.R",
+      "sha256": "d1c49ba2c8cbf5748f92595ea26463a7fa899ca5395d9f1a98d4af540a483377"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/run_trend.R",
+      "sha256": "cefdda3ace91629de0580fc8ea4cd65f93ac7b41362a0deeda6eac9ced086e59"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_core.R",
+      "sha256": "3284eecadd4b17849603a13c088adbd67e93ffd9d565fed590a4cab50ecc2d75"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_plot.R",
+      "sha256": "ff6a6dea747a7908b099864ec07aa6d511c9ec6b47d333f32bc50db8eeedd39b"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_qc.R",
+      "sha256": "8e6a4ca8e259fcf9de5cd7c5765c10c7143c902c2cdbfdec18d35a2a5f5ad8ff"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_report.R",
+      "sha256": "fc770ee7de4d65b5324d2bd7a86533de72ab4bc5ab322d7d92611bef75ed32cd"
+    },
+    {
+      "path": "skills/trend-analysis/tests/run_smoke_test.R",
+      "sha256": "cf7547cba7d027a6963b20577248ee3dd9346ad374f0c0d21607a6069d06eb98"
+    },
+    {
+      "path": "skills/trend-analysis/tests/test_joinpoint_alpha.R",
+      "sha256": "542d6a7e0d357c1c2e649cf1928375c35e7fd57b17ee10a97c0c21b4eef9cb58"
+    },
+    {
+      "path": "skills/trend-analysis/tests/verified/run_verified.R",
+      "sha256": "e49c9e4780c4c074a5ad36986c608e00a41c1b98492addba7c205a8fa2a202bb"
+    }
+  ],
+  "real_smoke_gate": "pending isolated dependency bootstrap and successful inventory rerun; first environment failures are not acceptance passes",
+  "notes": [
+    "No existing R source, parser, output path, default, or statistical calculation changed.",
+    "Baseline table trend columns are optional together: actual runner only writes them when trend is requested.",
+    "case_flow actual stage name is exclusion, not exclude."
+  ]
+}

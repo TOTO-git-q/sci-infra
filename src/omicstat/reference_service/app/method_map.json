@@ -1,0 +1,309 @@
+{
+ "schema": "omicstat.method-map.v1",
+ "source_path": "skills/*/module.json; skills/omicstat/registry.json",
+ "source_sha256": "7225354d76d1630d015c4fa9511d9b39e685bfb2ede314cd2818b8ca91fb21dd",
+ "plan_sha256": "736ade745fe11f68445b43b02797c2f014845c640e7e9cbdc28def58338c989d",
+ "order_rule": "Accepted reference-enabled module.json records in reference.order; historical targets retain their order. Deployment must reconcile the stored method-map cursor.",
+ "modules": [
+  {
+   "module": "deseq2-wald",
+   "entry_script": "scripts/run_deseq2_wald.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "deseq2-qc",
+   "entry_script": "scripts/run_deseq2_qc.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "deseq2-lrt",
+   "entry_script": "scripts/run_deseq2_lrt.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "edger-qlf",
+   "entry_script": "scripts/run_edger_qlf.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "limma-voom",
+   "entry_script": "scripts/run_limma_voom.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "limma-array",
+   "entry_script": "scripts/run_limma_array.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "limma-dupcor",
+   "entry_script": "scripts/run_limma_dupcor.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "sva-batch",
+   "entry_script": "scripts/run_sva_batch.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "clusterprofiler-ora",
+   "entry_script": "scripts/run_clusterprofiler_ora.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "clusterprofiler-gsea",
+   "entry_script": "scripts/run_clusterprofiler_gsea.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "clusterprofiler-compare",
+   "entry_script": "scripts/run_clusterprofiler_compare.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "fgsea-prerank",
+   "entry_script": "scripts/run_fgsea_prerank.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "gsva-score",
+   "entry_script": "scripts/run_gsva_score.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "limma-camera",
+   "entry_script": "scripts/run_limma_camera.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "seurat-qc",
+   "entry_script": "scripts/run_seurat_qc.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "seurat-cluster",
+   "entry_script": "scripts/run_seurat_cluster.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "seurat-integrate",
+   "entry_script": "scripts/run_seurat_integrate.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "seurat-markers",
+   "entry_script": "scripts/run_seurat_markers.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "seurat-modulescore",
+   "entry_script": "scripts/run_seurat_modulescore.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scater-qc",
+   "entry_script": "scripts/run_scater_qc.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scran-cluster",
+   "entry_script": "scripts/run_scran_cluster.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "batchelor-integrate",
+   "entry_script": "scripts/run_batchelor_integrate.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scran-markers",
+   "entry_script": "scripts/run_scran_markers.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "aucell-score",
+   "entry_script": "scripts/run_aucell_score.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "singler-annotate",
+   "entry_script": "scripts/run_singler_annotate.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "muscat-pseudobulk",
+   "entry_script": "scripts/run_muscat_pseudobulk.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "speckle-propeller",
+   "entry_script": "scripts/run_speckle_propeller.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "cellchat-communication",
+   "entry_script": "scripts/run_cellchat_communication.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "monocle3-trajectory",
+   "entry_script": "scripts/run_monocle3_trajectory.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "slingshot-trajectory",
+   "entry_script": "scripts/run_slingshot_trajectory.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "wgcna-network",
+   "entry_script": "scripts/run_wgcna_network.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "maftools-landscape",
+   "entry_script": "scripts/run_maftools_landscape.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "immunedeconv-infiltration",
+   "entry_script": "scripts/run_immunedeconv_infiltration.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-qc",
+   "entry_script": "scripts/run_scanpy_qc.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-cluster",
+   "entry_script": "scripts/run_scanpy_cluster.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-markers",
+   "entry_script": "scripts/run_scanpy_markers.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scvi-integrate",
+   "entry_script": "scripts/run_scvi_integrate.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanvi-annotate",
+   "entry_script": "scripts/run_scanvi_annotate.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-annotate",
+   "entry_script": "scripts/run_scanpy_annotate.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-purity",
+   "entry_script": "scripts/run_scanpy_purity.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scanpy-ingest",
+   "entry_script": "scripts/run_scanpy_ingest.py",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "drc-dose",
+   "entry_script": "scripts/run_drc_dose.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "lme4-lmm",
+   "entry_script": "scripts/run_lme4_lmm.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "emmeans-contrast",
+   "entry_script": "scripts/run_emmeans_contrast.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "proda-diff",
+   "entry_script": "scripts/run_proda_diff.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "msstats-diff",
+   "entry_script": "scripts/run_msstats_diff.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "drc-calibrate",
+   "entry_script": "scripts/run_drc_calibrate.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "nlme-dose",
+   "entry_script": "scripts/run_nlme_dose.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "omicstat-groupcompare",
+   "entry_script": "scripts/run_omicstat_groupcompare.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "omicstat-ddct",
+   "entry_script": "scripts/run_omicstat_ddct.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "survival-expr",
+   "entry_script": "scripts/run_survival_expr.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "glmnet-coxsig",
+   "entry_script": "scripts/run_glmnet_coxsig.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "reactomepa-ora",
+   "entry_script": "scripts/run_reactomepa_ora.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "dropletutils-emptydrops",
+   "entry_script": "scripts/run_dropletutils_emptydrops.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "omicstat-samplesize",
+   "entry_script": "scripts/run_omicstat_samplesize.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "omicstat-agreement",
+   "entry_script": "scripts/run_omicstat_agreement.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "proc-roc",
+   "entry_script": "scripts/run_proc_roc.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "scdblfinder-doublets",
+   "entry_script": "scripts/run_scdblfinder_doublets.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "decontx-ambient",
+   "entry_script": "scripts/run_decontx_ambient.R",
+   "entry_status": "implemented_routed"
+  },
+  {
+   "module": "chipseeker-chromatin",
+   "entry_script": "scripts/run_chipseeker_chromatin.R",
+   "entry_status": "implemented_routed"
+  }
+ ]
+}

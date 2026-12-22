@@ -1,0 +1,13 @@
+case,argv,expected_code,stage
+same-contrast,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""ctrl"", ""--log2-transform"", ""no""]",OS_INVALID_PARAMETER,validate
+unknown-level,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""Z"", ""--log2-transform"", ""no""]",OS_INVALID_PARAMETER,validate
+missing-log2-declaration,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt""]",OS_MISSING_PARAMETER,parse
+linear-zero,"[""--matrix"", ""{fixtures}/m_zero.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""yes""]",OS_INVALID_INPUT,validate
+zero-flag-with-log2-input,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no"", ""--zero-as-missing""]",OS_CONFLICTING_PARAMETERS,validate
+three-groups,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples_three.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no""]",OS_INVALID_DESIGN,validate
+single-sample-group,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples_single.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no""]",OS_INVALID_DESIGN,validate
+sample-mismatch,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples_short.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no""]",OS_INVALID_DESIGN,validate
+negative-linear,"[""--matrix"", ""{fixtures}/m_negative.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""yes""]",OS_INVALID_INPUT,validate
+class-col-without-features,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no"", ""--class-col"", ""cls""]",OS_MISSING_PARAMETER,parse
+features-without-class-col,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no"", ""--features"", ""{fixtures}/features.csv""]",OS_MISSING_PARAMETER,validate
+unknown-flag,"[""--matrix"", ""{fixtures}/m_log2.csv"", ""--samples"", ""{fixtures}/samples.csv"", ""--reference"", ""ctrl"", ""--target"", ""trt"", ""--log2-transform"", ""no"", ""--bogus"", ""1""]",OS_UNKNOWN_FLAG,parse

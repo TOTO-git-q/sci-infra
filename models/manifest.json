@@ -1,0 +1,370 @@
+{
+  "e5": {
+    "repo": "Xenova/multilingual-e5-base",
+    "revision": "main",
+    "dir": "engram-embed",
+    "files": {
+      "config.json": {
+        "remote": "config.json",
+        "bytes": 686,
+        "sha256": "4c27930e59106027abab56f7531c1fa6b14bbf31e8229ec36d68affa4e869bcd"
+      },
+      "model.onnx": {
+        "remote": "onnx/model_int8.onnx",
+        "bytes": 278184162,
+        "sha256": "9ddfd8b45086dabc59a7e1bb00463225dace8954962418b240840f2153bc87da"
+      },
+      "tokenizer.json": {
+        "remote": "tokenizer.json",
+        "bytes": 17082660,
+        "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+      }
+    }
+  },
+  "bge": {
+    "repo": "onnx-community/bge-reranker-v2-m3-ONNX",
+    "revision": "6f5ff65298512715a1e669753bc754d2bc8f367b",
+    "dir": "bge-reranker-v2-m3-int8",
+    "files": {
+      "config.json": {
+        "remote": "config.json",
+        "bytes": 848,
+        "sha256": "122e922dcfed6503c8721e6fe1daf090340c3d95ca7f3aa3a72730b321a51cfd"
+      },
+      "model_int8.onnx": {
+        "remote": "onnx/model_int8.onnx",
+        "bytes": 570727094,
+        "sha256": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d"
+      },
+      "special_tokens_map.json": {
+        "remote": "special_tokens_map.json",
+        "bytes": 964,
+        "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+      },
+      "tokenizer.json": {
+        "remote": "tokenizer.json",
+        "bytes": 17082900,
+        "sha256": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3"
+      },
+      "tokenizer_config.json": {
+        "remote": "tokenizer_config.json",
+        "bytes": 1203,
+        "sha256": "b87c8703482b0300d3da30e201519aa641f6a450f5eb5bf1e624afbf70c74d80"
+      }
+    }
+  },
+  "harrier": {
+    "repo": "microsoft/harrier-oss-v1-0.6b",
+    "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+    "dir": "harrier-oss-v1-0.6b",
+    "files": {
+      "1_Pooling/config.json": {
+        "remote": "1_Pooling/config.json",
+        "bytes": 297,
+        "sha256": "7652a48b1c8ceb3f7d1c96e4b53d50b79231be6876f40e37534ecccdffbd5551"
+      },
+      "added_tokens.json": {
+        "remote": "added_tokens.json",
+        "bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      "config.json": {
+        "remote": "config.json",
+        "bytes": 1355,
+        "sha256": "eb15983a1c7f53ecf3d3f1880e676a56967650b0c3c4ed2387c3851133f2d7ef"
+      },
+      "config_sentence_transformers.json": {
+        "remote": "config_sentence_transformers.json",
+        "bytes": 351,
+        "sha256": "ad2096929147368b5d0ba5322ea394d50911be4d348091c9f3b0ad06c3763d91"
+      },
+      "merges.txt": {
+        "remote": "merges.txt",
+        "bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      "model.safetensors": {
+        "remote": "model.safetensors",
+        "bytes": 1192133232,
+        "sha256": "6bb124227f33c3dbf7fbbd38119b2afa8be959e93666d3c9be7142b66708b66c"
+      },
+      "modules.json": {
+        "remote": "modules.json",
+        "bytes": 349,
+        "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+      },
+      "special_tokens_map.json": {
+        "remote": "special_tokens_map.json",
+        "bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      "tokenizer.json": {
+        "remote": "tokenizer.json",
+        "bytes": 11423705,
+        "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+      },
+      "tokenizer_config.json": {
+        "remote": "tokenizer_config.json",
+        "bytes": 5404,
+        "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+      },
+      "vocab.json": {
+        "remote": "vocab.json",
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    }
+  },
+  "cellgemma": {
+    "repo": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "dir": "cellgemma-e4b",
+    "files": {
+      "config.json": {
+        "remote": "config.json",
+        "bytes": 2754,
+        "sha256": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d"
+      },
+      "controls_sample.json": {
+        "remote": "controls_sample.json",
+        "bytes": 65185883,
+        "sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935"
+      },
+      "decoders/dong/config.json": {
+        "remote": "decoders/dong/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/dong/mean_delta_global.json": {
+        "remote": "decoders/dong/mean_delta_global.json",
+        "bytes": 508433,
+        "sha256": "30efef85101d8ce40726e8e6b182bca07defb4be51e7c1307f810d0b0b65ebf6"
+      },
+      "decoders/dong/model.safetensors": {
+        "remote": "decoders/dong/model.safetensors",
+        "bytes": 12100,
+        "sha256": "40ea2ae7fd5a2598386fe935b124a4d0326098c98738c62978d5898bf5de81db"
+      },
+      "decoders/emeraldbay/config.json": {
+        "remote": "decoders/emeraldbay/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/emeraldbay/mean_delta_global.json": {
+        "remote": "decoders/emeraldbay/mean_delta_global.json",
+        "bytes": 679423,
+        "sha256": "2b596b3762d5b664cf5f09ed5160db4291642214f1e65a7a2ef2eee5e3e2f933"
+      },
+      "decoders/emeraldbay/model.safetensors": {
+        "remote": "decoders/emeraldbay/model.safetensors",
+        "bytes": 12100,
+        "sha256": "a0b673936327e943931473394024264aff1897c113602ed591d37bd54bd058a3"
+      },
+      "decoders/hepg2/config.json": {
+        "remote": "decoders/hepg2/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/hepg2/mean_delta_global.json": {
+        "remote": "decoders/hepg2/mean_delta_global.json",
+        "bytes": 583532,
+        "sha256": "79b681429218747d545b09438ca754dde8afe66d70272c8616f82180c2079b9b"
+      },
+      "decoders/hepg2/model.safetensors": {
+        "remote": "decoders/hepg2/model.safetensors",
+        "bytes": 12100,
+        "sha256": "7ff107be9436426fe3ccd0c30aa08a8964ae292b5043cb00d63ac17e8426a7ae"
+      },
+      "decoders/jurkat/config.json": {
+        "remote": "decoders/jurkat/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/jurkat/mean_delta_global.json": {
+        "remote": "decoders/jurkat/mean_delta_global.json",
+        "bytes": 590640,
+        "sha256": "d653af49ff015181720074078e2dfbb484a9ccf769ced2b5bdb87b8dfb2a8c58"
+      },
+      "decoders/jurkat/model.safetensors": {
+        "remote": "decoders/jurkat/model.safetensors",
+        "bytes": 12100,
+        "sha256": "864dcab3d313cba95322fcf98a1f3f08b1e661ffdb894a7770edfc2ec74034ae"
+      },
+      "decoders/k562/config.json": {
+        "remote": "decoders/k562/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/k562/mean_delta_global.json": {
+        "remote": "decoders/k562/mean_delta_global.json",
+        "bytes": 590062,
+        "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c"
+      },
+      "decoders/k562/model.safetensors": {
+        "remote": "decoders/k562/model.safetensors",
+        "bytes": 12100,
+        "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67"
+      },
+      "decoders/l1000/config.json": {
+        "remote": "decoders/l1000/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/l1000/mean_delta_global.json": {
+        "remote": "decoders/l1000/mean_delta_global.json",
+        "bytes": 381662,
+        "sha256": "90e681211e491c3c553d322cbb136256e0eb3bd02ffbce284ff0f2b96d02f2e9"
+      },
+      "decoders/l1000/model.safetensors": {
+        "remote": "decoders/l1000/model.safetensors",
+        "bytes": 12100,
+        "sha256": "994b4c6140f1e324636dfee0023c3025ae4508652c7a858e4791df81cf0e8043"
+      },
+      "decoders/norman/config.json": {
+        "remote": "decoders/norman/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/norman/mean_delta_global.json": {
+        "remote": "decoders/norman/mean_delta_global.json",
+        "bytes": 574197,
+        "sha256": "7b7ac298f9e4e506406a24a46ba4bb38b0e8fde2fa55b2cc8a352a8e8ff8a09b"
+      },
+      "decoders/norman/model.safetensors": {
+        "remote": "decoders/norman/model.safetensors",
+        "bytes": 12100,
+        "sha256": "62db24f80bdbce448273bd8d7bde81b95b4b26db0e37c8e40189379bb253146c"
+      },
+      "decoders/parse/config.json": {
+        "remote": "decoders/parse/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/parse/mean_delta_global.json": {
+        "remote": "decoders/parse/mean_delta_global.json",
+        "bytes": 623804,
+        "sha256": "343d7435e2d3321038b32306fa58706b748569c6f183a0833bd2db54823f7a5c"
+      },
+      "decoders/parse/model.safetensors": {
+        "remote": "decoders/parse/model.safetensors",
+        "bytes": 12100,
+        "sha256": "21a9658494ba5dc48093015bfd5d9c074d3f593dc20f2e4d4559370f8a27b038"
+      },
+      "decoders/rpe1/config.json": {
+        "remote": "decoders/rpe1/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/rpe1/mean_delta_global.json": {
+        "remote": "decoders/rpe1/mean_delta_global.json",
+        "bytes": 586577,
+        "sha256": "80e68a676f77a998e989ab1b822a4a807de0ef860c3bf2e48cf358470dfd7bc3"
+      },
+      "decoders/rpe1/model.safetensors": {
+        "remote": "decoders/rpe1/model.safetensors",
+        "bytes": 12100,
+        "sha256": "6c04c412989662fe90b385107e3dc8e949a7f21e42d9c7f8be5abb7d51686061"
+      },
+      "decoders/sciplex/config.json": {
+        "remote": "decoders/sciplex/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/sciplex/mean_delta_global.json": {
+        "remote": "decoders/sciplex/mean_delta_global.json",
+        "bytes": 639582,
+        "sha256": "12c158e588b806a16fa94e0075f5be751feb47ea06b09b149b634706ff3ead3a"
+      },
+      "decoders/sciplex/model.safetensors": {
+        "remote": "decoders/sciplex/model.safetensors",
+        "bytes": 12100,
+        "sha256": "ee744bc76720881152a96589cf89534bb09563c1ce48a9dc6b66e046dbf50397"
+      },
+      "decoders/tahoe/config.json": {
+        "remote": "decoders/tahoe/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/tahoe/mean_delta_global.json": {
+        "remote": "decoders/tahoe/mean_delta_global.json",
+        "bytes": 680602,
+        "sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407"
+      },
+      "decoders/tahoe/model.safetensors": {
+        "remote": "decoders/tahoe/model.safetensors",
+        "bytes": 12100,
+        "sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0"
+      },
+      "decoders/tisch/config.json": {
+        "remote": "decoders/tisch/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/tisch/mean_delta_global.json": {
+        "remote": "decoders/tisch/mean_delta_global.json",
+        "bytes": 633353,
+        "sha256": "e9aac7f0e14c3e412ec9f1533502fabbc4117d2cc91ea3df3eddd7d1f5fadf10"
+      },
+      "decoders/tisch/model.safetensors": {
+        "remote": "decoders/tisch/model.safetensors",
+        "bytes": 12100,
+        "sha256": "7a4424015b8121f428ba449e96d7f794dbc72f0499b848c67d25c76df7d4e3ae"
+      },
+      "decoders/vcc/config.json": {
+        "remote": "decoders/vcc/config.json",
+        "bytes": 68,
+        "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+      },
+      "decoders/vcc/mean_delta_global.json": {
+        "remote": "decoders/vcc/mean_delta_global.json",
+        "bytes": 617673,
+        "sha256": "60a249dce136279f255bbd0893ad2b22b3a5a08ad4ec6503e22d9287443dfa9b"
+      },
+      "decoders/vcc/model.safetensors": {
+        "remote": "decoders/vcc/model.safetensors",
+        "bytes": 12100,
+        "sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036"
+      },
+      "generation_config.json": {
+        "remote": "generation_config.json",
+        "bytes": 182,
+        "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072"
+      },
+      "kg_sentences.json": {
+        "remote": "kg_sentences.json",
+        "bytes": 30786275,
+        "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+      },
+      "model-00001-of-00003.safetensors": {
+        "remote": "model-00001-of-00003.safetensors",
+        "bytes": 4953075430,
+        "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9"
+      },
+      "model-00002-of-00003.safetensors": {
+        "remote": "model-00002-of-00003.safetensors",
+        "bytes": 6069289112,
+        "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088"
+      },
+      "model-00003-of-00003.safetensors": {
+        "remote": "model-00003-of-00003.safetensors",
+        "bytes": 4438775486,
+        "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37"
+      },
+      "model.safetensors.index.json": {
+        "remote": "model.safetensors.index.json",
+        "bytes": 55978,
+        "sha256": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769"
+      },
+      "tokenizer.json": {
+        "remote": "tokenizer.json",
+        "bytes": 40629537,
+        "sha256": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe"
+      },
+      "tokenizer_config.json": {
+        "remote": "tokenizer_config.json",
+        "bytes": 822,
+        "sha256": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42"
+      }
+    }
+  }
+}

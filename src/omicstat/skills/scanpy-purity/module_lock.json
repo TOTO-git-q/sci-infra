@@ -1,0 +1,75 @@
+{
+  "code_hashes": {
+    "skills/scanpy-purity/module.json": "584672ca6e940d025ff594a6252050c4993946385fc97545c1a79401f23bab5d",
+    "skills/scanpy-purity/scripts/calls_registry.json": "421fe6b7946c987b48150f29cbd362ed609c7042d9cddf4a0560340a0d280a5c",
+    "skills/scanpy-purity/scripts/run_scanpy_purity.py": "fb9162297a1401e0e3861246928219b23f9f25ebc1aece3cf3d5f824caa7d8c7",
+    "skills/scanpy-purity/scripts/scanpy_purity_core.py": "36f5f8acdd2ae8078a7332bee64c3c35ad28bbe87532d55a76efc739212d48a0",
+    "skills/scanpy-purity/scripts/scanpy_purity_qc.py": "b5cb2b19d4198c30782902c1c554cbae684068c13d306f3b4be28d141ea38383",
+    "skills/scanpy-purity/scripts/scanpy_purity_report.py": "f17ee1a28f9d4931efc86d2d052dd9580b3face179064defeec2770ebcc10523",
+    "skills/scanpy-purity/tests/golden_manifest.csv": "3450b27d2ba243548caf8f8e55b89b8ea18d90cbaf5409103e9515c47b0b183f"
+  },
+  "doc_hashes": {
+    "env/py/py-env.json": "2290f720fde7470d58b993032ebe33d54ee340efdbf0a6c9dea857d6cc54a020",
+    "env/py/uv.lock": "6bd74ac095704c5a54ccaccfd0ebcb413a9ca757cd8fcd1af7ed781cde1c91c3",
+    "env/py_lock.txt": "48b6fcfb434e78f1b61031661fd3f3c9968b26e352b6e591d66422743368a089",
+    "skills/_shared/py/tests/make_exec_visual_request.py": "514722e092730e3e05a8c051e0897889117b49495778edd1d987ca5befc46bf8",
+    "skills/_shared/py/tests/make_idmap_parity_fixture.py": "0871004ea73fba35857b26c0ad0dd67b6248706c1a39f837f4d3095756908393",
+    "skills/_shared/py/tests/make_render_fixture.py": "102944f76211c8cd58632e8ee55c7bc9e004a634670585e7b610e8b0c2a5641b",
+    "skills/_shared/py/tests/make_standardization_render_fixture.py": "04feca08b949d7e3764df78a09fc562829c41f101cf0d29d72869c53617446b8",
+    "skills/_shared/py/tests/s4_option_replay.py": "fe2aa19cb81a9fb8614c83b36b490a4df8a9560ff54bbb4b85313d36cb9bad16",
+    "skills/_shared/py/tests/sc_anchor.py": "b293440529c44956f6e034361e9711d8596bc5f1e3e97d2574a5229097e4fed1",
+    "skills/_shared/py/tests/sc_smoke_support.py": "12aeb5984ed4619db6eb1112c75822778259ab83bc034c59a618e68255b8d089",
+    "skills/_shared/py/tests/test_figure_semantics.py": "7621fc0d3154da2f00badb6e1d4e9e95da569321503107a1a75283bf878c7343",
+    "skills/_shared/py/tests/test_idmap.py": "25e79af340b6cccffadeda297800365525917227cc05114ea282e49a90e8a362",
+    "skills/_shared/py/tests/test_matrix_request.py": "b5f5a44a708720cee82a04f82e28199a14c461c1d332955d5afc6b65fe5139aa",
+    "skills/_shared/py/tests/test_ospy.py": "4312f390e59329aa54a4f77ba61a2bd7a76664d6fb3ac66863091bff1ef153e3",
+    "skills/_shared/py/tests/test_sc_contracts.py": "a087554e262dcfc36f94b8c1f4c957e16789a725be6756084913f9f540476459",
+    "skills/_shared/py/tests/test_user_genesets.py": "509372a5812bc3b5616af602014b1c1bae367b9478e0aaaf8c7fc6473d7bddee",
+    "skills/scanpy-purity/S3_REQUEST.md": "e97754abb98143815b5c2fbfd367625207eaa4b5e5f827014ba5aa03b1a6adc1",
+    "skills/scanpy-purity/SKILL.md": "a5ad55a976210d9ac051367f8168c642ebedffc225018dc57cd3cc06aaf137be",
+    "skills/scanpy-purity/references/display-figure-size.md": "5fdbc2dcc158489696c9e7e36641c230bdbc865021b4b6ff9310ac0a72e3542e",
+    "skills/scanpy-purity/references/method-basis.md": "809e84bfe506d08afa6809fd5a4d15a0c14b7d9935ffb7b88e827e33128fd95f",
+    "skills/scanpy-purity/references/options.md": "55195f0b6676f46cc9877f87d202ed8151a298ed63968d7f1aa1744cc281ea31",
+    "skills/scanpy-purity/references/parameters.md": "7b7880e9fcf7be30cf105c7c02fb29a8bc5fd6907bd7047b47efd5cfef37938e",
+    "skills/scanpy-purity/references/qc-rules.md": "0ba58a0cc68165a73b31a82573e82ee71da9fa1d5038c1869fea9419d78b3669",
+    "skills/scanpy-purity/references/reporting-templates.md": "4a48d3865567cd321f7749d15e4c8be63e21413dcd4ecf8ba718d4e61b589c93",
+    "skills/scanpy-purity/references/troubleshooting.md": "2db280924d3720bc46fc9124f373ba42c84f0953f371b6f0a0258b7b3c2cb7c2",
+    "skills/scanpy-purity/tests/golden/acceptance.json": "b44eb038309dfd43d7385a66aea8e16de8627943237594409a95c3a18826c036",
+    "skills/scanpy-purity/tests/golden/cell_metadata.csv": "b13d1aa851a773024cb5f6e0cd3d739ac40436ea7da559ad447dc0362a07e68e",
+    "skills/scanpy-purity/tests/golden/numeric.npz": "28103eaed433f03360a69898ec67d82e7abfb0482501efb6e3fecdaac13b6084",
+    "skills/scanpy-purity/tests/golden/purity.csv": "d65b893d7dbbf812928c95a4e829ef250178f7823689d87d0e77fd4f5c7716c9",
+    "skills/scanpy-purity/tests/golden/retained_cells.csv": "379058c06243214c345bf9478bad2fd28792e530d5ba645a61cc3a8b754d9739",
+    "skills/scanpy-purity/tests/golden/tolerance_policy.json": "fd8ff9630b9b1b911ef4cba6d0422370637988d5d49eedb10e14e2f0bfc4b733",
+    "skills/scanpy-purity/tests/run_smoke_test.py": "3747a1e266be8790fc506cc3ac08ecbecdf4f4c914ca9d451bdf9ee5d0c6c697",
+    "tools/capture_locked_defaults.py": "122e0f3be6571d7f8b6ef247f3905af87bf27c26b729c971c94744b56183b15a",
+    "tools/check_calls.py": "d83bb390509d57663107ba8ec1fd6c02d6c37032dfef09db6ec97888ad38486f",
+    "tools/make_module_lock.py": "160e9fd9bc69ad7647d0f7bb992d15cb33a2137a5eaa8e0fa6c836c6ba3ac621",
+    "tools/seal_python.py": "3896585acdd0a7b19b112323cd92e63f6257c274c1d98a4de34b03b83eb51cde"
+  },
+  "environment": {
+    "image_id": "sha256:dedf331e03f3832cbd069bd3c75af3ac1a6f4f1daf88eea6f72204a3b114b96f",
+    "packages": {
+      "anndata": "0.13.3.post0",
+      "scanpy": "1.12.4",
+      "scvi-tools": "1.5.1",
+      "torch": "2.14.0+cpu"
+    },
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.36",
+    "py_env_version": "2026.09.1",
+    "python": "3.12.13"
+  },
+  "image_digest": "sha256:dedf331e03f3832cbd069bd3c75af3ac1a6f4f1daf88eea6f72204a3b114b96f",
+  "module": "scanpy-purity",
+  "module_version": "1.0.0",
+  "packages": {
+    "anndata": "0.13.3.post0",
+    "scanpy": "1.12.4",
+    "scikit-learn": "1.9.1"
+  },
+  "schema": "omicstat.module_lock.v2",
+  "shared_runtime": {
+    "files": 85,
+    "fingerprint": "1edc6100ca0068b0b09fb09566791716fa40462874bc473815de846c2dd5f0ae",
+    "lane": "py"
+  }
+}

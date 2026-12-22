@@ -1,0 +1,60 @@
+{
+  "module": "decontx-ambient",
+  "module_version": "0.1.0",
+  "package_versions": {
+    "celda": "1.28.0"
+  },
+  "calls": [
+    {
+      "fn": "celda::decontX",
+      "s4_signature": {"x": "SingleCellExperiment"},
+      "args": {
+        "x": {"value": "SingleCellExperiment built from the validated raw counts", "source": "user_required", "pack": "D", "function_default": ""},
+        "assayName": {"value": "counts", "source": "engine default stated explicitly", "pack": "D", "function_default": "\"counts\""},
+        "z": {"value": "--clusters labels in cell order, or NULL so decontX estimates clusters", "source": "user_optional", "pack": "D", "function_default": "NULL"},
+        "batch": {"value": null, "source": "one library per run", "pack": "D", "function_default": "NULL"},
+        "background": {"value": null, "source": "no background droplets in this module", "pack": "D", "function_default": "NULL"},
+        "bgAssayName": {"value": null, "source": "no background droplets in this module", "pack": "D", "function_default": "NULL"},
+        "bgBatch": {"value": null, "source": "no background droplets in this module", "pack": "D", "function_default": "NULL"},
+        "maxIter": {"value": "--max-iter", "source": "flag default equals engine default", "pack": "D", "function_default": "500"},
+        "delta": {"value": "c(--delta-native, --delta-contamination)", "source": "flag default equals engine default", "pack": "D", "function_default": "c(10, 10)"},
+        "estimateDelta": {"value": "--estimate-delta", "source": "flag default equals engine default", "pack": "D", "function_default": "TRUE"},
+        "convergence": {"value": "--convergence", "source": "flag default equals engine default", "pack": "D", "function_default": "0.001"},
+        "varGenes": {"value": "--var-genes", "source": "flag default equals engine default", "pack": "D", "function_default": "5000"},
+        "dbscanEps": {"value": "--dbscan-eps", "source": "flag default equals engine default", "pack": "D", "function_default": "1"},
+        "seed": {"value": "--seed", "source": "user_required", "pack": "D", "function_default": "12345"},
+        "verbose": {"value": false, "source": "engine messages are captured by the module log", "pack": "D", "function_default": "TRUE"}
+      }
+    }
+  ],
+  "accessors": [],
+  "flag_defaults": {
+    "--max-iter": 500,
+    "--convergence": 0.001,
+    "--delta-native": 10,
+    "--delta-contamination": 10,
+    "--estimate-delta": "true",
+    "--var-genes": 5000,
+    "--dbscan-eps": 1,
+    "--journal": "nature"
+  },
+  "captured_signatures": {
+    "status": "source_formals_not_native_capture",
+    "source": {
+      "package": "celda",
+      "version": "1.28.0",
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/celda_1.28.0.tar.gz",
+      "sha256": "f65fd889336c173cce0a66c0dccde1b945fb9ea1db86f3c7a4f57b5d024fd380",
+      "bytes": 2660059
+    },
+    "functions": {
+      "celda::decontX": {
+        "x": "", "assayName": "\"counts\"", "z": "NULL", "batch": "NULL", "background": "NULL",
+        "bgAssayName": "NULL", "bgBatch": "NULL", "maxIter": "500", "delta": "c(10, 10)",
+        "estimateDelta": "TRUE", "convergence": "0.001", "iterLogLik": "10", "varGenes": "5000",
+        "dbscanEps": "1", "seed": "12345", "logfile": "NULL", "verbose": "TRUE"
+      }
+    }
+  },
+  "status": "candidate_celda_source_formals_not_native_capture"
+}

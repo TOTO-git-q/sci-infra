@@ -1,0 +1,187 @@
+{
+  "schema_version": "medstat.review-1134-final.v1",
+  "date_utc": "2026-10-16",
+  "scope": "Formal1134 eight repairs across original PR1,PR2,PR3",
+  "formal_review": "coordination/msgs/20261016-1134Z-claude-medstat-pr-review-findings.md",
+  "formal_review_git_blob": "4ff2f8fa634de4c77d9bc0a9cc75316eb6adc90e",
+  "runtime": "Isolated native Linux R4.5.0/Python3.12/PyMuPDF; Windows and R4.6 not certified",
+  "checklist": [
+    {
+      "item": 1,
+      "pr": 1,
+      "change": "Explicit CLI false survives YAML merge in all 25 affected modules; 7 unsupported force guards remain strict.",
+      "evidence": "198 real-R option checks plus actual DiD YAML true/false paths; full DiD105/0."
+    },
+    {
+      "item": 2,
+      "pr": 1,
+      "change": "Case-flow n, n_remaining and n_events require finite nonnegative integers.",
+      "evidence": "Fractional counts rejected; integer decimal/exponent encodings accepted; native full suite passes."
+    },
+    {
+      "item": 3,
+      "pr": 1,
+      "change": "MI Cox uses fit nevent; logistic uses actual fitted binary y; unsupported fractional or multilevel coding refused.",
+      "evidence": "Old 1/2 and factor bugs reproduced; all other canonical estimate/CI/P fields identical."
+    },
+    {
+      "item": 4,
+      "pr": 1,
+      "change": "Weighted MI Table1 counts nonzero sampling weights; separately authorized no-strata phantom grp_ crash repaired.",
+      "evidence": "22 real-fit checks cover weighted group/overall counts, with/without strata and exact unchanged fitted summaries."
+    },
+    {
+      "item": 5,
+      "pr": 2,
+      "change": "Formatted HCE components use component_summary; canonical effects retain schema for trial_component prefix.",
+      "evidence": "Actual R prefix test and original full HCE157/0; fresh combined count scenarios8success+1unchangedrefusal and42tableCSV byte-identical."
+    },
+    {
+      "item": 6,
+      "pr": 3,
+      "change": "Original reported/withheld/suppressed/not-estimable decisions survive reader tables and CSV, with independent source-row gate enforcement; withheld PI bounds also stay withheld.",
+      "evidence": "Actual causal mediation reported=FALSE is NR; TRUE stays numeric; forged text formatter/tampered display cannot bypass policy."
+    },
+    {
+      "item": 7,
+      "pr": 3,
+      "change": "PNG full chunk/CRC/zlib and pixel decode with nonzero bounded dimensions.",
+      "evidence": "Signature-only, truncation, CRC error, zero width, missing IDAT and invalid compressed pixel stream rejected; actual PNG positive passes."
+    },
+    {
+      "item": 8,
+      "pr": 3,
+      "change": "Actual PDF text/layout inspection checks numbered titles, embedded caption text, wrapped margin prose and unclassified margin labels regardless of empty declarations.",
+      "evidence": "Real PDF injection negatives and short-panel/structural-axis positives; two existing DTA/meta explanatory margins moved to separate caption drafts;402artifact final audit."
+    }
+  ],
+  "tests": {
+    "final_full_mcp_passed": 367,
+    "final_mcp_subtests_passed": 257,
+    "explicit_Windows_R46_skips": 12,
+    "final_mcp_failures": 0,
+    "full_assoc_R_passed": 472,
+    "full_assoc_R_failed": 0,
+    "focused_content_passed": 102,
+    "focused_optional_formatter_fixture_skip": 1,
+    "real_cli_false_checks": 198,
+    "real_MI_count_checks": 22,
+    "PR1_full_DiD_passed": 105,
+    "PR2_full_HCE_passed": 157,
+    "real_DTA_meta_mediation_runs": 3,
+    "fresh_count_cli_success": 8,
+    "unchanged_identifiability_refusal": 1,
+    "fresh_table_csv_byte_identical": 42,
+    "representative_modules": 34,
+    "representative_artifacts": 402,
+    "representative_original_csv_byte_identical": 353
+  },
+  "artifact_status_counts": {
+    "pass": 256,
+    "warning": 122,
+    "not_applicable": 24
+  },
+  "source_sha256": {
+    "mcp/content_gate.py": "a711150efb62a05378468ef67d3e3f33cfac2fb96a954def7d9b5b2b1bcc6cc2",
+    "mcp/content_producer.py": "f33d68f1fd39d9040bd68ab9601232f52c1e9d88e8b9a38e41d6d703346ba71e",
+    "mcp/publication.py": "30a23a54fa9ad3d14f7f3eab65ea146018b068ac3a67ef39635c4aec40f8eaf8",
+    "mcp/test_case_flow_contract.py": "56c9d3dc974b4e67a842ab7c84970324debceedbfedc56ae9df975ae5d5e40a9",
+    "mcp/test_count_metadata.py": "731f17043eba9b55bdbcaba7ec5812707334825153932c94fefd1ab2f6e81529",
+    "mcp/test_review_1134_content.py": "01bc3e6c6d7c05e65cea40c8039338fcc13bd3ed325951bb71de9ac45635434b",
+    "skills/_shared/publication/figure_text_roles_v1.json": "0a4e3e6cb89a53bda3031c9b3f251f824d00c464290018a91e2961e6942da642",
+    "skills/_shared/scripts/mi_existing.R": "a9b124559551c2e9a8a5492241359f567c5f948e22c0ae17b4c33db88ab12a26",
+    "skills/_shared/tests/test_cli_false_spec.R": "d9308b8d3ae0817f20e291ad903982f85d3a6af0dee3b8b890fe0038a7e160d9",
+    "skills/_shared/tests/test_review_1134_counts.R": "04e51835085cfba78f0ca093003429938034e16031f07a0ee09cb68fb11ca15d",
+    "skills/agreement/scripts/run_agreement.R": "9c321b2ca766e729686a6e3492bfe13d7efcfbfad203b8ef8a06dd008b806ad2",
+    "skills/assoc-workflow/scripts/run_assoc.R": "0a8fa888c422a1f963e9938376c1481c55eebc36a6c6851ceeec7f988cd839ce",
+    "skills/causal-mediation/scripts/run_mediation.R": "662b50db49062707097eb7ba57851983d43724aada260673229b950f72843b11",
+    "skills/competing-risks/scripts/run_cmprsk.R": "6db3fcc6aeef4a7f09ffd54b46c74822ae239c546f5b2e11a76ecc86a9828c47",
+    "skills/corr-structure/scripts/run_corrstruct.R": "3a4f88ae6bdd937f5b93d99c3a0c13819e2a9a128ef11a6b24366dbaf2f65f5c",
+    "skills/cpm-pipeline/scripts/run_cpm.R": "ef7a6f88b48ef9df7ac4f8ea0878a6d4086492e9e06de16106fa556a17bced7d",
+    "skills/did-analysis/scripts/run_did.R": "cd38efbd8af690c95e227f891e726c01e595290be229170b501d37034a0617b3",
+    "skills/dose-response-meta/scripts/run_drmeta.R": "d777aa3e94b402f44bd0f7e68cad444fdec6510975c3022017f8fd02af3665d8",
+    "skills/dta-meta/scripts/dtameta_report.R": "8959edcb6a314fe0c784f87bdde530141b0bf13025a3e06c4344a02f5cfd18af",
+    "skills/dta-meta/scripts/run_dtameta.R": "6343e22654523b2f21e35e183301dfabdd5662a3a75f5cd64d61211037c31c06",
+    "skills/hierarchical-endpoints/SKILL.md": "c720d9179f12b9508551c6a0057681f3ae71967bbdc9ec525be6105f1de0c8bd",
+    "skills/hierarchical-endpoints/outputs.json": "78d088f183d054a92020228e1316e2632469fd688333712fd64d80e96a9be81c",
+    "skills/hierarchical-endpoints/scripts/hce_render.R": "82d54449d5a028d566209977fb7a05d160c23ebd0d4283153c325895277a8373",
+    "skills/hierarchical-endpoints/scripts/run_hce.R": "ca4c7b988ed176237f457f3fc32b41e86bbd39ac6e6098359aa6a549f862b45c",
+    "skills/hierarchical-endpoints/tests/test_component_prefix.R": "6fa69f6944f0f08af79179263869334163bb68f52607a7b437f47c2d6dcd0f29",
+    "skills/interaction-analysis/scripts/run_interaction.R": "5138a0d559972ecd7de88fa87dbc82815b7fecded0f5690b334ef54ed25d8dfb",
+    "skills/interval-censored-survival/scripts/run_icsurv.R": "88866f6f0b328be62fda9f5be03d97bc7bffeaab202518878fbe789f168a52d1",
+    "skills/its-analysis/scripts/run_its.R": "1ef049558a55e738af84c70d0d264dad74e3ea9c92879bf7a8d593e59f55a516",
+    "skills/latent-class/scripts/run_lca.R": "0226bec34aba0ac9a8814ddd621e043b918478a80c89472ee0aaece24f4617bd",
+    "skills/longitudinal-change/scripts/run_longitudinal.R": "9e782e67ab931a091d7f049892bbe7da2060eef96be88eab7c5be6c9c74eca87",
+    "skills/meta-engine/scripts/run_meta.R": "f2d58dcf4d015cec46a7ca878527134701e46f895902ad35d6d380e0f9f3b2f6",
+    "skills/missing-data/scripts/run_mi.R": "6f989c12e0b94b9267cdaa7d3babfebc443af7719eec2d16f461858844aa1941",
+    "skills/network-meta/scripts/run_nma.R": "3aaa2f1eb47c12009200a4f047119bf10e5633f092c4512dd02899d7dbac73e0",
+    "skills/ordinal-regression/scripts/run_ordinal.R": "40637c1c1874dc88a7474abe050cdb87a49eeab336a61929f04a60a418948c93",
+    "skills/propensity-score/scripts/run_ps.R": "3614f895ce039c296567200aaeae7aede16f6e393cfe65af53b125859f0fade1",
+    "skills/quantile-regression/scripts/run_qreg.R": "e8830db83a1e31d65ee5ab1ab279f6fe724b444b5ca0b731154c9f1bf987b9c4",
+    "skills/recurrent-events/scripts/run_recur.R": "cb098cf9a23f15b7fb6551c496b879e59ebed86c72a7d891f7350d3106840757",
+    "skills/self-controlled/scripts/run_selfctrl.R": "0274f993874e80b2e299523f5ac33cc0d79e1d223af0ec2781a8fbe0a69cbef4",
+    "skills/survival-nonph/scripts/run_nonph.R": "112f929f8679ade8775dbd039ec3e6cd2d616638855b2a8fde5292bb425e766a",
+    "skills/time-dependent-exposure/scripts/run_tde.R": "02ff226d243950475e66ff2ccf22c1fae9a91fc4f0f91743b323f01111e5802d"
+  },
+  "final_frozen_source_manifest_sha256": "5fe3e3ef27345c369cac2187eef0f0498ad551d136fe752082e5bdda9f122e44",
+  "source_binding": [
+    "Final full MCP and focused checks run on independent immutable v4 git snapshot.",
+    "Assoc full smoke runs on v3; all final production R files match v3 and the v1 DTA/meta/mediation replay byte-for-byte.",
+    "Fresh count CLI outputs come from v2 whose production R bytes match final; current inventory validation is separate from retained historical count regression.",
+    "All final source/test bytes were compared to frozen v4 before this documentation-only commit."
+  ],
+  "decisions": [
+    "Formal0815 figure families/CI exemptions and width warnings remain exactly applied; 24 explicitly excluded artifacts are not counted as passing submission figures. Individual-mark privacy rules remain independent.",
+    "Formal1104 NI/TOST 90%=1-2alpha exception remains source-bound. NI is honestly one-sided, TOST is two one-sided tests; original numerical intervals are never recalculated or relabeled as95%.",
+    "R dpi300 stays unchanged as requested.",
+    "The separately authorized MI no-strata construction repair adds no new feature.",
+    "Actual-PDF text inspection is conservative structural checking, not semantic OCR. Unknown margin prose blocks; sidecars cannot whitelist arbitrary titles. Final reader review remains necessary.",
+    "Initial combined tests retained two failures: the obsolete ambiguous HCE inventory and an unrecognized source-bound OR axis. Fresh actual CLI inventory and the finite original-variable axis construction fix those causes without weakening schema or CI rules."
+  ],
+  "known_preexisting_optional_blocks": {
+    "module": "hierarchical-endpoints",
+    "scenario": "Synthetic labeled win-ratio with trial_component prefix",
+    "old_and_new_real_CLI_exit_zero": true,
+    "blocks_unchanged": {
+      "figures/trial_component_component_effect_forest.png": [
+        "FT-F04"
+      ],
+      "figures/trial_component_component_effect_forest.pdf": [
+        "FT-F04"
+      ],
+      "figures/trial_component_win_loss_tie_cascade.pdf": [
+        "FT-F04"
+      ],
+      "figures/trial_component_win_statistic_forest.png": [
+        "FT-F02",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_statistic_forest.pdf": [
+        "FT-F02",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_loss_tie_cascade.png": [
+        "FT-F04"
+      ],
+      "tables/trial_component_hierarchical_composite.md": [
+        "FT-T07"
+      ],
+      "tables/trial_component_hierarchical_composite.display.csv": [
+        "FT-T07"
+      ],
+      "tables/trial_component_effects.md": [
+        "FT-T02"
+      ],
+      "tables/trial_component_effects.display.csv": [
+        "FT-T02"
+      ]
+    },
+    "note": "This extra optional scenario is outside the passing representative HCE scenario. It is NOT submission-ready; retain CI/label/raw-marker and MD/CSV mismatch blocks. No invented confidence interval or waiver."
+  },
+  "privacy": "Code, synthetic generators/tests and counts-only evidence. No real topic IDs, patient rows or cross-repository result fixtures.",
+  "remaining": [
+    "Parent-owned upload/readback of original draft PR stack.",
+    "The documented optional HCE mode remains blocked pending its separate adapter repair/review.",
+    "Production-platform, editorial and privacy review plus merge/deployment remain external."
+  ]
+}

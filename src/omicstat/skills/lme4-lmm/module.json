@@ -1,0 +1,165 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "lme4-lmm",
+  "lane": "R",
+  "domain": "basic-stats",
+  "entry": "scripts/run_lme4_lmm.R",
+  "version": "0.1.0",
+  "qc_prefix": "LMM",
+  "primary_package": "lme4",
+  "engine_packages": [
+    "lme4"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "development_lmerMod",
+      "development_model_metadata"
+    ]
+  },
+  "figure_builders": [
+    "os_model_figures"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 44,
+    "question": "Gaussian linear mixed-effects models for repeated subjects"
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "reporting_guidelines": [
+      "Give the Gaussian lme4 model formula and subject identifier"
+    ],
+    "effect_table_policy": {},
+    "artifact_aliases": {
+      "tables/effect_table.csv": "primary_table"
+    },
+    "artifact_expectations": [
+      "fixed effects table",
+      "subject profile plot"
+    ],
+    "required_diagnostics": [
+      "Check random-effect singularity (LMM-01)",
+      "Verify optimizer and derivative convergence (LMM-02)"
+    ],
+    "narrative_points": [
+      "Report fixed effects and variance components",
+      "Describe repeated measurements per subject and residual patterns"
+    ],
+    "causal_language": {}
+  },
+  "status": "accepted",
+  "status_notes": [
+    "owner_accepted_2026_10_20"
+  ],
+  "inputs": [
+    {
+      "flag": "--study-contract",
+      "required": false,
+      "source": "candidate entry script",
+      "default": "none",
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--input",
+      "required": true,
+      "source": "candidate entry script",
+      "default": "required",
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--response",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--subject",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--formula",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--estimation",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "REML|ML",
+      "role": "scientific"
+    },
+    {
+      "flag": "--singular-tolerance",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "num in [0.00000001, 0.1]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--ci-level",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "num in [0.5, 0.9999]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--seed",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "int",
+      "role": "execution"
+    },
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--development-mode",
+      "default": "off",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "switch",
+      "role": "execution",
+      "required_when": [
+        "Optional and without effect: the module runs without it; older calls that still pass it work unchanged."
+      ]
+    }
+  ],
+  "reference": {
+    "enabled": true,
+    "added_at": "2026-10-16",
+    "order": 42,
+    "discovery_profile": {
+      "module": "lme4-lmm",
+      "epmc_query": "METHODS:\"lme4\" OR METHODS:\"mixed effects\"",
+      "meta": false,
+      "signal_regex": "(?:lme4|mixed effects)",
+      "profile_status": "weak",
+      "validation_rounds": 0,
+      "note": "Owner accepted execution on 2026-10-20. Search terms have no screened corpus or curated evidence yet; no scientific default is inferred."
+    }
+  }
+}

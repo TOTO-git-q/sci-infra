@@ -1,0 +1,10 @@
+{
+  "library": "omics",
+  "daily_cap": 40,
+  "max_minutes": 30,
+  "page_size": 25,
+  "lookback_days": 7,
+  "tool_watches": {"top": 30, "min_papers": 5, "max_share": 0.25, "field": "METHODS"},
+  "auto_watches": {"daily_cap": 5, "daily_total": 20, "max_enabled": 20, "ttl_days": 30, "min_papers": 3, "log_days": 30},
+  "gate": {"k": 5, "percentile": 10, "min_papers": 20}
+}

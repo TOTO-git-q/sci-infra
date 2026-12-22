@@ -1,0 +1,125 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "maftools-landscape",
+  "lane": "R",
+  "domain": "mutation",
+  "entry": "scripts/run_maftools_landscape.R",
+  "version": "1.0.0",
+  "qc_prefix": "MF",
+  "primary_package": "maftools",
+  "engine_packages": [
+    "maftools"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "MAF"
+    ]
+  },
+  "figure_builders": [],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "question": "Somatic MAF: mutation landscape, TMB and cooccurrence",
+    "order": 41
+  },
+  "publication": {
+    "rule_category": "advisory",
+    "legacy_override": {
+      "module": "maftools-landscape",
+      "rule_id": "MAFTOOLS-LANDSCAPE-PUB-M-MAFTOOLS-LANDSCAPE-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/maftools-landscape/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication rules proposal: require caller/build/filter audit, assay territory, observed tumor n, valid module lock; prohibit inferred mutation-free clinical-only samples and automatic TMB threshold claims. Registries are unchanged; awaiting independent S3.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication rules proposal: require caller/build/filter audit, assay territory, observed tumor n, valid module lock; prohibit inferred mutation-free clinical-only samples and automatic TMB threshold claims. Registries are unchanged; awaiting independent S3.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "legacy_slim",
+    "preserve_sealed_documentation",
+    "legacy_acceptance_retained_not_newly_signed"
+  ],
+  "inputs": [
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--call-source",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--study-contract",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "--study-contract-sha256 is supplied; a hash never replaces the actual validated contract bytes."
+      ]
+    }
+  ],
+  "reference": {
+    "enabled": true,
+    "order": 31,
+    "added_at": "2026-10-04",
+    "legacy_entry": {
+      "module": "maftools-landscape",
+      "entry_script": "scripts/run_maftools_landscape.R",
+      "entry_status": "implemented_routed"
+    }
+  },
+  "migration": {
+    "baseline": "7164ee1ed8514f158e0b15c89ba24aaa1043b43c",
+    "calls_registry_sha256": "634c9166788be4d974c65a4e58281edfa5f17f34a948bc335d429a4ece7cd6f3",
+    "pack_present": true,
+    "implemented_new": true
+  }
+}

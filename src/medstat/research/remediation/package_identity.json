@@ -1,0 +1,2512 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8673133b3708fcfe943e0cd5353a99c41c8a67b628a35b65758792e62d637bc4"
+    },
+    {
+      "path": "SUITE.md",
+      "sha256": "59ca31b2879aa10e65d6e74842eff5222a1c1cf0c80087f764dfcaa4217b75a2"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "bin/medstat-r-route.ps1",
+      "sha256": "b9dd5ab9de1e63eeebcc4a500354c30eaf0bfa49064cc61434d24a602e2419fa"
+    },
+    {
+      "path": "mcp/README.md",
+      "sha256": "21589a17e6a905af81f6594fabe388a3a1065fd4c670d6232f95fb715d883723"
+    },
+    {
+      "path": "mcp/content_columns.py",
+      "sha256": "7b84c0a2505ba3135af9647fc5bb4f21b49b2377fc2284cd6813e734fcdaf8f8"
+    },
+    {
+      "path": "mcp/content_gate.py",
+      "sha256": "89ec1a1a7e01be4f07f740ff1db52e196e3da1a9e9986cd371fa0bc00f3aaba6"
+    },
+    {
+      "path": "mcp/content_gate_cli.py",
+      "sha256": "6aed8703ee5f4e7e8f06c3387a3116a68afe4bb4ec702c3a53afb6fa6cad1c59"
+    },
+    {
+      "path": "mcp/content_producer.py",
+      "sha256": "80ee56b8822c347cebf7990e2744da76f0e19acd4bb3ad78bbe0c26ce23e394e"
+    },
+    {
+      "path": "mcp/dua_patterns.json",
+      "sha256": "4148432b9e3ad551f228471fc0c885d15f142a4694688de5ef16e35155d9de30"
+    },
+    {
+      "path": "mcp/file_lock.py",
+      "sha256": "fba21a38ad982bab45e052042a5246b8816a62a291421e86908d30e1b13b290a"
+    },
+    {
+      "path": "mcp/gate.py",
+      "sha256": "2f8b94468ce75684b2876b7c340a795874fbeefe1bf63d439b97bc717039498e"
+    },
+    {
+      "path": "mcp/headline.py",
+      "sha256": "2501ed1ffaa7645abd0ce9ea88ffff13e1d116850b6509765a271ae6b4a61c8e"
+    },
+    {
+      "path": "mcp/linux_runner.py",
+      "sha256": "59eaab021703179902c8f1d362032e2cfa9fbb946f0fb10ce81df71d58a6ce6a"
+    },
+    {
+      "path": "mcp/module_output.py",
+      "sha256": "bf875e0d2eab5d4e04efa3ea17c1979e0600ad755619c84ce90cfaec986eb319"
+    },
+    {
+      "path": "mcp/package_identity.py",
+      "sha256": "61ca74c8a7d68eba92fb9ddfc1456d1bca53b2cd56d612758521a65b0568b785"
+    },
+    {
+      "path": "mcp/publication.py",
+      "sha256": "e8f875516b48a32b05fb535d2e0d7c7a63787ccfa116bd35437f005eab2765b1"
+    },
+    {
+      "path": "mcp/requirements.txt",
+      "sha256": "b37c800be6c21fa3bc49fa3b62000efdc4103854a9376fc9506f394d68d0911b"
+    },
+    {
+      "path": "mcp/review_backends.example.json",
+      "sha256": "569c428c2853d06e46b8ed3f88e5f3830e174d3ba15389c7f2b1bc45122240dd"
+    },
+    {
+      "path": "mcp/review_slot.py",
+      "sha256": "fc1636bf3e7271b64f74366cb4b7cdf7e26eeaa221bb90bdb4f521ccb2a7b654"
+    },
+    {
+      "path": "mcp/server.py",
+      "sha256": "5f0b7c9035631f7a2f063fee816c8f64e8aaffd5a2caf3309adf3b35b692e0c1"
+    },
+    {
+      "path": "mcp/service.py",
+      "sha256": "fab552c4846e5d6319db8324587b1d990b3b765341f0a2ba7810208739390053"
+    },
+    {
+      "path": "mcp/test_assoc_content_integration.py",
+      "sha256": "49fd413a11144af015b92469695ef5ca0e6e409d510106180b1fa952afcd0928"
+    },
+    {
+      "path": "mcp/test_case_flow_contract.py",
+      "sha256": "56c9d3dc974b4e67a842ab7c84970324debceedbfedc56ae9df975ae5d5e40a9"
+    },
+    {
+      "path": "mcp/test_categorical_headline.py",
+      "sha256": "c8e93dfa9d6385befcca3149819ea7763c910e41a969c6cb37fcecab19878a77"
+    },
+    {
+      "path": "mcp/test_cli_conventions.py",
+      "sha256": "f2cf77635f5e8e10209854a25385f1d8ab70da8f2227c1aef27db614d1898fa9"
+    },
+    {
+      "path": "mcp/test_client.py",
+      "sha256": "2657e420bea80be4488311b8e5ef09e2fba8fe2b4579f50bf3514e7ab65f6a30"
+    },
+    {
+      "path": "mcp/test_content_final_boundaries.py",
+      "sha256": "113597d15fb06816ef34c6c6fc714febbaeb692e207777e3ffe50b8a0aeececf"
+    },
+    {
+      "path": "mcp/test_content_gate.py",
+      "sha256": "622cbbc0972d2771465e5c90a74415a0cd0f050f165bccc7cc0096227fd35ebb"
+    },
+    {
+      "path": "mcp/test_content_gate_scientific_status.py",
+      "sha256": "8aeff62e870f260c0bb5cbba9c5315b9e948f0efb0b18af05f5853bbecfd9a29"
+    },
+    {
+      "path": "mcp/test_content_p1.py",
+      "sha256": "848e0698a42b9118cfe141b7139dfc3405cbdd4408bc13c8debbf57652f49d21"
+    },
+    {
+      "path": "mcp/test_count_metadata.py",
+      "sha256": "731f17043eba9b55bdbcaba7ec5812707334825153932c94fefd1ab2f6e81529"
+    },
+    {
+      "path": "mcp/test_decision_interval.py",
+      "sha256": "141e26814a21bcb2015e6334f833fc41cae96aa1a8a1dd115474c8e48c2ea749"
+    },
+    {
+      "path": "mcp/test_existing_mi.py",
+      "sha256": "b614f4598a568f7e97f613bfca1579b9ef046c94808a5a97e51ee20f6d65199a"
+    },
+    {
+      "path": "mcp/test_figure_metadata.py",
+      "sha256": "94efbce7d3a49d035a2b873f107a4aaeeaa6335e454fadb32814d89aa7bd2acf"
+    },
+    {
+      "path": "mcp/test_gate.py",
+      "sha256": "e135bb7da46edc10b8dc1f9fd3cd5556e532cdfe9de8c6d9ef312b9509d9a135"
+    },
+    {
+      "path": "mcp/test_headline.py",
+      "sha256": "2ef442515cd9d76a0b7b736be0aa7e4775391a85370f092f030ca4d182df723a"
+    },
+    {
+      "path": "mcp/test_linux_runner.py",
+      "sha256": "ce47cbe8224c55cc3cdd7bf399c53bf6e66d8e6a022574926155ea1df69c8117"
+    },
+    {
+      "path": "mcp/test_module_defaults.py",
+      "sha256": "033d9275143ae1addfd80819c07fb4b52b90991a834c83f0ad30a8e20ec6902e"
+    },
+    {
+      "path": "mcp/test_msfix.py",
+      "sha256": "0ebe804dee496de60ac106769b3393b3fea6280dbff05aafc1b4a1a20104e11d"
+    },
+    {
+      "path": "mcp/test_output_contract.py",
+      "sha256": "6a6e0daaf4ba0960f32921044f9b2b3efc3be90a1afc96218263907c4baf0427"
+    },
+    {
+      "path": "mcp/test_package_identity.py",
+      "sha256": "78e220c07f34c10d6e915e5c56b2e33789732564c128b7db98eebe79537fba97"
+    },
+    {
+      "path": "mcp/test_publication.py",
+      "sha256": "30442ee05d913b2c8f408c01100f15800db78ba95e33dda52bb48b7914ab566f"
+    },
+    {
+      "path": "mcp/test_review.py",
+      "sha256": "ddef74a3d1e6e046d8548985c65afd224e5e07658e69c4f7ba4e2d8cf7541f65"
+    },
+    {
+      "path": "mcp/test_review_1134_content.py",
+      "sha256": "01bc3e6c6d7c05e65cea40c8039338fcc13bd3ed325951bb71de9ac45635434b"
+    },
+    {
+      "path": "mcp/test_review_round2.py",
+      "sha256": "0cdc7e015721273c528dd6f298facff8907b5169875052aeabc3c8362b033cb4"
+    },
+    {
+      "path": "mcp/test_review_round2_scheme.py",
+      "sha256": "b3ec3f3138de5032afdee4daa124dcb9621d6f7fa7483723aa6f93bebb777972"
+    },
+    {
+      "path": "mcp/test_scheme.py",
+      "sha256": "5fc9fefc2671efd2c1235be3206ebba77c2a2c013d13ac8eb085b5e71369d063"
+    },
+    {
+      "path": "mcp/test_service.py",
+      "sha256": "05df42aa1e14133705b1c931afef49b15c1a6e35530a54887fe37dfcb4475dbf"
+    },
+    {
+      "path": "mcp/test_table1_group_headers.py",
+      "sha256": "2f72619bec3ca5fbfd98cc56138ac8c179c8d2471df0145b6f802cf139c42e1b"
+    },
+    {
+      "path": "mcp/test_tool_specs.py",
+      "sha256": "5260913b2c1d27921f264fac3a07fd70e1c114dcacd55eb4e81bbe9a5cae5124"
+    },
+    {
+      "path": "mcp/testdata/make_cohort800.R",
+      "sha256": "25783e44d37bcee87e7eeecc2657c32f77db7f5f038ad10de02e57b2a8e57cf9"
+    },
+    {
+      "path": "mcp/testdata/tools_reference.json",
+      "sha256": "6ad7364a0a5439f0b4c3bc8de275daece6bc60d1f9a2e0c81bccebdd894abacf"
+    },
+    {
+      "path": "mcp/tools/replay_gate.py",
+      "sha256": "a88f613a4f9c78412b0c87a3d4e6ec1107d44d437d6a3e4be9dac57a75343dc9"
+    },
+    {
+      "path": "mcp/worker.py",
+      "sha256": "937da23f393e5d978821627b819034156ac41ca14d8d562f0f818d1386472af1"
+    },
+    {
+      "path": "skills/_shared/docs/ASSOC-CONTENT-INTEGRATION-20261016.json",
+      "sha256": "8243b8204e7470e396dfc5cf269dd9f739ab53a2ba5f24f80356325716ec9fe7"
+    },
+    {
+      "path": "skills/_shared/docs/ASSOC-CONTENT-INTEGRATION-20261016.md",
+      "sha256": "e9387aa4793f9e56c93751b2f49bd2da7dfe2f60340e28b50ddef38d5accbff4"
+    },
+    {
+      "path": "skills/_shared/docs/BUILD-ACCEPTANCE-20261016.json",
+      "sha256": "0c570467968910ea09f11714cd574712e88e046505ba950c651a32000529101c"
+    },
+    {
+      "path": "skills/_shared/docs/BUILD-ACCEPTANCE-20261016.md",
+      "sha256": "9db96a07e5f284c6ec994fd9df6e6abc67cba030dc790252461aff38cb65832e"
+    },
+    {
+      "path": "skills/_shared/docs/BUILD-M03-STATUS.md",
+      "sha256": "1771a91cd8c7d32dbec45bcadbfcb322d6ddd763c92eaaf0279fd52ecbfa758b"
+    },
+    {
+      "path": "skills/_shared/docs/CLI-CONVENTIONS.md",
+      "sha256": "cfde081bf18c0485796209a7ad8112d2b618f807ddc92b004137a2677560a257"
+    },
+    {
+      "path": "skills/_shared/docs/CONTENT-GATE-M09.md",
+      "sha256": "a3eb0a3e4693ea2d0a2f40a76e8c627bec43370fa7a18ed3d6be22c62f1ec13a"
+    },
+    {
+      "path": "skills/_shared/docs/CONVENTIONS.md",
+      "sha256": "ec164c6df13256416006f8f8f313239293f96cf4e585c2a1690e680b980990a0"
+    },
+    {
+      "path": "skills/_shared/docs/COUNT-METADATA-FIX-ACCEPTANCE-20261016.json",
+      "sha256": "704b57a191242685971fe813ec67121fa58eee01de01fbffb8770238c7148e93"
+    },
+    {
+      "path": "skills/_shared/docs/COUNT-METADATA-FIX-ACCEPTANCE-20261016.md",
+      "sha256": "668284320e543acfeaa919ed37996a14f7733fb5d0491c063e4451456ba2fb0a"
+    },
+    {
+      "path": "skills/_shared/docs/FIGURE-METADATA.md",
+      "sha256": "b43df0e7f776caeb9ea7577cd913338abc56aa09d910b1eea57a08c533c0fd57"
+    },
+    {
+      "path": "skills/_shared/docs/M09-DECISION-INTERVAL-20261016.json",
+      "sha256": "2304aa1bee4a8870d84e994a79bfcc51cbe6c2adacbf87791e778f75e69842fc"
+    },
+    {
+      "path": "skills/_shared/docs/M09-DECISION-INTERVAL-20261016.md",
+      "sha256": "2a0abca577276a1c37ed1b63a8af68d2ae0c02f039bbe8de432653119c11affe"
+    },
+    {
+      "path": "skills/_shared/docs/M09-DISPLAY-REPAIRS-20261016.json",
+      "sha256": "64995cfa0721c1c89da9cc78c20d4ce1b5a96c154135e797bf1a2e9d067e5e66"
+    },
+    {
+      "path": "skills/_shared/docs/M09-DISPLAY-REPAIRS-20261016.md",
+      "sha256": "b133bd6e6fb7d5ddb8e825295eb4aef96d2c223468496702f05eeda93243a383"
+    },
+    {
+      "path": "skills/_shared/docs/M09-FINAL-BOUNDARIES-20261016.json",
+      "sha256": "e1e74fcf7a2a47db63c5ba810bf22a7d0e093c9213355bfadd006002131e835b"
+    },
+    {
+      "path": "skills/_shared/docs/M09-FINAL-BOUNDARIES-20261016.md",
+      "sha256": "eaa22e87556f9052ffa8310cbc70d7632c67ef17299aea133369949cf9c37fa4"
+    },
+    {
+      "path": "skills/_shared/docs/M09-FIRST-SIX-ACCEPTANCE-20261016.json",
+      "sha256": "b43323db68d81a2c4c43cc50da39d4fc7fe62e8d2fbcabf6bd8ab1f4ac6a855e"
+    },
+    {
+      "path": "skills/_shared/docs/M09-FIRST-SIX-ACCEPTANCE-20261016.md",
+      "sha256": "cbaa69cacffcc99e68886420e3ffe4f30076c05e360f7443b896eea01ef9fa2c"
+    },
+    {
+      "path": "skills/_shared/docs/M09-P1-ACCEPTANCE-20261016.json",
+      "sha256": "8cc3e572d8c99ebf9a859f40c5dceeca674ab4588f4b49df393343e3fcbf383f"
+    },
+    {
+      "path": "skills/_shared/docs/M09-P1-ACCEPTANCE-20261016.md",
+      "sha256": "1d0d04a6ee29eaaf86afc565cdde5ff73e9dd1cb2510a209604de4e222ea15ce"
+    },
+    {
+      "path": "skills/_shared/docs/MI-EXISTING.md",
+      "sha256": "34e1a38f136f277cbe4c770123dafdbecebf173d31a626496ac057f65ba601df"
+    },
+    {
+      "path": "skills/_shared/docs/MODULE-DEFAULTS.md",
+      "sha256": "35ff8e3b03e5a73299868ee06a1ee269a55bc84cc1ae3d73edde8a5dce5c7397"
+    },
+    {
+      "path": "skills/_shared/docs/OUTPUT-CONTRACT.md",
+      "sha256": "47248ec14e6f850fcc46b3ff0d0809fbee0ba91c29e84a0e5a770da45f8908be"
+    },
+    {
+      "path": "skills/_shared/docs/PANEL-INPUT.md",
+      "sha256": "ab3fbde28eea8a76eb7b293de51398c352a9ffd96807a2c0f6546c450e9c4332"
+    },
+    {
+      "path": "skills/_shared/docs/PR1-REVIEW-1134-20261016.json",
+      "sha256": "cde0235efc2314268bf2e1d45710e42e89dd7f2dd9e3a35094b8016e2b56077b"
+    },
+    {
+      "path": "skills/_shared/docs/PR1-REVIEW-1134-20261016.md",
+      "sha256": "d99b45267e108f1d0208ca4d10f994741f1890d80340b7e4fcf70dd232672a30"
+    },
+    {
+      "path": "skills/_shared/docs/PR1-REVIEW-ROUND2-20261016.json",
+      "sha256": "0379b6899393e7ad6cc4506437a2ed9312af9870aaf0a7b3a9c5d5f705dbba4e"
+    },
+    {
+      "path": "skills/_shared/docs/PR1-REVIEW-ROUND2-20261016.md",
+      "sha256": "240d721ce5c0eb8357cb7b34335df703a2c9c10bfbb22e060eb16d0a2ebbe760"
+    },
+    {
+      "path": "skills/_shared/docs/PR2-REVIEW-1134-20261016.json",
+      "sha256": "ac8dc27c03484ba7535440c55439ac53df3779e1f25cd8a76619cf3fe8aa950e"
+    },
+    {
+      "path": "skills/_shared/docs/PR2-REVIEW-1134-20261016.md",
+      "sha256": "8acab1365c6bf13a51612a3787bfd9c58538dcfe2736c13b779711ffe2b84b99"
+    },
+    {
+      "path": "skills/_shared/docs/REVIEW-1134-FINAL-20261016.json",
+      "sha256": "cd397b6a71258eda7f377153b129d905af95be2673c4cbb45cf51022668184d0"
+    },
+    {
+      "path": "skills/_shared/docs/REVIEW-1134-FINAL-20261016.md",
+      "sha256": "809b2b0e341017e3f80360d772bc30c1a97ec5d7988a5379a3a4c1d7590cf8ec"
+    },
+    {
+      "path": "skills/_shared/docs/REVIEW-ROUND2-FINAL-20261016.json",
+      "sha256": "def80c5426a5d4ac928963804d0387e3f0e5d378bb5370d55d604d4651d883d9"
+    },
+    {
+      "path": "skills/_shared/docs/REVIEW-ROUND2-FINAL-20261016.md",
+      "sha256": "f403555d145fd63564999661308dce9be241f1ebeb7de3988be05854e96db255"
+    },
+    {
+      "path": "skills/_shared/docs/SERVICE.md",
+      "sha256": "b06ccdd6aceccfa5bec51db7977264356b0f18512a3ae852eff61d5b05998207"
+    },
+    {
+      "path": "skills/_shared/docs/case_flow.md",
+      "sha256": "73d9d8e62d84ce021c07d71ae1b8744a9f58e91f782ee144474efeb8f75ed67c"
+    },
+    {
+      "path": "skills/_shared/docs/conditions.md",
+      "sha256": "72b9ac2ef7c86e61774ea20128bf141b3e9bcc8e1e1aaacd506e36969599c36f"
+    },
+    {
+      "path": "skills/_shared/docs/effect_table_schema.md",
+      "sha256": "11f2ac824a2155a6c2c6f959958c28cee73edb7415b29069c36b917b3ecafa97"
+    },
+    {
+      "path": "skills/_shared/docs/example_spec.yaml",
+      "sha256": "23630df9ef7a985a20fa813176ba7cab9b5618d9d2e84f02d139dd108b261996"
+    },
+    {
+      "path": "skills/_shared/docs/forest.md",
+      "sha256": "2b4429b66ed097a6cfab8638931764cce85997ff0e7b4a1b14ef916fb57c66ed"
+    },
+    {
+      "path": "skills/_shared/docs/model_diagnostics.md",
+      "sha256": "b84b5cf781e2cc4b34aac3adfb83b731d6332e3f0a7f6e0e220c717d53933f28"
+    },
+    {
+      "path": "skills/_shared/docs/render_conventions.md",
+      "sha256": "c6589b57ad57a36847a716cda20e03871fa5d7d4dd23c9a9d4041eec14d57ea0"
+    },
+    {
+      "path": "skills/_shared/docs/report_engine.md",
+      "sha256": "8b7cb97d17fcc985bcb87b715157c0fe4964f482367b74c97d5265035ba2d438"
+    },
+    {
+      "path": "skills/_shared/docs/spec_schema.md",
+      "sha256": "25ac09f397033eb4236e9c7edcac3921004bf74f946b9aeee8cff4b5f5be811a"
+    },
+    {
+      "path": "skills/_shared/docs/survey_design.md",
+      "sha256": "4c4886fc1b3d4176f1138c29d7b6e1317a496070388d028e6ccfdf786869b682"
+    },
+    {
+      "path": "skills/_shared/publication/README.md",
+      "sha256": "5869de30385ba7c19a046a73fba00eb0e3bf5a8ce55e25cc34b7ad367383a579"
+    },
+    {
+      "path": "skills/_shared/publication/content_rules_v1.json",
+      "sha256": "75b7180e14eee68ebb8250ad838a884f4fea51676fcc0b4e3d7f1334871c7ad7"
+    },
+    {
+      "path": "skills/_shared/publication/figure_text_roles_v1.json",
+      "sha256": "fae9a503f095a7e1efb1e55ec6d33f49a2b4a0ea253301a87577cdd32b399aef"
+    },
+    {
+      "path": "skills/_shared/publication/module_rules_v1.json",
+      "sha256": "8834a61c1817043ccf138a5e4786eef1a7081c3b034494b6a8a24d262f216a67"
+    },
+    {
+      "path": "skills/_shared/publication/test_publication_rules.py",
+      "sha256": "8fad62814bfdccfd5e04a29248b9bf72abbfff1a9933bf6c16b65b6a0bd87ce5"
+    },
+    {
+      "path": "skills/_shared/publication/universal_rules_v1.json",
+      "sha256": "1bf7f77e34db922b6d944b1551d5891ade3d1eda49ebd1474643cf1e05f960fe"
+    },
+    {
+      "path": "skills/_shared/review/prompt_review_v1.md",
+      "sha256": "dd41afb25450a63083e1184c8e4137320c6e7f7ae6444cb7871e48b5ea0f5353"
+    },
+    {
+      "path": "skills/_shared/schemas/analysis_scheme.v1.schema.json",
+      "sha256": "dff5f09f697169934115b60996b12caf26390e16684abfcb3bc85b188211616b"
+    },
+    {
+      "path": "skills/_shared/schemas/baseline_table.v1.schema.json",
+      "sha256": "41970dfb8bc8255edd42541853a56fb6aea8759fac11426562169c38acd9ae1a"
+    },
+    {
+      "path": "skills/_shared/schemas/case_flow.v1.schema.json",
+      "sha256": "362ba29ff6433aae9ea8afb3e4396f6e08a7acf5b73bb78096b327b8f13fc457"
+    },
+    {
+      "path": "skills/_shared/schemas/figure_metadata.v1.schema.json",
+      "sha256": "2ce8e359836d2df45085a24fff3af5bc080a09b63f302014bb1780294b183461"
+    },
+    {
+      "path": "skills/_shared/schemas/headline.v1.schema.json",
+      "sha256": "10bb6afc6652ac92dc546501914d1d08a3c6c6de340dd91c618c1c3c8cb43737"
+    },
+    {
+      "path": "skills/_shared/schemas/literature_evidence.v1.schema.json",
+      "sha256": "95916ba5e864fd642c566e42c64b65eac89dfadee31a33c36e9f3474e4e67eea"
+    },
+    {
+      "path": "skills/_shared/schemas/llm_review.v1.schema.json",
+      "sha256": "be2d73fc496e754c4ccffbeafc0f4cc9aad045dfedc23fd3016a5339e2421903"
+    },
+    {
+      "path": "skills/_shared/schemas/module_output.v1.schema.json",
+      "sha256": "fc41b37afe5df7bed420c4e4c5710cf70a97facb711a6eaf3f98052381bb3b8b"
+    },
+    {
+      "path": "skills/_shared/schemas/publication_manifest.v1.schema.json",
+      "sha256": "e18d792172a0824e6496f17be7a1e5da8696ef588538b31ddf08e45b0770b5be"
+    },
+    {
+      "path": "skills/_shared/schemas/publication_review.v1.schema.json",
+      "sha256": "641a5bdccca09f62dacb11b8c84786b4cc7cb7d15450f701a4d529db18e2fd37"
+    },
+    {
+      "path": "skills/_shared/schemas/run_outputs.v1.schema.json",
+      "sha256": "bff15834acf1303ab08512a6f89de2cc7072449e4474339ca7e9d942adb67d85"
+    },
+    {
+      "path": "skills/_shared/schemas/study_contract.v1.schema.json",
+      "sha256": "6d0e2f62b94a757c5434db1c77a38a1d84b05fda4f624d3b5372b5effe220273"
+    },
+    {
+      "path": "skills/_shared/schemas/var_meta.v1.schema.json",
+      "sha256": "55a310770354e19d37867363748b6d670860f6ec20169c7b6be0fda0744cadb5"
+    },
+    {
+      "path": "skills/_shared/scripts/content_gate.R",
+      "sha256": "91763d3f7e29c6bf3b526b6f03c081a979cb7ab8d8cafd66622c0a6857be8b8a"
+    },
+    {
+      "path": "skills/_shared/scripts/effect_table.R",
+      "sha256": "8c90d441ef9f526587913604be8a34e4579c2ed3bcc2cdcdd08c21776543fc3c"
+    },
+    {
+      "path": "skills/_shared/scripts/forest.R",
+      "sha256": "44d389229fa9bced88fac337f28eb363d0540456dc48cd5cb7873122e61248b7"
+    },
+    {
+      "path": "skills/_shared/scripts/level_labels.R",
+      "sha256": "18e10b5d763d59e26a11172970a12af9b3b6106226ef806e4e0a7d19e32a853f"
+    },
+    {
+      "path": "skills/_shared/scripts/mi_existing.R",
+      "sha256": "a9b124559551c2e9a8a5492241359f567c5f948e22c0ae17b4c33db88ab12a26"
+    },
+    {
+      "path": "skills/_shared/scripts/model_diagnostics.R",
+      "sha256": "f55e878f4fe87cd040fd765615c0ab05db7df4c25b99b1483f0561afd35a2915"
+    },
+    {
+      "path": "skills/_shared/scripts/render_docx.R",
+      "sha256": "85462a47952575c847db8e8823cb243c9ab0371d0129ffbd739f42627bdde4ab"
+    },
+    {
+      "path": "skills/_shared/scripts/render_md.R",
+      "sha256": "b282d6985469bcb804646b6d3e1a9903ef9ff6a5bce02dc096f2ad909bd2687d"
+    },
+    {
+      "path": "skills/_shared/scripts/report_engine.R",
+      "sha256": "3c4662e08297a62dc74815eba5298190b36e3257006a9f3a9cc55b8649cb0932"
+    },
+    {
+      "path": "skills/_shared/scripts/run_record.R",
+      "sha256": "b4bb7f061c46f61d848063c5e541685c54b9538b2f671013988fdea11c559d80"
+    },
+    {
+      "path": "skills/_shared/scripts/spec.R",
+      "sha256": "2864c16621a81a35cc53fc776b0355b17ee934c27459ed649f80e55414d73c12"
+    },
+    {
+      "path": "skills/_shared/scripts/survey_design.R",
+      "sha256": "fe93030c6a3ea1bca02538551a191a2026ca6f3c84a45cb86179745d9f3d93d7"
+    },
+    {
+      "path": "skills/_shared/scripts/validate_effect_table_cli.R",
+      "sha256": "118b1c9ae6a63ecc15c3cf918d74879399fd93d79d4ed2fe60666507f54c2b2a"
+    },
+    {
+      "path": "skills/_shared/scripts/var_typing.R",
+      "sha256": "98bc07063c83ad45f8b980394536eaa475ec186052035ff6a2c67b3fe9f962cf"
+    },
+    {
+      "path": "skills/_shared/tests/fixtures/content_gate_synthetic.R",
+      "sha256": "73275d3eb4bf161eaf666ef68e3a2b156ae95c6461f9a7e0a409ee050c1992b6"
+    },
+    {
+      "path": "skills/_shared/tests/fixtures/csv_contract_v1.csv",
+      "sha256": "d2432fff7f0b7baf06a99c5b4fa613fd78786e996a05f4edc1411fcee272f1c9"
+    },
+    {
+      "path": "skills/_shared/tests/helpers/capture_smoke_commands.R",
+      "sha256": "0f97903440ad155ff7c3099f4f79bee09471d3db8022f20122bd916f174c5305"
+    },
+    {
+      "path": "skills/_shared/tests/receipts/M-01-20261016.json",
+      "sha256": "0bb2d813b23d9b23f26ce0a1ca981a571ea1c060322d27c7d8ad86f9380692cf"
+    },
+    {
+      "path": "skills/_shared/tests/receipts/M-02-20261016.json",
+      "sha256": "883d77a59d31f3ed1c9ef02e878e8970d601530dcf4c0f787a9795b38efeca65"
+    },
+    {
+      "path": "skills/_shared/tests/replay_content_gate.py",
+      "sha256": "00cc8b1c98e2f9da52874f11d50c09b554d543b7a460c7d67e92e6245fe2f848"
+    },
+    {
+      "path": "skills/_shared/tests/replay_count_metadata.py",
+      "sha256": "c297b255de544d676a7ae6f290ae66798e7833a17eeadf85353f3f52a62df1a1"
+    },
+    {
+      "path": "skills/_shared/tests/replay_m09_display_repairs.py",
+      "sha256": "83f2fddc3d74aa8db3edf23c7043c5caf1939df50ea41866ac7005400cfc211a"
+    },
+    {
+      "path": "skills/_shared/tests/replay_m09_p1.py",
+      "sha256": "8b69974eb2905f53a8897eee16d3f283a4767c7407818570b894557e509bfaa1"
+    },
+    {
+      "path": "skills/_shared/tests/test_case_flow_coverage.R",
+      "sha256": "cfffa337177b3fae5fee3b0f97e4e497701443797af2fa7e0c853ae029151688"
+    },
+    {
+      "path": "skills/_shared/tests/test_cli_false_spec.R",
+      "sha256": "d9308b8d3ae0817f20e291ad903982f85d3a6af0dee3b8b890fe0038a7e160d9"
+    },
+    {
+      "path": "skills/_shared/tests/test_cli_public_flags.R",
+      "sha256": "266725f2f1f8bffe5868ce0c6d0642c31cddac84bb7ccc51dcc2e7f9edf801f0"
+    },
+    {
+      "path": "skills/_shared/tests/test_content_gate.R",
+      "sha256": "f3221e28a03bc95b31b7d15ae72f7a9bf63762b4ed26af4ab5340b6fe065cbef"
+    },
+    {
+      "path": "skills/_shared/tests/test_content_scatter_evidence.R",
+      "sha256": "64515884a051099ebea740ef88b52a39321d152679d25be65b8a466290e9a2de"
+    },
+    {
+      "path": "skills/_shared/tests/test_effect_table.R",
+      "sha256": "86398f3d2f17f5174269e40df184f728397b6fcfd9a0e3dafb9af24f6788310a"
+    },
+    {
+      "path": "skills/_shared/tests/test_existing_mi.R",
+      "sha256": "01aa868ba2913d98abbcf7149ffc9371934800a13a821b4f373702e78b04de00"
+    },
+    {
+      "path": "skills/_shared/tests/test_forest.R",
+      "sha256": "7bb45574f401a617bbc816a4822eba510b395eab2213ec74434f59a988cf23f9"
+    },
+    {
+      "path": "skills/_shared/tests/test_integration.R",
+      "sha256": "d256b579b93eee4944bc68300a57964126cf11bb7747fa33cad302babf240d7b"
+    },
+    {
+      "path": "skills/_shared/tests/test_m09_display_repairs.py",
+      "sha256": "0c991023c7e7de3c5d8242a10f14aea31c6bfc5cd02e8a6b4eceaa50c4e41a80"
+    },
+    {
+      "path": "skills/_shared/tests/test_output_layout.R",
+      "sha256": "fa941e4940f66165ae55efcd867654360227c13b29fcca78edd7f4fc0e2f58d6"
+    },
+    {
+      "path": "skills/_shared/tests/test_primitives.R",
+      "sha256": "24e05946f0cd412c836d23082f2dd345e8a34a424c06ab559844c6cea5c94dc3"
+    },
+    {
+      "path": "skills/_shared/tests/test_render.R",
+      "sha256": "66eccb510de68ebc365ae11f2eb510f6a27aa3435732a55f7de31968cc32277b"
+    },
+    {
+      "path": "skills/_shared/tests/test_review_1134_counts.R",
+      "sha256": "04e51835085cfba78f0ca093003429938034e16031f07a0ee09cb68fb11ca15d"
+    },
+    {
+      "path": "skills/_shared/tests/test_run_record.R",
+      "sha256": "ff87b53b1e4315feac82e0f70d6100308f1cd3b0bd71e4955dd9706db3b15625"
+    },
+    {
+      "path": "skills/_shared/tests/test_spec.R",
+      "sha256": "8038f2255271a2cbe52494d1ab7f521779860043916cd676df8120eefe699a3b"
+    },
+    {
+      "path": "skills/_shared/tests/test_survey_design.R",
+      "sha256": "bb542203c470682f674a11058cc90af4103255df44be0be247958c16569ac98e"
+    },
+    {
+      "path": "skills/_shared/tests/test_var_typing.R",
+      "sha256": "313a255437a1143397e88ab5e4f74f2bacbd7d85b982f04487b5637a1605f681"
+    },
+    {
+      "path": "skills/agreement/SKILL.md",
+      "sha256": "ccd9e1ec953e6a7c258285bf429819ab84c96819a35016f2542d9f0ad0b89483"
+    },
+    {
+      "path": "skills/agreement/outputs.json",
+      "sha256": "8b58984bb443466e9cbbc09c32840fb7372b4fd0b27eb19449e33f5156a730c9"
+    },
+    {
+      "path": "skills/agreement/references/citations.md",
+      "sha256": "0d69610e7d8faaff77f94346f50d592922270478bba99df0f25732032a566c61"
+    },
+    {
+      "path": "skills/agreement/references/open-issues.md",
+      "sha256": "c563ab42ff186af4aee6b4a5f3be449e667d19efc40ee2fab500ebc98257415e"
+    },
+    {
+      "path": "skills/agreement/references/qc-rules.md",
+      "sha256": "85459f9bd47abd718b3605ca85fa3c8160c15a8a5c6b6c409121f0fa85a37013"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_core.R",
+      "sha256": "6f73250bced29eefba47762cf71eb4cd66ce7d9bd58737ad7e7ce43b12e9296a"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_plot.R",
+      "sha256": "adf70253e64f161ddb092b6504c72f7fdda73219b5af5a513c470905a5016b96"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_qc.R",
+      "sha256": "941b1758e9835902852f79e5f4d06613ae84304a0c388334a9a68baefd49f11e"
+    },
+    {
+      "path": "skills/agreement/scripts/agreement_report.R",
+      "sha256": "60e57f4b6f323321f9741026fbc4f7b816c53cb57d095a0573fac181256dd27e"
+    },
+    {
+      "path": "skills/agreement/scripts/run_agreement.R",
+      "sha256": "9c321b2ca766e729686a6e3492bfe13d7efcfbfad203b8ef8a06dd008b806ad2"
+    },
+    {
+      "path": "skills/agreement/tests/run_smoke_test.R",
+      "sha256": "b434961cf421371dabb658d183166bc1e4b9e73d88bd5f6687ab0ad3a6291300"
+    },
+    {
+      "path": "skills/agreement/tests/verified/REFERENCE.md",
+      "sha256": "197f01f7bcf4b0375541ee01c4ac4f4d31bceb33f555fc2ab2edec67e03e5b3f"
+    },
+    {
+      "path": "skills/agreement/tests/verified/run_verified.R",
+      "sha256": "09a60531ca26aea8b71d37b4b974586eeeeab4d57297e1705160b1ea10adc8ff"
+    },
+    {
+      "path": "skills/assoc-workflow/SKILL.md",
+      "sha256": "4357628f6b1765b4a21b152593b612993177cb8458d635a1549de147dfc017f9"
+    },
+    {
+      "path": "skills/assoc-workflow/outputs.json",
+      "sha256": "684ba289f57c847c6de14bd839a9dfa4f86aaa4db5f6c5dee56bd2b7ac17e1cb"
+    },
+    {
+      "path": "skills/assoc-workflow/references/delayed-entry-and-ni-notes.md",
+      "sha256": "8bdc984104ce0176c3a0cb5d5d104ea535b9542499a4917068ee08a12d9ab067"
+    },
+    {
+      "path": "skills/assoc-workflow/references/qc-rules.md",
+      "sha256": "a7d588a25ef46af384bdf3d05e433736317da018b59a99d9d6093d8cbd67d797"
+    },
+    {
+      "path": "skills/assoc-workflow/references/rate-and-cluster-routes.md",
+      "sha256": "f56f7c4591fe9853e7269c7abb3c29a4f673f36866316790f23b7b072aff5b43"
+    },
+    {
+      "path": "skills/assoc-workflow/references/reporting-templates.md",
+      "sha256": "e49b19498b9406209b509a2fff1b16de93f0f2fa807bc448470740d3b5e5af1f"
+    },
+    {
+      "path": "skills/assoc-workflow/references/sensitivity-menu.md",
+      "sha256": "02ef1fa96a8a7a47885ceae346b5c88211b38995a6b2e1a5825912cba61bf720"
+    },
+    {
+      "path": "skills/assoc-workflow/references/troubleshooting.md",
+      "sha256": "133adddfd8620166330ac330384e32d8949e5582b3cc0b9a60938e33a9fa8c18"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_core.R",
+      "sha256": "70fe6b7080b062c6a889156391cd91c3fad12f323b8caafffcf6f9529f002a75"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_grouped.R",
+      "sha256": "1b420f8c259a7dfeebe8080c20aa5be5c834afdfb3495ea3e1d4c21c83b41f7e"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_qc.R",
+      "sha256": "a49e54b7a077d5797f68cf98bf9ed341207c34887df8ae21490fea310cc88b84"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/assoc_report.R",
+      "sha256": "7a73a0d2237d189d3a39c44a78b3b6cd9e2b02aa839e1510b43a56ed5f266914"
+    },
+    {
+      "path": "skills/assoc-workflow/scripts/run_assoc.R",
+      "sha256": "d6127b7b7df9e5e05d598fa12979d328a0fed70a4840cf63ff152372ffd877dd"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/LP-CAP-SMOKE-20261016.md",
+      "sha256": "8659f3db3cf7d6e8e9de11e9f18225f8c2ad0599dea62e73986a41868ff02de1"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/QUANTILE-TIES-ACCEPTANCE.md",
+      "sha256": "c288d2cb047deb95bff6a3495abc472b3884def3d9846d8f11da161b1b25d838"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/run_smoke_test.R",
+      "sha256": "1307817ba61499e5a48f0e5a22353abdc73e9eb2e6346c2c36e7c81ef29804be"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/test_categorical_subgroups.R",
+      "sha256": "72cf9552499c4e3807dbfc1e9bc6eb922519c9e0d952c9d5c20d2a97483932a5"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/test_content_optional_tables.R",
+      "sha256": "3dd14d419c7a0a8cb560f88a8cdc2fb1ac8814d3136cc849a407c88bb917548e"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/test_headline_levels.R",
+      "sha256": "73faaf65cd5c152346761fb398e7dc39a8e55b24625bb12c5d8a4b26bdcfe57a"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/test_quantile_ties.R",
+      "sha256": "e4c02779426379905a51c260e07569d530021d4535ca95f0c92a551d0b7112fd"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/verified/REFERENCE.md",
+      "sha256": "dc530c612003c22445da5968ae4073e5049136a3c686af3f73ce2ad6580cc2a5"
+    },
+    {
+      "path": "skills/assoc-workflow/tests/verified/run_verified.R",
+      "sha256": "b5a3c975b71233004a148dc8f8ea7cf03dbf82e5bedd304818afcedcca8335d4"
+    },
+    {
+      "path": "skills/baseline-table/SKILL.md",
+      "sha256": "9184c996acaff05e0bb1919e07d833f7b2868c3a6179cf295916b619f0e45325"
+    },
+    {
+      "path": "skills/baseline-table/outputs.json",
+      "sha256": "f451a3160c04d1c651566a91a7c19129aa39529b8f3ae0fcb131aefa74a2afa6"
+    },
+    {
+      "path": "skills/baseline-table/references/baseline-table-schema.md",
+      "sha256": "ebf58c60e7bb80df2d91458eaa473dd87de23c491a78109c32bcaac205eec36a"
+    },
+    {
+      "path": "skills/baseline-table/references/method-notes.md",
+      "sha256": "910b48cdacd21fcbccef317b0fcae7f3a48ef1fb13c3719c3dd720da25e2e988"
+    },
+    {
+      "path": "skills/baseline-table/references/qc-rules.md",
+      "sha256": "15fc0a4b434041ea6e312a3e1e3b57d91ca1eefed1bc29b749b313e7cc8cbebb"
+    },
+    {
+      "path": "skills/baseline-table/references/reporting-templates.md",
+      "sha256": "a3436b587b40bf39ace4ae07fbd10e5ad7171c9f648c30e0e822f39dd2083a45"
+    },
+    {
+      "path": "skills/baseline-table/references/troubleshooting.md",
+      "sha256": "b2382fab5822b9d809efe3646aebbbacc9e7f71f1600efd255fb8f421a577305"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_paired.R",
+      "sha256": "5cc1df1e1e029ab846312ffffa61793f10249a1e22802c00cf5f05342fbac5ed"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_qc.R",
+      "sha256": "dc5a55360711357fef0b925a55df54da39665b97648803bff1e8b38856023e7f"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_table.R",
+      "sha256": "e47a5b7d6194a309c8f98e8aaacd358ff0c41496e09a571ecafb37bca16f93ed"
+    },
+    {
+      "path": "skills/baseline-table/scripts/baseline_trend.R",
+      "sha256": "eb3e6c12f945387fe53af511ee93578efed91da71ef6d0048bdd6ba16c218cde"
+    },
+    {
+      "path": "skills/baseline-table/scripts/run_table1.R",
+      "sha256": "33661ddbb63195ff3c9d8ab57b168b7968907ffc44d612e54fb23b537fb83bf0"
+    },
+    {
+      "path": "skills/baseline-table/tests/run_smoke_test.R",
+      "sha256": "b7aae8ccb84b57b862a0777851efc580a57d6dd68868d1e7798bc29910098a7d"
+    },
+    {
+      "path": "skills/baseline-table/tests/test_reader_columns.R",
+      "sha256": "4dfe40fa01728c7af76266a9f812d9f3addd9c49b1c406763310f5b205a9dd05"
+    },
+    {
+      "path": "skills/baseline-table/tests/verified/REFERENCE.md",
+      "sha256": "902c2270a8c60b57102df4f15be49d8487705c4cee711e1def9f9f395ec1ee23"
+    },
+    {
+      "path": "skills/baseline-table/tests/verified/run_verified.R",
+      "sha256": "d32c02db1723f2763c09d94d6860ce046306868f43f89a565c7c8f9b580b1504"
+    },
+    {
+      "path": "skills/causal-mediation/SKILL.md",
+      "sha256": "72b215379fc89088203b88cbdb95735f4d10c10f8f2a0cd0d4af409f94741352"
+    },
+    {
+      "path": "skills/causal-mediation/outputs.json",
+      "sha256": "699182e7efb46d29eb8ec79ae221ccbddf8e8b57ab94dea2d6ca7a84814fa172"
+    },
+    {
+      "path": "skills/causal-mediation/references/agrema-checklist.md",
+      "sha256": "987ea9edcecc021250c06d25de22ce77302eca9d069dc37724905a91d308394e"
+    },
+    {
+      "path": "skills/causal-mediation/references/qc-rules.md",
+      "sha256": "383dabb60cdb5205a638e9b30abcd4ef64f3ecace8734b38fb3bc8c3316d6873"
+    },
+    {
+      "path": "skills/causal-mediation/references/reporting-templates.md",
+      "sha256": "d1afd8ba46ce816a11eae94a769dfbf150d55296941a2f82e84f206455c95999"
+    },
+    {
+      "path": "skills/causal-mediation/references/troubleshooting.md",
+      "sha256": "315ae7bdf0d07b222f85c4c27d3c7cef52a3ac447ef03efbe20d51ada05ef023"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_core.R",
+      "sha256": "21017e7da8488b9a31b8912568cb82df204a1b64f985ca7f5d2908562dd94189"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_qc.R",
+      "sha256": "1704ea64dfabaf03d52c200c16aa5bd59b4482522a86a4e5a78001c8ac645d30"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/mediation_report.R",
+      "sha256": "a6274633338df332917b0b4096873665b329e797da874bc13e4043d936e44f6c"
+    },
+    {
+      "path": "skills/causal-mediation/scripts/run_mediation.R",
+      "sha256": "662b50db49062707097eb7ba57851983d43724aada260673229b950f72843b11"
+    },
+    {
+      "path": "skills/causal-mediation/tests/run_smoke_test.R",
+      "sha256": "c07b5f058911dc9559b14732e63d69890ceec263c1038796981939ec19bc76cb"
+    },
+    {
+      "path": "skills/causal-mediation/tests/verified/REFERENCE.md",
+      "sha256": "ed6436ac2b743825ab6a42feecd6cdfa7829c873d7690b93d16c514a1d73169b"
+    },
+    {
+      "path": "skills/causal-mediation/tests/verified/run_verified.R",
+      "sha256": "da24f8c392582acc1618d2dccea6226046b78b8d1403e261cead4f7332faf6d9"
+    },
+    {
+      "path": "skills/competing-risks/SKILL.md",
+      "sha256": "027c34f7c6adc29ef03be2f791a80cc54d91e489fb6ccaed474e12c01f6c88b4"
+    },
+    {
+      "path": "skills/competing-risks/outputs.json",
+      "sha256": "cc857e14335dd1757240aa21875a61f6e451556da420eccddb7200c3079bcafb"
+    },
+    {
+      "path": "skills/competing-risks/references/multistate-guide.md",
+      "sha256": "99f125e53e312c6c97594505cfd6de6665dba2293ef8ba7c2b01a0a30b48a52c"
+    },
+    {
+      "path": "skills/competing-risks/references/qc-rules.md",
+      "sha256": "85f57392803702aca3f37492a327397db07f4f7872a879d85660fe650d0d812a"
+    },
+    {
+      "path": "skills/competing-risks/references/reporting-templates.md",
+      "sha256": "a94eb108ef779359006eaeabca2fb6a4e4d1a0c80edb2d34a8473849c72a0e39"
+    },
+    {
+      "path": "skills/competing-risks/references/troubleshooting.md",
+      "sha256": "30c07b7700c895deda4fbc2e0b9dfc6c8a70bee5728ff74b8e88070bfa7710da"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_core.R",
+      "sha256": "29f117d7708affa4baf359c60222213b0be6be26e96b9e2a2a719c6bcba002bf"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_qc.R",
+      "sha256": "2c6f549426d0202bb67142c94a0647fbff32a373748a085c962ef5b930c03885"
+    },
+    {
+      "path": "skills/competing-risks/scripts/cr_report.R",
+      "sha256": "0846e7ae46a57e09b958b8b5582517aa7161c564bdf7c0229fbde57a225d80fa"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_core.R",
+      "sha256": "5106178568d054066fdee3779dddf89a5d9287857fb8f90ba198a53561b648f5"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_report.R",
+      "sha256": "6201db8764552df56df8d0dbb334a1d3f0cfb7eb98e8f84477945afd449f450a"
+    },
+    {
+      "path": "skills/competing-risks/scripts/ms_run.R",
+      "sha256": "d67af674942cbc0254158fcdaf5828134f6d4c9281b1aaeb4c54b5af9018c989"
+    },
+    {
+      "path": "skills/competing-risks/scripts/run_cmprsk.R",
+      "sha256": "69304906c88c16cb35be50157866ebb0b067e628a96fda187bac2fb548fe0ad9"
+    },
+    {
+      "path": "skills/competing-risks/tests/legacy_baseline_manifest.csv",
+      "sha256": "9f03f51ef71e06ae7881011e9d9c221ece354f7dda25c2889a1ae876327a9621"
+    },
+    {
+      "path": "skills/competing-risks/tests/run_smoke_test.R",
+      "sha256": "a27464c2b7955750eb48222cbc2c18d354802791f8db90707fb4b57f6c358e42"
+    },
+    {
+      "path": "skills/competing-risks/tests/test_risk_floor.R",
+      "sha256": "5abdc08c185a0e2fc52187090fcf3c3645595e7793f4029440582c8bf771e9c1"
+    },
+    {
+      "path": "skills/competing-risks/tests/verified/REFERENCE.md",
+      "sha256": "b967203bae1c4193d4de6cf2b63c2a7f7ce741e3dd12c2167a7d5458a4a83662"
+    },
+    {
+      "path": "skills/competing-risks/tests/verified/run_verified.R",
+      "sha256": "144aeacffc26cf2e132402e75b1e18f46a98f22f9928ced774a5b6c5119c4ea3"
+    },
+    {
+      "path": "skills/corr-structure/SKILL.md",
+      "sha256": "ca47c04197e6eb830da6e1eee16d2e9ef1d3926807f66a5bd9a8f1a0321e09af"
+    },
+    {
+      "path": "skills/corr-structure/outputs.json",
+      "sha256": "bcf67e763fb4ce9447f9a6061b9343ef57669dacaebbe3b241a2506beb285bfc"
+    },
+    {
+      "path": "skills/corr-structure/references/method-notes.md",
+      "sha256": "480b36be5de28501d9815d0281af3f99708d762d6c0442ac04bcfa9fc21e9277"
+    },
+    {
+      "path": "skills/corr-structure/references/qc-rules.md",
+      "sha256": "26d77aac4ba934b0cd47c331b839e4d26c27fccdd178022c55ddcf4d40f2cfb9"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_core.R",
+      "sha256": "08ab01c3df20f3e1ccf37c1cc44db4b7a560ee06238c489e4f03bbef470865ab"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_qc.R",
+      "sha256": "1423fdfc16a5a59367a6024ab9eba3c080c99ca251d40094d65dfab14318d97f"
+    },
+    {
+      "path": "skills/corr-structure/scripts/corrstruct_report.R",
+      "sha256": "2dba98916688042bead4c40ae2a75f6cb5451e209af84eb126633b83f2a0f615"
+    },
+    {
+      "path": "skills/corr-structure/scripts/run_corrstruct.R",
+      "sha256": "3a4f88ae6bdd937f5b93d99c3a0c13819e2a9a128ef11a6b24366dbaf2f65f5c"
+    },
+    {
+      "path": "skills/corr-structure/tests/run_smoke_test.R",
+      "sha256": "2fd9823517baa67008896b78ecdce9f786526b8171f45fe8c575521a24b0438a"
+    },
+    {
+      "path": "skills/cpm-pipeline/SKILL.md",
+      "sha256": "ae99ddf3d02713b5f4cf4f49f3982cb5cb4fb334b6c66013caef485a417a40de"
+    },
+    {
+      "path": "skills/cpm-pipeline/outputs.json",
+      "sha256": "8fea1740c160d0407c873838bf8bb73c853775771f306c3b75579b2179a9857c"
+    },
+    {
+      "path": "skills/cpm-pipeline/references/method-notes.md",
+      "sha256": "582779132861af3848175edb4801622e5727b14f27ab40b9df395a0767c60dee"
+    },
+    {
+      "path": "skills/cpm-pipeline/references/qc-rules.md",
+      "sha256": "cb978d0cb5f34500be35af25b48f0284808b8d244e28d6ff8485caf91d30feb6"
+    },
+    {
+      "path": "skills/cpm-pipeline/references/reporting-templates.md",
+      "sha256": "3437c15b6a2bd1b574b540896ef943ecc9eb9c8e37f5ba1db5ce742eef7bf3c6"
+    },
+    {
+      "path": "skills/cpm-pipeline/references/troubleshooting.md",
+      "sha256": "3ef4ace8285c210c54aac0d64c1125955de2792133148bae8921f86c4a872b46"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/calibration_binned.R",
+      "sha256": "998c54b5c9c1323b659e7f21538113fced1e54454091434534489efdcf9f357a"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_core.R",
+      "sha256": "821680911f0ccea3da21f985edccd12c29ce6bf0b522b606818a5f3d9fe4c441"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_nested.R",
+      "sha256": "77b24b6118983d09cd04f2ec5ebc09b773286380e96ca3a44f54457eb9a5be8d"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_qc.R",
+      "sha256": "86fe6abc8c08a77ae0d4b03c53735d847df0ea6957a2e3eda08a9721e8fe04d7"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/cpm_report.R",
+      "sha256": "ba48faaf555735470edabc10d932338f5d4a8b7699eee43e3b61bff4fe994c01"
+    },
+    {
+      "path": "skills/cpm-pipeline/scripts/run_cpm.R",
+      "sha256": "ef7a6f88b48ef9df7ac4f8ea0878a6d4086492e9e06de16106fa556a17bced7d"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/run_smoke_test.R",
+      "sha256": "3c297d8d41a10450a69fafc23e7b6a4ec53386e161546dabc8f2b3b0925b241c"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/test_calibration_binned.R",
+      "sha256": "a3f33c38483037fe26261baf4412f22ec33f6456d938a919a125dcb9fea5e934"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/verified/REFERENCE.md",
+      "sha256": "f3a74763997b59b06b863eeb60f581a2d423a470be098c6f8c80fc7634bbef84"
+    },
+    {
+      "path": "skills/cpm-pipeline/tests/verified/run_verified.R",
+      "sha256": "da0dcefc43150739036ec41723000c975b4bf6acf332837eb1a22ecb1da3e32a"
+    },
+    {
+      "path": "skills/descriptive-distribution/SKILL.md",
+      "sha256": "1322639bd3a8ffabcce291fb6621b080fc3198b711b7a22125a18e22f0bc26f8"
+    },
+    {
+      "path": "skills/descriptive-distribution/outputs.json",
+      "sha256": "e7864799d2383d6bd3454fb1a91ebd9eef8bff29b153f9461ea94d688cc8749d"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/examples/direct_standardization.spec.json",
+      "sha256": "371585c9f98b16e7b4f8dcc371b97166c8a5d3db7c7a1b56cb725d60f9231bc5"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/examples/distribution_comparison.spec.json",
+      "sha256": "d5bc0a54a1b33d8ef71de075023087641501ce03176a04e030d36bb193b77fac"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/examples/joint_standardization.spec.json",
+      "sha256": "8c67f559052d64a20e15401b8826041231f59d6e97df099ba47810a71e84636b"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/examples/weighted_quantiles.spec.json",
+      "sha256": "be45de8851a58cadac82933ea44ca5d051e232da7c256d61fc0ac05fd1dec9cc"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/method-notes.md",
+      "sha256": "c4749f95357f189518a7826a69257a39a1b6b285ebc4d26fed222b7c107d85e7"
+    },
+    {
+      "path": "skills/descriptive-distribution/references/spec.schema.json",
+      "sha256": "d84c469c727c8f0b8f3ed1bdb57582bd5da44c3b0a19a34dae77b5417570dcfc"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/descdist_cli.R",
+      "sha256": "34c2655240155170225105ef9036bc2f5cf56a0e4584a13e2a8e9a595dccbd73"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/descdist_core.R",
+      "sha256": "13e45839a66c77f40deee2d0babe276e667a05779a0d0736bf0c57ccfe60b9a4"
+    },
+    {
+      "path": "skills/descriptive-distribution/scripts/run_descdist.R",
+      "sha256": "8affbed09074b5c740f3f607395a63edabeecd2bfb7050b95e3e383c005f4857"
+    },
+    {
+      "path": "skills/descriptive-distribution/tests/run_tests.R",
+      "sha256": "4af4dddd684cc3a98330060b25f0b9086b7ee25493a98f2c134099002b727c81"
+    },
+    {
+      "path": "skills/descriptive-distribution/tests/test_harness.R",
+      "sha256": "b0212e576e2da2537d456215abc574d23368a77ddd364d27c3533cc4807243a3"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/SKILL.md",
+      "sha256": "7849c3bd6abfacf6a86b30da1799ed2a15706caaf84422b6298e5cde298c2e61"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/outputs.json",
+      "sha256": "e154d1300f089f5f650c960e85813d326c857a779a879f346eaf020cff4e20a3"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/references/citations.md",
+      "sha256": "3ba0361a9e55ac6a6fe5856937a36c54c1d8b540d1e415fd6b4508d42af872a1"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/references/open-issues.md",
+      "sha256": "4dbf8b151fb60e185e9582b6e1df1e239d79a26404c020bd3df4d250b970af55"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/references/stard-2015-checklist.md",
+      "sha256": "256ea2f85d360e2f3b4120a2bac35e1958f5fafd4b3a8281c987bdbccb65c034"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_core.R",
+      "sha256": "ccda977966f804f2e0cf9ab0425c0d3e913637d1bb0b4a7afa026b18f046635b"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_plot.R",
+      "sha256": "e6fb056d250a863eb5f2d613e4d03acab48bc576b7b367c80062208b10c8013c"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_qc.R",
+      "sha256": "b941517f97cbb1f0bff8246188226e1311e6dd41d1e114b5469e884b18ab1ee5"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_report.R",
+      "sha256": "d5d94195b23ac1cc7a92da74a8f655bd5982c921402406260e820e8601e9594d"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/diagacc_spec.R",
+      "sha256": "0f8839bca57e98e8512bf5933cf88cba2583396b4f1b9ca80c9d878d4d918cbd"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/scripts/run_diagacc.R",
+      "sha256": "08499f95386e71e8c5a6722c97fc4aaa32dd578104f0da9e27ebedd96d032f5d"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/tests/run_smoke_test.R",
+      "sha256": "7ab4b5fe9e8fb8c9adfe95743719aa8e198c2491437f814a1b8ab19b2ca86a7f"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/tests/verified/REFERENCE.md",
+      "sha256": "630ba5389ba99816533e269befa564213b5029e556192663fba07a7039681f92"
+    },
+    {
+      "path": "skills/diagnostic-accuracy/tests/verified/run_verified.R",
+      "sha256": "9ad51192adcbb04418dc531bfbf982572d5e3a14c5ace910f635b229db529e92"
+    },
+    {
+      "path": "skills/did-analysis/SKILL.md",
+      "sha256": "e3a8a296374528bf584161cb9a6c603d2b69fe2e9e5db4a84ad5bd8a9607c908"
+    },
+    {
+      "path": "skills/did-analysis/outputs.json",
+      "sha256": "94d83142a9ff879cc4c4b70fbcb3c905973ef26e8f6e8eda60eedd056405fc88"
+    },
+    {
+      "path": "skills/did-analysis/references/method-notes.md",
+      "sha256": "ce6b7995da785dec1a172cda03979d03dc3a04ec79e0b2c2cc03ec6b5bd0ca9c"
+    },
+    {
+      "path": "skills/did-analysis/references/qc-rules.md",
+      "sha256": "ccf0e2b59472ab54f20b23c23c5a6b9ff1cdba6ba6504031f929ba31820668af"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_core.R",
+      "sha256": "5a24ee5927bb66aed15c63cfae64ac604324f6911ea5a337173089bf06d51892"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_qc.R",
+      "sha256": "34255153e63e68ac112678a56563b4fff7840f8f8f6a66f7b1f206091ddd0001"
+    },
+    {
+      "path": "skills/did-analysis/scripts/did_report.R",
+      "sha256": "fc01ee0ae8b622e8fae7f9d7c1b7f5996cb3bad46bbb8b4822d0daa6e974ae15"
+    },
+    {
+      "path": "skills/did-analysis/scripts/run_did.R",
+      "sha256": "cd38efbd8af690c95e227f891e726c01e595290be229170b501d37034a0617b3"
+    },
+    {
+      "path": "skills/did-analysis/tests/run_smoke_test.R",
+      "sha256": "968a88d45580fa1ac440d67c6e21a1158b7e0684bc02df4228f393f46561d361"
+    },
+    {
+      "path": "skills/dose-response-meta/SKILL.md",
+      "sha256": "0eada32c9ca8a6c113d8025b964008c072241358d376768b9663a5acbf4716bf"
+    },
+    {
+      "path": "skills/dose-response-meta/outputs.json",
+      "sha256": "c531c2da0fa52249b897d00dc4db93b61e1f4ca26f1b9bf8d1d5cb0cecede87b"
+    },
+    {
+      "path": "skills/dose-response-meta/references/extraction-table-schema.md",
+      "sha256": "fcd22004bd65e947f7b74fec8f43ba90201770e2a36d2ed1e78ca8bfe3778ce0"
+    },
+    {
+      "path": "skills/dose-response-meta/references/qc-guardrails.md",
+      "sha256": "d52ec48ae4e3a846b9f2f05a75210f49fcd0899a0f65ecf0475eb93fa1d23454"
+    },
+    {
+      "path": "skills/dose-response-meta/references/reporting-templates.md",
+      "sha256": "8ab2ce749c7147fd6f9a98ffcd40baed0f729c521de14208623620d64fc94c1b"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/drmeta_core.R",
+      "sha256": "9c7f814c43fa52898a2ceae07c5c3e91ae4ee9770d8641db5878f18d1e16a4fb"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/drmeta_report.R",
+      "sha256": "85587d5fd9b4b65201d924e9c2bab4235a4d6a12ad36c3c6cf307d4afd626d66"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/install_dependencies.R",
+      "sha256": "1dfffe4215a699c1df2702b06d4bbaa61693dcac5eb22de8d1262932f253b9fe"
+    },
+    {
+      "path": "skills/dose-response-meta/scripts/run_drmeta.R",
+      "sha256": "d777aa3e94b402f44bd0f7e68cad444fdec6510975c3022017f8fd02af3665d8"
+    },
+    {
+      "path": "skills/dose-response-meta/tests/run_smoke_test.R",
+      "sha256": "d4ab8d08b99d11aa716f64a317559be54f6f5498d2969f063bb83b28a1002837"
+    },
+    {
+      "path": "skills/dose-response-meta/tests/verified/REFERENCE.md",
+      "sha256": "8a16b775b3fafc40495a7d7fd2cbb516905082e82e78f121a1488462cfde7a43"
+    },
+    {
+      "path": "skills/dose-response-meta/tests/verified/run_verified.R",
+      "sha256": "ffaf29b9ceb1d2e9d048512d1ac005bc2c9d917351f69670c2905a0892c8828c"
+    },
+    {
+      "path": "skills/dta-meta/SKILL.md",
+      "sha256": "bc804efafc34874cf13dccde090a7aeeeaf59bde86795c3f6de6e2cfbc8a7476"
+    },
+    {
+      "path": "skills/dta-meta/outputs.json",
+      "sha256": "5a0e4374673acbb322f5ff28a692ce9ac2a0923171ccecaa11a4a0d2368a9c9b"
+    },
+    {
+      "path": "skills/dta-meta/references/method-notes.md",
+      "sha256": "93f828fb4ffe1e22e68f74176a465c41779075ed314c3f8aee17c781ebd66843"
+    },
+    {
+      "path": "skills/dta-meta/references/qc-rules.md",
+      "sha256": "ffd7c22544e5b71d12a57881db5b0c1a37f92a2b33c8daf02573df6bcacedc6d"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_core.R",
+      "sha256": "92eeb91c88433feacef0c3e4bd0de557eeb0ab53e83b9bf4ccee658aaefc504e"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_qc.R",
+      "sha256": "1d7262143e944d6336f0312f85dcd63ee78f322cbdeb7a3d6bd44cdf077a3a75"
+    },
+    {
+      "path": "skills/dta-meta/scripts/dtameta_report.R",
+      "sha256": "8959edcb6a314fe0c784f87bdde530141b0bf13025a3e06c4344a02f5cfd18af"
+    },
+    {
+      "path": "skills/dta-meta/scripts/run_dtameta.R",
+      "sha256": "6343e22654523b2f21e35e183301dfabdd5662a3a75f5cd64d61211037c31c06"
+    },
+    {
+      "path": "skills/dta-meta/tests/run_smoke_test.R",
+      "sha256": "1e0af0ec3db9109b4b5074c474ee6dc2fe20f66cf5f160f9ae1be6af3c4017b5"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/SKILL.md",
+      "sha256": "c720d9179f12b9508551c6a0057681f3ae71967bbdc9ec525be6105f1de0c8bd"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/outputs.json",
+      "sha256": "78d088f183d054a92020228e1316e2632469fd688333712fd64d80e96a9be81c"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/references/citations.md",
+      "sha256": "2cf4befb76d47a38c67b456397981c1ddc5e2068ee869a596302bd68d81e98dc"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/references/field-conventions.md",
+      "sha256": "567cd9e3cbbdca1d961c3c483250e1254062c0f1beff6512c3c5eb4bf269ed44"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/references/guardrails.md",
+      "sha256": "928fecb0726a52b83b4ad5461a5d87548c55ea2c9886396b0d24e636e08ee6c5"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/references/method-basis.md",
+      "sha256": "60fc3af31d96e96a022b0a932fb80558ea8b10a2fe728dabdee0a794f0a7fa12"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/references/open-issues.md",
+      "sha256": "911c9bdb9f81e1b7d91620b290d1ca5f88029019d86933d3149100b846666d14"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_core.R",
+      "sha256": "eeb4a5f3278e19b37d8b12229453d21f2b2f58b3f9faeb9481e0bcf8fbaeae45"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_plot.R",
+      "sha256": "eb193bf5ed3aad18134dbcd0bc265ebc3dde5beba4cb4f273d3a413172672089"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_qc.R",
+      "sha256": "4f291e5f7419326b9ace63830c59d588af4e635746d20f3289cbf080433f4d71"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_render.R",
+      "sha256": "82d54449d5a028d566209977fb7a05d160c23ebd0d4283153c325895277a8373"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/hce_report.R",
+      "sha256": "cf1f09ce54f54a1544b5f0c31374d8245fa64324ba56ecada01faefbb82f5a35"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/scripts/run_hce.R",
+      "sha256": "ca4c7b988ed176237f457f3fc32b41e86bbd39ac6e6098359aa6a549f862b45c"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/run_smoke_test.R",
+      "sha256": "64c724e9a32361aec3f582a14581e89370350ee6dea89c260c2fe7af3a03718a"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/test_component_prefix.R",
+      "sha256": "6fa69f6944f0f08af79179263869334163bb68f52607a7b437f47c2d6dcd0f29"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/verified/REFERENCE.md",
+      "sha256": "0b018950678db6efe87606c82c692ccad049a82d33d9b343919b02eb118b5eef"
+    },
+    {
+      "path": "skills/hierarchical-endpoints/tests/verified/run_verified.R",
+      "sha256": "7d5a61f693b2a54b091e0799aa61254430f268ae47c94b4b4f61bf0579d14466"
+    },
+    {
+      "path": "skills/interaction-analysis/SKILL.md",
+      "sha256": "6169d81b91c9847224d4172a20e646f9fd4228dd1d33b07b6eab1e080a7adc06"
+    },
+    {
+      "path": "skills/interaction-analysis/outputs.json",
+      "sha256": "7ec6fa6f01f2fc3773037ef6fc022989d74f15106acb474504d11ba76f33e6d1"
+    },
+    {
+      "path": "skills/interaction-analysis/references/method-notes.md",
+      "sha256": "c1745924e4beb80860f4bf831cec2c856b78a04c63f14bf2416ead24359b76ff"
+    },
+    {
+      "path": "skills/interaction-analysis/references/qc-rules.md",
+      "sha256": "7fb9ba12a1d5d782f8bfb0f0dfe4ff6bfa9c0d1e5376f18df05918c4c0b2841a"
+    },
+    {
+      "path": "skills/interaction-analysis/references/reporting-templates.md",
+      "sha256": "04f1f2141b214c9564fdea310290ebfd4f91c83e41db63c3aef33ae764626c5c"
+    },
+    {
+      "path": "skills/interaction-analysis/references/troubleshooting.md",
+      "sha256": "ce5a877c354e901ba37d4560646f07970a6346e542885dadc9ff3d789359f8f8"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_core.R",
+      "sha256": "20a55d00574332c89562652c1187e143151f06db28fb516e329e34343f69b71b"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_qc.R",
+      "sha256": "ba751b1595b85271d03291cda65c3580102f49842fc879b5bb89c7d410e686bc"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/interaction_report.R",
+      "sha256": "9642dbca646706d7c61d5ab3c8fafeddda8986a0d9d36d27c25f55d532c21927"
+    },
+    {
+      "path": "skills/interaction-analysis/scripts/run_interaction.R",
+      "sha256": "5138a0d559972ecd7de88fa87dbc82815b7fecded0f5690b334ef54ed25d8dfb"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/run_smoke_test.R",
+      "sha256": "cbcaa36f88a00c8ee5cfc3cb66d1a338c5c23969dcb58e40981ce0d1929823a8"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/test_ci_level.R",
+      "sha256": "75a3343d11b1422c8592d8e6cb9fa4fbedfc46ef33d48748843b9becdab05df7"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/test_scale_claim.R",
+      "sha256": "0b72ab848dab7612b5acaca8560f68a5d435f3b7c4b772200286f254b13a83a7"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/verified/REFERENCE.md",
+      "sha256": "3e9705a8ea25555628f5a762712b2a2e04e86f13bb21192fcd168e56a3ab524f"
+    },
+    {
+      "path": "skills/interaction-analysis/tests/verified/run_verified.R",
+      "sha256": "604b31dacd1b7c6de962b052cb32b29be12dd0b8c0beb23a1ff09904e45d0aec"
+    },
+    {
+      "path": "skills/interval-censored-survival/SKILL.md",
+      "sha256": "23b981a75e437dfcea6436075ddae7bee96ebd3e47b375700282943eccab32d8"
+    },
+    {
+      "path": "skills/interval-censored-survival/outputs.json",
+      "sha256": "38e80d8f8c91c306aa20bf1d1ef0d0a9e169202c6c8e7b3a1a969d7d9e1d8950"
+    },
+    {
+      "path": "skills/interval-censored-survival/references/method-notes.md",
+      "sha256": "fcb026857c535287f853ebf5830cb182808d84960c99b06d272dfbd1e2688096"
+    },
+    {
+      "path": "skills/interval-censored-survival/references/qc-rules.md",
+      "sha256": "454016aaac4573f82f2e1e080c4ff4061e5dfe3f929fc449b5829b6675cbb5b1"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_core.R",
+      "sha256": "3bde3d6a194aaf7ba8a6826257013993f4243e66059928c9d959cccc72c976b2"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_qc.R",
+      "sha256": "2b1a7e95e32ebd8d599beeb1c1f3c574133f3c06e094b12c1516431db779b57a"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/icsurv_report.R",
+      "sha256": "d85c44103a46c56f3c5ff906bacc7f03526a7893256ee1aad446098c4648ec16"
+    },
+    {
+      "path": "skills/interval-censored-survival/scripts/run_icsurv.R",
+      "sha256": "88866f6f0b328be62fda9f5be03d97bc7bffeaab202518878fbe789f168a52d1"
+    },
+    {
+      "path": "skills/interval-censored-survival/tests/run_smoke_test.R",
+      "sha256": "0a588a32037163b60150db135fd676d670f34c30978dc40696f00f6adea7b7a0"
+    },
+    {
+      "path": "skills/its-analysis/SKILL.md",
+      "sha256": "7555c06d0d4d574ee2ca936f1f6350ae3165f19cdde062902e591ddaed613987"
+    },
+    {
+      "path": "skills/its-analysis/outputs.json",
+      "sha256": "b3d4d67c8f3bdb63e1fde67f984d278aa3719d1fb70c14d9a624497b841c4493"
+    },
+    {
+      "path": "skills/its-analysis/references/citations.md",
+      "sha256": "d0e912f3bcc2f37d2295cbfd34aaa1377d9d3588ac894ac540ff9ec9deb50358"
+    },
+    {
+      "path": "skills/its-analysis/references/qc-guardrails.md",
+      "sha256": "9157b5b16cdb5508c86dab149d976f385763168bf10e0d4cb1b497237b2740c3"
+    },
+    {
+      "path": "skills/its-analysis/references/reporting-templates.md",
+      "sha256": "fddac203cd8ca60e78345d98622039b3a1f44246ff0e7d1bda8bb5e84057010c"
+    },
+    {
+      "path": "skills/its-analysis/scripts/install_dependencies.R",
+      "sha256": "a5502b51904ce4dd506cafe623db61fca34be0ce1ad96f9c1c286d8f05afc815"
+    },
+    {
+      "path": "skills/its-analysis/scripts/its_core.R",
+      "sha256": "0c1147483e58de0389e3acb7d73c3baddcf6507d5ec743e4d7a0bfed22816dd3"
+    },
+    {
+      "path": "skills/its-analysis/scripts/its_report.R",
+      "sha256": "f07731e56cfaca982391500519b153abac9bc1948be6efe0a1b0427bc492bcd4"
+    },
+    {
+      "path": "skills/its-analysis/scripts/run_its.R",
+      "sha256": "27a7d77667286bdf88a1b32a61907ee9b89d3e34c7b0e2199a95424fca3f357b"
+    },
+    {
+      "path": "skills/its-analysis/tests/run_smoke_test.R",
+      "sha256": "a2be866a88e882b31744cb0b9eefc653bd1704db0b80b5d7c6653a032aa21754"
+    },
+    {
+      "path": "skills/its-analysis/tests/verified/REFERENCE.md",
+      "sha256": "68a0823d2f21c070154e601f43164af845b7a4c2f05c253bdc149632bb8a82dd"
+    },
+    {
+      "path": "skills/its-analysis/tests/verified/run_verified.R",
+      "sha256": "8530fb5abdf8433f5e9a70b49eac42809be5581ff4c541fae539a5a390f75e5a"
+    },
+    {
+      "path": "skills/latent-class/SKILL.md",
+      "sha256": "c1a0b505af74be66aec378e7c0169641764cc145ea81b3868cbe062a2bd30113"
+    },
+    {
+      "path": "skills/latent-class/outputs.json",
+      "sha256": "2a8d4a9fa877cc856f706ae6fca75461f89836adbe53bd5adb70ac190f177c95"
+    },
+    {
+      "path": "skills/latent-class/references/qc-rules.md",
+      "sha256": "07fdf00ac63806a996b6691c850cb607f3c7fa0c9128745f2a772b519d56f7b6"
+    },
+    {
+      "path": "skills/latent-class/references/reporting-templates.md",
+      "sha256": "b92b7f158c1c453d18c70fe256561337f441e357959256585060abb8c43955c2"
+    },
+    {
+      "path": "skills/latent-class/references/troubleshooting.md",
+      "sha256": "bb8f3a11cac6ed83c4b941ef631084f8a5c4e7b46e79cca2018963e419e2385e"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_core.R",
+      "sha256": "2807215d3102df402e1fb77a64eebfb8c5bbdd83875d62fa67f045f4cba48021"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_qc.R",
+      "sha256": "33788ed6b084b9284c131c7f4b5d02894a55e323967653915bb2d1d8d146d117"
+    },
+    {
+      "path": "skills/latent-class/scripts/lc_report.R",
+      "sha256": "b2bd3826eaebf004380096e1102b1e2160a88182e650dda9d614b493a4364c5c"
+    },
+    {
+      "path": "skills/latent-class/scripts/run_lca.R",
+      "sha256": "0226bec34aba0ac9a8814ddd621e043b918478a80c89472ee0aaece24f4617bd"
+    },
+    {
+      "path": "skills/latent-class/tests/run_smoke_test.R",
+      "sha256": "b47fd95a961c8b08dce809cf59a79830570c25550b19409653ef6cf344a50033"
+    },
+    {
+      "path": "skills/latent-class/tests/verified/REFERENCE.md",
+      "sha256": "60e664d43455cdaddd38c9de852f14b3f3a45dfea700698cc8a9c76358b91e2a"
+    },
+    {
+      "path": "skills/latent-class/tests/verified/run_verified.R",
+      "sha256": "f56ebf59034a41b73e2722102e91dad75ac527bb48fecf74123df55293ce6389"
+    },
+    {
+      "path": "skills/longitudinal-change/SKILL.md",
+      "sha256": "23d630c44b6e0f0a89f88adc2fdd4aa5157443f9c4b78fc00a811be6bcbad0a6"
+    },
+    {
+      "path": "skills/longitudinal-change/outputs.json",
+      "sha256": "d07586dcf1ba5fe5e6a95e212358236271fec3fde13f7f2f18df1b8d911f8fb2"
+    },
+    {
+      "path": "skills/longitudinal-change/references/engine-selection.md",
+      "sha256": "e9274bd06b4fb335c3f2ebb160085237b3ed8bf533fa3c4f1543da0011b3fe50"
+    },
+    {
+      "path": "skills/longitudinal-change/references/open-issues.md",
+      "sha256": "a6bb1622968c646447a5f11a31ff2c52412af3f462049a635918c2653c04cd47"
+    },
+    {
+      "path": "skills/longitudinal-change/references/qc-rules.md",
+      "sha256": "f33f227474b26850a12a1246253e3592c3e8b651cce1e828bbb4a50c53546325"
+    },
+    {
+      "path": "skills/longitudinal-change/references/reporting-templates.md",
+      "sha256": "61957bfee344cb95f269feea0b513e6e7b4467b0c56e97ddb5676eae7a95bb64"
+    },
+    {
+      "path": "skills/longitudinal-change/references/troubleshooting.md",
+      "sha256": "dc824c3bf0e0aeb96f4365c0f098d5804e80a87890a17e2fc8dbdcdf1045107a"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_core.R",
+      "sha256": "7d6b307976e04978bbd1ad6382add1aa14b35556c98aae052ffa00219d798a8a"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_glmm.R",
+      "sha256": "e1a4eeff18b4bf29d0ca29714f2214f81c42bc7ee208f035661419a74a1683c2"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_qc.R",
+      "sha256": "def104aaa19f658d0f8b19d7c0a5217545ea342be4bf08ec922accefe2de2aef"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/longitudinal_report.R",
+      "sha256": "ce8864484251d616ba4ded2093d964ecdb8a40a68f298b6c0364a9edc04dd814"
+    },
+    {
+      "path": "skills/longitudinal-change/scripts/run_longitudinal.R",
+      "sha256": "9e782e67ab931a091d7f049892bbe7da2060eef96be88eab7c5be6c9c74eca87"
+    },
+    {
+      "path": "skills/longitudinal-change/tests/run_smoke_test.R",
+      "sha256": "a13a90150ca95e247201e11e0d0150304048bb2cde93642ca034552ea353d01a"
+    },
+    {
+      "path": "skills/longitudinal-change/tests/verified/REFERENCE.md",
+      "sha256": "c6db37066c37cc74565196069d996f71f2d8786adba11fb6a59172ddfbea8440"
+    },
+    {
+      "path": "skills/longitudinal-change/tests/verified/run_verified.R",
+      "sha256": "d507bf287f9e393e5bc986f9d1c7b84710ffe08f4f4c7c47e9f0a35a6908f5a9"
+    },
+    {
+      "path": "skills/medstat/SKILL.md",
+      "sha256": "afacd0ae008491b7d87d1f34e8ca7dc658f9ad720f311d4980f719f526e68222"
+    },
+    {
+      "path": "skills/mendelian-randomization/SKILL.md",
+      "sha256": "fb60dc9077c2a657c7a5a21ac8e5d3be3e778c99cf79b896c5b4579ee6a33496"
+    },
+    {
+      "path": "skills/mendelian-randomization/outputs.json",
+      "sha256": "a18c4d7f33a9b740ede147643901b0fb53ee128d1db2510024187c29de229f17"
+    },
+    {
+      "path": "skills/mendelian-randomization/references/iv-benchmarks.md",
+      "sha256": "4c35b7d8a02f1a18ba98bcac55f25fb34aea070fe9306b0d179b2b13fbe39df2"
+    },
+    {
+      "path": "skills/mendelian-randomization/references/reporting-templates.md",
+      "sha256": "f021e90de075ada21f8f0e1ae32b8d1e4d2ca04d0fccbcf96434b933589d06e2"
+    },
+    {
+      "path": "skills/mendelian-randomization/references/troubleshooting.md",
+      "sha256": "c48acc6cfa7789c0177c1669962b6d3154ef348c10cb0e9dec6e579cf6eafcb0"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_core.R",
+      "sha256": "463e51c3cab6de910bd41f909f7560a0b53c08c17cc475f51bf23138041330e8"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_plots.R",
+      "sha256": "311eec2328159909ee8b778bbcb4a0e1ef6cc889ac2a5bf941b9cd3b35ee161b"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/mr_report.R",
+      "sha256": "2701fa2aec7288a9114534c3df89247968aaa4a151a88268c7eb730e4354d5dc"
+    },
+    {
+      "path": "skills/mendelian-randomization/scripts/run_mr.R",
+      "sha256": "76251d4e56b3ef119e245a9f8c68be6f45f270bc6e9e9f45d891f086b0668dd4"
+    },
+    {
+      "path": "skills/mendelian-randomization/tests/run_smoke_test.R",
+      "sha256": "63226f654dd504c805288122bdd194bbcc8f7c537b2a25ff20a1a2ccf6a60da8"
+    },
+    {
+      "path": "skills/mendelian-randomization/tests/verified/REFERENCE.md",
+      "sha256": "bf1c73f923d8f39b0fa9c52278baca88dd31f6651b48626297d39324cbc45b7e"
+    },
+    {
+      "path": "skills/mendelian-randomization/tests/verified/run_verified.R",
+      "sha256": "2a9f3aa08b2848e412bb1961431059959524b2f12e286ab7e482c849d829f76e"
+    },
+    {
+      "path": "skills/meta-engine/SKILL.md",
+      "sha256": "51eaf959c2d34eccf32411f849c26d5033829207eecd574b0bf9af967eddfc14"
+    },
+    {
+      "path": "skills/meta-engine/outputs.json",
+      "sha256": "ac0311b2532c2f8c9f57245a9fc7d1811ae0a1a76f46cd63afec1199372b654d"
+    },
+    {
+      "path": "skills/meta-engine/references/citations.md",
+      "sha256": "01a0ca0a096c19c0eb5d5822a6a1f10f4bc14a73f86cc5f567b8868edf405bc0"
+    },
+    {
+      "path": "skills/meta-engine/references/open-issues.md",
+      "sha256": "fe6fd8054c3fa255292025a6ec02fd5177a29b49093763c7bf4c10307cdab6fd"
+    },
+    {
+      "path": "skills/meta-engine/references/qc-guardrails.md",
+      "sha256": "a070e5d821c6941563415b50a4b5793025ac9528c89c694a6ebd8526733fb25e"
+    },
+    {
+      "path": "skills/meta-engine/references/templates.md",
+      "sha256": "d556c4090899438d273bcdc81863787216b92428ea7039c0fe1cabc469bb45e8"
+    },
+    {
+      "path": "skills/meta-engine/scripts/meta_core.R",
+      "sha256": "f7f09f3ba4c0d794a70501e944bf65218d2785b731efb91aef0d615c915a3c32"
+    },
+    {
+      "path": "skills/meta-engine/scripts/meta_report.R",
+      "sha256": "bfa4bd68e2143e616b568a31a9f75312780b4135583ef5fcff8c4af74a4cd319"
+    },
+    {
+      "path": "skills/meta-engine/scripts/run_meta.R",
+      "sha256": "f2d58dcf4d015cec46a7ca878527134701e46f895902ad35d6d380e0f9f3b2f6"
+    },
+    {
+      "path": "skills/meta-engine/tests/run_smoke_test.R",
+      "sha256": "dc37a7d0301d87014ccdfcf91b61f8d11912cb23c49fe5ee164af072e7ef8511"
+    },
+    {
+      "path": "skills/meta-engine/tests/verified/REFERENCE.md",
+      "sha256": "a6e63c91e7fea8a1e76e80c576e907378cdc8128126d2a2d3e2240456c8fef96"
+    },
+    {
+      "path": "skills/meta-engine/tests/verified/run_verified.R",
+      "sha256": "68d1691ef50bcb6a870010b2d66d67a25cb608a6e0ebd6ef5c3d11cf67a85502"
+    },
+    {
+      "path": "skills/missing-data/SKILL.md",
+      "sha256": "32d3e2a1faeb848f7b6d5f99be67195e171a07683c9a9c9085b9ed9b0324d801"
+    },
+    {
+      "path": "skills/missing-data/outputs.json",
+      "sha256": "6a81d7c9ab8f813319c7824ce9df8e4305ec0362ab1eca37faef5bfab5f549e3"
+    },
+    {
+      "path": "skills/missing-data/references/imputation-model.md",
+      "sha256": "538d32e7ec7e0f09b75c386fa8ff7e4635ebfaf9c42d88f49b42f76bd8515017"
+    },
+    {
+      "path": "skills/missing-data/references/qc-rules.md",
+      "sha256": "ac916f2e638878e082240e9fcd8065fda7a995f3121a536b82d68d1639792491"
+    },
+    {
+      "path": "skills/missing-data/references/reporting-templates.md",
+      "sha256": "2b792dfe39975b84de63da7524f5c72e99675a75afcff48cda213fdb063ae5bc"
+    },
+    {
+      "path": "skills/missing-data/references/troubleshooting.md",
+      "sha256": "7d0b3caa4f3ba3d0777add1cf3731623579b8289b9cc4d8b9d39a2cf51035fe1"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_core.R",
+      "sha256": "c63e8afe7bb7e4ec34563eb545f5fa226aa08d01e083184477f408b9157fe606"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_qc.R",
+      "sha256": "f40ab2365b6d03463da3af1c2998075e7a8a15cda7d56ac881fdfff92ddb1b63"
+    },
+    {
+      "path": "skills/missing-data/scripts/mi_report.R",
+      "sha256": "73481efaa9ef817e0a31660ed4e00c696369b185821efe83963f8913ac6f6f57"
+    },
+    {
+      "path": "skills/missing-data/scripts/run_mi.R",
+      "sha256": "6f989c12e0b94b9267cdaa7d3babfebc443af7719eec2d16f461858844aa1941"
+    },
+    {
+      "path": "skills/missing-data/tests/run_smoke_test.R",
+      "sha256": "32d87b0c5fbd0a8d3c5e84f41825ddec062cab4d31f70e5045dde464617e88a2"
+    },
+    {
+      "path": "skills/missing-data/tests/verified/REFERENCE.md",
+      "sha256": "d17a65d36e3952dc8dc326f71c3e2f3b201808cadc53618ed721b15894de27cb"
+    },
+    {
+      "path": "skills/missing-data/tests/verified/run_verified.R",
+      "sha256": "33cbf4a114db8d1c49e1482602ae6b025845d15c2e95f3dd0d6f677343d880e0"
+    },
+    {
+      "path": "skills/network-meta/SKILL.md",
+      "sha256": "2846065fb7c343aed80e870e7ba8c494f13bfe5a49349b9d6eadf1e8f7357cb4"
+    },
+    {
+      "path": "skills/network-meta/outputs.json",
+      "sha256": "d979e99bb2f283f00e93a65319d2488e6c3d4070b793d36a7b0fb3fd27a118b8"
+    },
+    {
+      "path": "skills/network-meta/references/citations.md",
+      "sha256": "72ba85788d7fdcb619e2623846681ccb32cc492229f39204c63c700c10b8bce7"
+    },
+    {
+      "path": "skills/network-meta/references/qc-guardrails.md",
+      "sha256": "a710db26e1db6d42be684b4a11858723215875eef0844bdb88fa706455e208a1"
+    },
+    {
+      "path": "skills/network-meta/references/reporting-templates.md",
+      "sha256": "ac6b78b6e655e6942edc07424f602ff0709688e209fe31254fbbc81a2c6c9362"
+    },
+    {
+      "path": "skills/network-meta/scripts/install_dependencies.R",
+      "sha256": "c7c8e3cbde6defe909d2207001a21a250cb2cb5bfc021a2e009f04fb91b6afd0"
+    },
+    {
+      "path": "skills/network-meta/scripts/nma_core.R",
+      "sha256": "daf3cfe4112e6d3a793f3fc17175c08272d249e25a39a8845a3b29dc11c659aa"
+    },
+    {
+      "path": "skills/network-meta/scripts/nma_report.R",
+      "sha256": "fc31f77030e1c13e9df7ade28751a3561a25b62b38a2ff8c1bbb12074fd07873"
+    },
+    {
+      "path": "skills/network-meta/scripts/run_nma.R",
+      "sha256": "3aaa2f1eb47c12009200a4f047119bf10e5633f092c4512dd02899d7dbac73e0"
+    },
+    {
+      "path": "skills/network-meta/tests/run_smoke_test.R",
+      "sha256": "59e90ea5ecfbc08d753d034266a047e2ecb288426e1f2ca1cda79b07c4efef7d"
+    },
+    {
+      "path": "skills/network-meta/tests/test_content_native.R",
+      "sha256": "89f8032cb6df3f82940b4ebd554566779936a7877e4387058bf7f2956512c8d7"
+    },
+    {
+      "path": "skills/network-meta/tests/verified/REFERENCE.md",
+      "sha256": "a513f9a1156712b838f7278bb55a4ae0cba3dde774c2f73b769b021abddbc0f5"
+    },
+    {
+      "path": "skills/network-meta/tests/verified/run_verified.R",
+      "sha256": "2c0d2a211a3167f6bbf36475fc891cb5dc0a5377f5264f16776c4d9b79892411"
+    },
+    {
+      "path": "skills/ordinal-regression/SKILL.md",
+      "sha256": "25d713189f17f7f6c1910d309f348432579855ce6dca9f53bde7dffa5c9e2a00"
+    },
+    {
+      "path": "skills/ordinal-regression/outputs.json",
+      "sha256": "467e0f9cf8914485d7872e321f55f47793e94ff73b9f711168f029baf80dac30"
+    },
+    {
+      "path": "skills/ordinal-regression/references/method-notes.md",
+      "sha256": "e4a9190fd1a03932841f028881b674a8577ccb8f0cd94682457334297ebb9d91"
+    },
+    {
+      "path": "skills/ordinal-regression/references/qc-rules.md",
+      "sha256": "134ae957090c99cbd31c6b16a6e066633b72b22ea66aeca421b12a675799c8bc"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_core.R",
+      "sha256": "560c8444e325eb773ef19b6ab1d498f99710c46e359707124cfa526b91b61818"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_qc.R",
+      "sha256": "f36f5195fef68bc7908ca9e172ea473b5a048273eaaafe50d22792962ffb1eb2"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/ordinal_report.R",
+      "sha256": "ddd15469b3b1f324376db7c60576691040e4e3aef1e50f1a9c860b7010ede24c"
+    },
+    {
+      "path": "skills/ordinal-regression/scripts/run_ordinal.R",
+      "sha256": "40637c1c1874dc88a7474abe050cdb87a49eeab336a61929f04a60a418948c93"
+    },
+    {
+      "path": "skills/ordinal-regression/tests/run_smoke_test.R",
+      "sha256": "2153f8042b5d5b6eb0ac68d5a91f01ec71dada28e21f53458427583d67b6f50e"
+    },
+    {
+      "path": "skills/propensity-score/SKILL.md",
+      "sha256": "28760e34ee99aaec401ab8cd8371f5e3c5540f988a88d20bfa32638c7c62c0d3"
+    },
+    {
+      "path": "skills/propensity-score/outputs.json",
+      "sha256": "89dcaed6a2b3f86a7961db65ddb1f0f20412ebb19e7e986df797ab43439266a3"
+    },
+    {
+      "path": "skills/propensity-score/references/qc-rules.md",
+      "sha256": "933c8ad438db2de219b9878847981a23e18cb45f96f98361cc17558be12f6481"
+    },
+    {
+      "path": "skills/propensity-score/references/reporting-templates.md",
+      "sha256": "5558c35ea73c879369da92d774b3139cdb1e54a5113719ee5100fa536b3e53d2"
+    },
+    {
+      "path": "skills/propensity-score/references/troubleshooting.md",
+      "sha256": "25b2af61f4b5e6c12b0a74a96db2d4d42268d14a731f66fe9082e70e5fcd508a"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_core.R",
+      "sha256": "d5eaa1d93eaaae2e917ff03f335943ec788855cbffae724a23f3be4d0b679ad9"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_qc.R",
+      "sha256": "7b0d374c2bef8153e4cfa0bc2440ab6a3b9ac546026f3ddde399927f89ebfc3b"
+    },
+    {
+      "path": "skills/propensity-score/scripts/ps_report.R",
+      "sha256": "d4d00489180edc7a74fa1dc4882bf4673fcec3cea4c6e5f4f4267308dd5b81a0"
+    },
+    {
+      "path": "skills/propensity-score/scripts/run_ps.R",
+      "sha256": "3614f895ce039c296567200aaeae7aede16f6e393cfe65af53b125859f0fade1"
+    },
+    {
+      "path": "skills/propensity-score/tests/run_smoke_test.R",
+      "sha256": "2d14af6e2667edcbced391199fabceafc0a03dd94eb202d1c075b75265634cbe"
+    },
+    {
+      "path": "skills/propensity-score/tests/verified/REFERENCE.md",
+      "sha256": "043d41916a5822652701a0a4c585c79c3540d31172559bbc535bbd0661b7db5d"
+    },
+    {
+      "path": "skills/propensity-score/tests/verified/run_verified.R",
+      "sha256": "5626b053b2c48c58c1f42e19d66a03f595944e758c58efdb8074e47ed89aee23"
+    },
+    {
+      "path": "skills/quantile-regression/SKILL.md",
+      "sha256": "b4ec91417f730acaeb3a367614c436a3d4831dc55fbb5367cb4cc0e7713f6947"
+    },
+    {
+      "path": "skills/quantile-regression/outputs.json",
+      "sha256": "b329ae5709e9d4de835c9327bd0789c295085f767086bcd160681eec6a8147bf"
+    },
+    {
+      "path": "skills/quantile-regression/references/method-notes.md",
+      "sha256": "ea839fd8a7ea14853c3de28f288f1830cc4f094df0183a094a2b2d0dbe42fc8b"
+    },
+    {
+      "path": "skills/quantile-regression/references/qc-rules.md",
+      "sha256": "46a792905fe9e1f4a9a03c5940b92ffe1317d7c5139233c69270af621946ac53"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_core.R",
+      "sha256": "d402bb3038c5e432bbfc478b7f9bc23d3981eb7fb94915ad035fdaa1abeb44e3"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_qc.R",
+      "sha256": "f22cfee01b618ad4f860a141626459bbaea6a076d56af606f3b149f4c09a5695"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/qreg_report.R",
+      "sha256": "8b77ebf0d7307253396e685e9cb9caa38f7dedaf4d07b0197696a864f1a684e6"
+    },
+    {
+      "path": "skills/quantile-regression/scripts/run_qreg.R",
+      "sha256": "e8830db83a1e31d65ee5ab1ab279f6fe724b444b5ca0b731154c9f1bf987b9c4"
+    },
+    {
+      "path": "skills/quantile-regression/tests/run_smoke_test.R",
+      "sha256": "91987ac5c249fdfb663a7114b6dd7f572500a24a5e618cac2ef78b812cd445b2"
+    },
+    {
+      "path": "skills/rcs-analysis/SKILL.md",
+      "sha256": "3a70c9fe1033df04e2224918ee43e37ac5393b85e85adfa2764a2a5b8f9b015b"
+    },
+    {
+      "path": "skills/rcs-analysis/outputs.json",
+      "sha256": "6f251a6bc1b0bece713162a3b8d551b23afc1fdef60f06a600d5480a3bd7d9a9"
+    },
+    {
+      "path": "skills/rcs-analysis/references/figure-grammar.md",
+      "sha256": "26c61e030c194aa65fd029a5ac2023d2a4e785ffe59a3b6940e3b4941fb53aef"
+    },
+    {
+      "path": "skills/rcs-analysis/references/method-notes.md",
+      "sha256": "50ae01a98077e2c9651a20cced311603fe93d40a55d6f6e9a1ce48717f2a4595"
+    },
+    {
+      "path": "skills/rcs-analysis/references/multi-stratum-screening.md",
+      "sha256": "1dc0df4625423e6164f9567b303ad57f1be2f4f882e85e53b937cca74d87f012"
+    },
+    {
+      "path": "skills/rcs-analysis/references/other-software.md",
+      "sha256": "0d1a7c23f76e604eb0f81ad31e71bfb5b4c8a325cb92dab56632546eb0208865"
+    },
+    {
+      "path": "skills/rcs-analysis/references/qc-rules.md",
+      "sha256": "535f491ad314786f98d1b4a37cf7c80b2ede41acbd180b44584ce3801dea7a51"
+    },
+    {
+      "path": "skills/rcs-analysis/references/reporting-templates.md",
+      "sha256": "ec3c488370964e9963787b08ef664c4209cd361760584aedd6e7108cc39cf992"
+    },
+    {
+      "path": "skills/rcs-analysis/references/reviewer-checklist.md",
+      "sha256": "0c0338a8ea22ef95e29e6667101bf74935f8366f530307b09bbccf56137f9e0a"
+    },
+    {
+      "path": "skills/rcs-analysis/references/troubleshooting.md",
+      "sha256": "5030b0bbb5982ebb3c36224dfce220a15e11a3c7004fc27e506d1829ebd55131"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_core.R",
+      "sha256": "9cd979ebd255fcc24ac616a2c2dd241aa98e5ada45fe3abb1400e6ba16bb6fd9"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_report.R",
+      "sha256": "6a24afeefb7b60cb8710252806859daaf176d13c409d0e7457a744659de2b7b0"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/gam_run.R",
+      "sha256": "6cb58514b05e9bbfc9705380fb72a6daeae856df842cf45fd46f01318e588713"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/install_dependencies.R",
+      "sha256": "a736ab1e98428b5ca674bbcbed83c4e4fe1e79380f5140d7f09944dfb85f2a4b"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_core.R",
+      "sha256": "74c59c0163139de11d787dbe1fede8e0180748d855e1c9fad7a7667920b27542"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_plot.R",
+      "sha256": "ee44282b782c3b1ad03eb4371f88f001b1dfaf0b99b999d3a75caf5426a37f31"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_qc.R",
+      "sha256": "568aeebef630accae53d85c3da082af53594bed410b24554e2037bded9d8dee4"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/rcs_report.R",
+      "sha256": "c020d5d304da65116f4d41c7a047a02f4d87e91d976fa17f099275f4c034b5cd"
+    },
+    {
+      "path": "skills/rcs-analysis/scripts/run_rcs.R",
+      "sha256": "04092a6a02f3318c9ca10717d6b8f8e337501e0b3ad840f16ce2402788b3e57a"
+    },
+    {
+      "path": "skills/rcs-analysis/tests/run_smoke_test.R",
+      "sha256": "e165b109fece9deaee42459b888b301c089b72a6ef531ff737e8c8c536a257d3"
+    },
+    {
+      "path": "skills/rcs-analysis/tests/verified/REFERENCE.md",
+      "sha256": "c07b817434255e029bd85862fdeaf7b9538eb8478ae396178b90b35d8b45e512"
+    },
+    {
+      "path": "skills/rcs-analysis/tests/verified/run_verified.R",
+      "sha256": "8c3b988cdd40e97979646a67d1b4f385bc73e8565fa76add4e5a524299e3f349"
+    },
+    {
+      "path": "skills/recurrent-events/SKILL.md",
+      "sha256": "8c9a193d5bc0fdb3fd6eb75c1b2380a40a29e997b25b425f5ea9faf6e3256e83"
+    },
+    {
+      "path": "skills/recurrent-events/outputs.json",
+      "sha256": "f5d4bf30d28619c8f2b1166d7807602da96da91f1031ffd8629c421c4363e088"
+    },
+    {
+      "path": "skills/recurrent-events/references/estimator-choice.md",
+      "sha256": "fe361ad9507deb6406cc6326dd8826bf02b89bb67b3b59102323809679b1e880"
+    },
+    {
+      "path": "skills/recurrent-events/references/qc-rules.md",
+      "sha256": "2a7bca728dfe599835faf949ca538b299118ad838384375a17e8a37c37d31075"
+    },
+    {
+      "path": "skills/recurrent-events/references/reporting-templates.md",
+      "sha256": "c7556334d236bc47cbd79bf98c8c1b00473f79a7dd588a2c3b24618726038d7d"
+    },
+    {
+      "path": "skills/recurrent-events/references/terminal-events.md",
+      "sha256": "b6c4e2e4d89ba8e609fbe97be94132f2a2ce68ffaa466b7953b384d67a10a23c"
+    },
+    {
+      "path": "skills/recurrent-events/references/troubleshooting.md",
+      "sha256": "08d10edf5efb33939afdcdd63534fec3ed94de4fdc5e47f472e86946897264de"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_core.R",
+      "sha256": "a90dbeb9fbd3203da0eb448f226a2d6004505e377b73b6bfb4ba1b553af3ff29"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_qc.R",
+      "sha256": "c63edad7dde94a435768034de4e8b16aedc4043967bc84cf996a044ffc6a61d8"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/recur_report.R",
+      "sha256": "f843a132df9a77a2ade3ec2347d1d3d5f04866e5353f4c40e1d9a41caa2dc22e"
+    },
+    {
+      "path": "skills/recurrent-events/scripts/run_recur.R",
+      "sha256": "cb098cf9a23f15b7fb6551c496b879e59ebed86c72a7d891f7350d3106840757"
+    },
+    {
+      "path": "skills/recurrent-events/tests/recur_testdata.R",
+      "sha256": "2a4897588b89aa4927ee937419991ba63fffbcc321b9090187377b573b86420e"
+    },
+    {
+      "path": "skills/recurrent-events/tests/run_smoke_test.R",
+      "sha256": "50431f941d9ad838a1a9f481319e8708836c9b70010f1ff9cad5b8c9c25684a1"
+    },
+    {
+      "path": "skills/recurrent-events/tests/verified/REFERENCE.md",
+      "sha256": "bfce116b108ecebc04ba985aac226a30b829172ee760460246d2aaa62061e9df"
+    },
+    {
+      "path": "skills/recurrent-events/tests/verified/run_verified.R",
+      "sha256": "0ef570768a48403d143d9e0df93f4fabd5ad33e987345c7c1526f2b5111c87f3"
+    },
+    {
+      "path": "skills/sample-size/SKILL.md",
+      "sha256": "ff1e5a442da77f08196d90db0779173d9b746caad1851dbceef03b65236cd0da"
+    },
+    {
+      "path": "skills/sample-size/outputs.json",
+      "sha256": "b8f3f2419ba015ab75b8ff4f08aa0dc8165a94f908afa41bfe7f2cbc2744402b"
+    },
+    {
+      "path": "skills/sample-size/references/formulas.md",
+      "sha256": "62229dcc9c21b5ede2128e0be6edcee823b226fa1739ed758ca33fff13e29f92"
+    },
+    {
+      "path": "skills/sample-size/references/reporting-templates.md",
+      "sha256": "48cfcef22c0caaf47e988cb59a65778a04e03ad12debdbb2897a376e18794bf4"
+    },
+    {
+      "path": "skills/sample-size/scripts/run_samplesize.R",
+      "sha256": "aac569f63f3b5323f7a0f434a179ba5c1bb88dd5869a99a5fff79fbabd1cf99a"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_engines.R",
+      "sha256": "d4fb09eba35346047ce4f7a10e8f759a3c87e2b308088a3b37b56952cd1c98bc"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_engines_designs.R",
+      "sha256": "0e34f3dc456cc4920b415d950e014fce9c7f79cc418e3b0732706c31aaf66ff5"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_qc.R",
+      "sha256": "927b67fbf967b24dc68bfb8f487aacb0d2ac2451d18905b2dc7ef0f1b9c4a02d"
+    },
+    {
+      "path": "skills/sample-size/scripts/samplesize_report.R",
+      "sha256": "a57a06c4ccc0a675dc9e47a9205baf1bbf729f205d4fd31c33af383e935d0903"
+    },
+    {
+      "path": "skills/sample-size/tests/run_smoke_test.R",
+      "sha256": "2de0cc96f556d1e44a7ba050a81ed8218da52d0be89d6eca15fc38a31f945aaf"
+    },
+    {
+      "path": "skills/sample-size/tests/verified/REFERENCE.md",
+      "sha256": "1d25a22e2dc5a96e78887952ec24893c6366a31e1e2001622911fa8c4bac8f58"
+    },
+    {
+      "path": "skills/sample-size/tests/verified/run_verified.R",
+      "sha256": "796b5f06fa762745ca7df9eab4c4488ab0e7bc72d6e5b597dbf88f8d37acca4e"
+    },
+    {
+      "path": "skills/self-controlled/SKILL.md",
+      "sha256": "724a5f400596c297d9e1983ec8aeacf692159e413398efbce43eaf9b0130bfa9"
+    },
+    {
+      "path": "skills/self-controlled/outputs.json",
+      "sha256": "4ba10eb4d27acdf429e8566aed45ef0d05090bdea3f25aedf538f09c1e8db23b"
+    },
+    {
+      "path": "skills/self-controlled/references/assumptions.md",
+      "sha256": "8e8b62a626ae5124bedcab2bb994161be004bd89ba974fb19bc237dec4c212b7"
+    },
+    {
+      "path": "skills/self-controlled/references/design-choice.md",
+      "sha256": "3c130261476e56943bc0f73dc10898ae83a015aefb299e5cc0f4cf8c935dcd1e"
+    },
+    {
+      "path": "skills/self-controlled/references/qc-rules.md",
+      "sha256": "1a9f02aec1aa0e61e0ce8e52413dc538b706802ea760892a49c9d75d231fa347"
+    },
+    {
+      "path": "skills/self-controlled/references/reporting-templates.md",
+      "sha256": "17421ee81284dd19433e92475e97ed5c8e62eaf661e753a123f637ba103485ca"
+    },
+    {
+      "path": "skills/self-controlled/scripts/run_selfctrl.R",
+      "sha256": "f217a1c5b705d21f78e4fc4fce2b5288395813b4c18f9aa80fccad289db5169f"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_core.R",
+      "sha256": "ef7bbb5f2abc92b2e6731b2b02a068ee00b47527d91b4be20419356972a330da"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_qc.R",
+      "sha256": "230e72d396a6946d32e69efd405577113c408c8700424076e1031ee2a947ce8a"
+    },
+    {
+      "path": "skills/self-controlled/scripts/selfctrl_report.R",
+      "sha256": "0da25d71c31365f208b19e6a4523b72066e7e9f616b89685b2a122b92dc4d945"
+    },
+    {
+      "path": "skills/self-controlled/tests/run_smoke_test.R",
+      "sha256": "80d801cbd035606686419cc0ccda942afb87b92617a24de6b94529c44d8e6cd6"
+    },
+    {
+      "path": "skills/self-controlled/tests/selfctrl_testdata.R",
+      "sha256": "207387cf3859a8eab63f96cf603b024b6591a34660e88a7cad287593f6a46a78"
+    },
+    {
+      "path": "skills/self-controlled/tests/verified/REFERENCE.md",
+      "sha256": "9175156b11882e7c61d391a2fa6930ea8dbd0d44299b8a18aa30302717f99dfb"
+    },
+    {
+      "path": "skills/self-controlled/tests/verified/run_verified.R",
+      "sha256": "a80324fb29195515241f10c0b4bf7c410262d72d902a7babc55a64e4f4d5df16"
+    },
+    {
+      "path": "skills/survey-design/SKILL.md",
+      "sha256": "0f46f85ce4a8ef1bc9838c5ea0e08cc1b29829ee67401f66e5fb1add805bd609"
+    },
+    {
+      "path": "skills/survey-design/outputs.json",
+      "sha256": "88e679fe3cde31c170371cb66010e857e8e5464cf607efc50c98dd9a671f625c"
+    },
+    {
+      "path": "skills/survey-design/references/nchs-rules-cheatsheet.md",
+      "sha256": "fbee461ed319de0c230e192762329a8cbabc9ae4061b56418647b60e81544d06"
+    },
+    {
+      "path": "skills/survey-design/references/qc-rules.md",
+      "sha256": "85d5cf23874e18ab2efc7941936ae3a1b0d9ed77d8a07a0334d40fc5ed9bce7c"
+    },
+    {
+      "path": "skills/survey-design/references/reporting-templates.md",
+      "sha256": "04a64c7202fe684b9e6bdb77d0c4638cc91d5495f858207b39edf8cb715fe883"
+    },
+    {
+      "path": "skills/survey-design/references/troubleshooting.md",
+      "sha256": "5c8bb72f29805d37957b7ca338b56bab0869a5c130353b9b577f40d532654d26"
+    },
+    {
+      "path": "skills/survey-design/scripts/install_dependencies.R",
+      "sha256": "ae3fe790b2efca0ac7736eb35f27e2862dcbf3512e7c432c75a67270c2d16bec"
+    },
+    {
+      "path": "skills/survey-design/scripts/run_survey_audit.R",
+      "sha256": "deaf46e65670a6025361c8e33277a5145bf377c4f83481d5f6a42ffe8aa869ed"
+    },
+    {
+      "path": "skills/survey-design/scripts/survey_qc.R",
+      "sha256": "7edb27d24a68b8fd5b50ea957bfc22275c9ea77bd9ca84091799c7c478719a12"
+    },
+    {
+      "path": "skills/survey-design/scripts/survey_report.R",
+      "sha256": "5b5da0d5a194a9869c5366241b8531b2638ad9cc45b035dd828fca5fbe751436"
+    },
+    {
+      "path": "skills/survey-design/tests/run_smoke_test.R",
+      "sha256": "f9cd6d2ef493f9d707b187cbdf3514fbaa54b1a0c28678ef68b2bb187ad133db"
+    },
+    {
+      "path": "skills/survey-design/tests/verified/REFERENCE.md",
+      "sha256": "ae477c47ebd6e312a0cb951949b76a2b18935a6bc73b8f442a3b610029d8a00d"
+    },
+    {
+      "path": "skills/survey-design/tests/verified/run_verified.R",
+      "sha256": "0baa3c8e6189dd4323540209564dbb32598aab8345e6150f4c8a75bdac894663"
+    },
+    {
+      "path": "skills/survival-nonph/SKILL.md",
+      "sha256": "deb5908f3de63f63be5649d4b8707842000d3465c2ae46fe026eb93a19f2d2e9"
+    },
+    {
+      "path": "skills/survival-nonph/outputs.json",
+      "sha256": "dd30ec3774e257df8f603bd043d04ab6fe9a63f63ad08f638f3d9c33a3031ad4"
+    },
+    {
+      "path": "skills/survival-nonph/references/qc-rules.md",
+      "sha256": "64eb07ce3a7eaf16df3cf2fae4b14dd96187177056b831942d5d937a0988f6cd"
+    },
+    {
+      "path": "skills/survival-nonph/references/reporting-templates.md",
+      "sha256": "ae2c6abc3e74092dff32bde6494845090c1e0bd4624f40c42671ab3b1e06f548"
+    },
+    {
+      "path": "skills/survival-nonph/references/rp-engine.md",
+      "sha256": "75ec6cdae96b9fbd1b592176a172b3aa7adfca352771a4fe31de3d1d6e1d50f4"
+    },
+    {
+      "path": "skills/survival-nonph/references/troubleshooting.md",
+      "sha256": "49475e18b5b0b623be5b7afcfd300668d8f5d2bb4cef32515475043a402bd62e"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/km_descriptive.R",
+      "sha256": "486ff5f1e573cf353aa78db7022bb9d3b7be0e14091db716d5fec92b7be55cae"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_core.R",
+      "sha256": "7b9bc7db2e286f05a9e341712235adc4ea2784cea882d390064bcf52d9c2bc04"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_qc.R",
+      "sha256": "71bcc1b0c3a2ad178f0fdd8efe313d7a1b90361872370b3c50c66d3bc2969a3d"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/nonph_report.R",
+      "sha256": "aa3a08f34c6928fbc20a1a861003e0b712d5b161be4ae616a16cce651cf91758"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_core.R",
+      "sha256": "6b22aa61b45c3879e3873f2952eebc04e29e4953da3a05d43787101bf3a399ae"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_engine.R",
+      "sha256": "a61c3c4fa9b1dd8dffb571fee8eda7e127a4b3e3f3883e7bd4a6bdc556db2178"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/rp_report.R",
+      "sha256": "be810b87697cef2e5d5f11998df9c2e542f28096cb6b3ddd3470699fb4349303"
+    },
+    {
+      "path": "skills/survival-nonph/scripts/run_nonph.R",
+      "sha256": "112f929f8679ade8775dbd039ec3e6cd2d616638855b2a8fde5292bb425e766a"
+    },
+    {
+      "path": "skills/survival-nonph/tests/run_rp_smoke_test.R",
+      "sha256": "0800287f0d545ec63cae30f79d17c8430af777bf802fa43c17a2d422a4b54e4e"
+    },
+    {
+      "path": "skills/survival-nonph/tests/run_smoke_test.R",
+      "sha256": "521e97096b116da47ebd31bce480fc9a6fa1ee1dae0e6ed3972533fe60b2c3dc"
+    },
+    {
+      "path": "skills/survival-nonph/tests/verified/REFERENCE.md",
+      "sha256": "4f8abbeba22e837912fcb7429329adf1e9cd6347fff503fb9715eebac0e95694"
+    },
+    {
+      "path": "skills/survival-nonph/tests/verified/run_verified.R",
+      "sha256": "f93b0d40e3c3ceb5d26b4529adba46bf62963b089490e3ecc15f0915998e9e86"
+    },
+    {
+      "path": "skills/target-trial/SKILL.md",
+      "sha256": "feca27bd83e20d324f71d8a4abb4f0ce832da53842730a6d84eed3abb9e50995"
+    },
+    {
+      "path": "skills/target-trial/outputs.json",
+      "sha256": "cafb6cca1fbd9209f5ce68e42434920a6daee0dc4263fea5826f4eb95852d4db"
+    },
+    {
+      "path": "skills/target-trial/references/qc-rules.md",
+      "sha256": "d58cec5e87310b7860256a46094e8a69c833164277f7612e05103f2af69df228"
+    },
+    {
+      "path": "skills/target-trial/references/reporting-templates.md",
+      "sha256": "8f81a9e6871fde59c25b8e6b770493437d500cd9704f8aaf4866a30223bd4e30"
+    },
+    {
+      "path": "skills/target-trial/references/troubleshooting.md",
+      "sha256": "81b31f2d8540f3a335e472125ac51c927b43bcc3c6d44368470564a16ffc927f"
+    },
+    {
+      "path": "skills/target-trial/scripts/run_targettrial.R",
+      "sha256": "12a7323efb1185b8d1e34d35c2cb313f3b261f56e0ed92ff0120cc4f77e0cff7"
+    },
+    {
+      "path": "skills/target-trial/scripts/run_tte.R",
+      "sha256": "e10e4f5be5d0b6171b316d61673cf5dea2bcffd5c222a8b4c277fbd6414cd30e"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_core.R",
+      "sha256": "d8bc78b95efa9fd2044c1cbaca1e6e31dd88e16e8d01048c8e44d0e88938b20d"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_qc.R",
+      "sha256": "a23c7c24edb777e16c58eb2a5c3cf73139f92b5c50be682de5a5df830ab80572"
+    },
+    {
+      "path": "skills/target-trial/scripts/tte_report.R",
+      "sha256": "c4c0e8018a8dda95ccd1124f4049e2a69ababcb5e0b82f635452eaee2c5808be"
+    },
+    {
+      "path": "skills/target-trial/tests/run_smoke_test.R",
+      "sha256": "43bbf8b09b47403a60d8fdb1ca8d44feec157f0723ec40c7dd4c92f82ac8ac58"
+    },
+    {
+      "path": "skills/target-trial/tests/test_content_weights.R",
+      "sha256": "27d37490d92947478181727f1dd5c7f221e2015e5694c2f1ab8b128e7b4c3906"
+    },
+    {
+      "path": "skills/target-trial/tests/tte_testdata.R",
+      "sha256": "8f37600b841504c8e45f39eaf12860c4f1e2e5a3a4591e87a9e3b8ffa8db9c7a"
+    },
+    {
+      "path": "skills/target-trial/tests/verified/REFERENCE.md",
+      "sha256": "7df4773390620abea73bfcede924c65624136c6cacc8c01b57045bddec117615"
+    },
+    {
+      "path": "skills/target-trial/tests/verified/run_verified.R",
+      "sha256": "beccc6fb0b356c8ec22ffc5d1de05b8efe066f1336cedaa8cabfa7424486fb7e"
+    },
+    {
+      "path": "skills/time-dependent-exposure/SKILL.md",
+      "sha256": "78b701bfac3e1eb6dad2bc4b5c99005ef51a8aab30a1c454e8568d0f0b1eab10"
+    },
+    {
+      "path": "skills/time-dependent-exposure/outputs.json",
+      "sha256": "e762332719c2dd889e4e89128f09ab35cf30b8407d369c50bf7612746b52e2e9"
+    },
+    {
+      "path": "skills/time-dependent-exposure/references/qc-rules.md",
+      "sha256": "957b6852f7c920481b04074af65e496b7617d42b09f61a8d5ccce95783538589"
+    },
+    {
+      "path": "skills/time-dependent-exposure/references/reporting-templates.md",
+      "sha256": "57a23474ec9f26f013681ea99f2b86376ea592b235400baeb17c10e41a44f2f0"
+    },
+    {
+      "path": "skills/time-dependent-exposure/references/troubleshooting.md",
+      "sha256": "e2fdbef1fd74a9c136746e4771ec621b15fd401ed8c8fcee6842c92a6a62a241"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/run_tde.R",
+      "sha256": "02ff226d243950475e66ff2ccf22c1fae9a91fc4f0f91743b323f01111e5802d"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/run_tdexp.R",
+      "sha256": "942238e3ea94e93ded0a61fa6d69156111795c195f60638a77bba2f1df5114c9"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_core.R",
+      "sha256": "16f4b55797e986647185c0604301e58b4f5da13635053579329f5bdfdbac91db"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_ms.R",
+      "sha256": "10626aefdd12c18234580ec9b1ff0fd3948ae0fab370535a4ccc2ddf09b8b14c"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_qc.R",
+      "sha256": "ec1cc2cbcab4c793752f1e9a4c1cb5292158191c1dabd5e01fd1f363f9c0f4ca"
+    },
+    {
+      "path": "skills/time-dependent-exposure/scripts/tde_report.R",
+      "sha256": "89723647f3fc6ebb88858db5d54c1685d40519494599e1049f0dedaf5b76c25d"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/run_smoke_test.R",
+      "sha256": "566e7f5ac2be63890ba1b25502e47032f692fea4f1e2a71379691952622c73b8"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/tde_testdata.R",
+      "sha256": "7d560a83236d0badfcdfe9c886afa89f6c3ae1887e1a53d7b8546518adce61d2"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/verified/REFERENCE.md",
+      "sha256": "aab50600352b577cf04c10052f1f77b22f3d6745174c2c586445070148d424bf"
+    },
+    {
+      "path": "skills/time-dependent-exposure/tests/verified/run_verified.R",
+      "sha256": "d1c49ba2c8cbf5748f92595ea26463a7fa899ca5395d9f1a98d4af540a483377"
+    },
+    {
+      "path": "skills/trend-analysis/SKILL.md",
+      "sha256": "fe395a4b92e66a1ecbc22008335c7e7f8adc5493519c09885c86a0f43f4e726b"
+    },
+    {
+      "path": "skills/trend-analysis/outputs.json",
+      "sha256": "ee7982aeec132cc39061af38e2614fe6addbd49701a12a248a1aa649a13fdbb8"
+    },
+    {
+      "path": "skills/trend-analysis/references/method-notes.md",
+      "sha256": "4a18c61234712f5187f1cba9bac47dd35cf9bb008e5aa522307db227e6ba320e"
+    },
+    {
+      "path": "skills/trend-analysis/references/qc-rules.md",
+      "sha256": "e6cdc7e73a585d938d8fd4854323876c22938fad7e9971d22aca909eecd3db27"
+    },
+    {
+      "path": "skills/trend-analysis/references/reporting-templates.md",
+      "sha256": "b0e03b7d83baf4c71dc6c70b829c76605c7d3af8c062b7c7123fe25a4ee6f948"
+    },
+    {
+      "path": "skills/trend-analysis/references/troubleshooting.md",
+      "sha256": "8a490caf30f3c96cff9d6395e53643ae9ea4c7fc93871616d85676211c8ff78a"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/run_trend.R",
+      "sha256": "a50e2dae9cc68dc625e36eca0821fe78bc36d3201c9bfa416d2bec7f6be9f166"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_core.R",
+      "sha256": "3284eecadd4b17849603a13c088adbd67e93ffd9d565fed590a4cab50ecc2d75"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_plot.R",
+      "sha256": "ff6a6dea747a7908b099864ec07aa6d511c9ec6b47d333f32bc50db8eeedd39b"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_qc.R",
+      "sha256": "8e6a4ca8e259fcf9de5cd7c5765c10c7143c902c2cdbfdec18d35a2a5f5ad8ff"
+    },
+    {
+      "path": "skills/trend-analysis/scripts/trend_report.R",
+      "sha256": "fc770ee7de4d65b5324d2bd7a86533de72ab4bc5ab322d7d92611bef75ed32cd"
+    },
+    {
+      "path": "skills/trend-analysis/tests/run_smoke_test.R",
+      "sha256": "cf7547cba7d027a6963b20577248ee3dd9346ad374f0c0d21607a6069d06eb98"
+    },
+    {
+      "path": "skills/trend-analysis/tests/test_joinpoint_alpha.R",
+      "sha256": "542d6a7e0d357c1c2e649cf1928375c35e7fd57b17ee10a97c0c21b4eef9cb58"
+    },
+    {
+      "path": "skills/trend-analysis/tests/verified/REFERENCE.md",
+      "sha256": "ff0e6352994f6c1f578f46929c77d9e0408192aac74e6b13925419f29e0a154b"
+    },
+    {
+      "path": "skills/trend-analysis/tests/verified/run_verified.R",
+      "sha256": "e49c9e4780c4c074a5ad36986c608e00a41c1b98492addba7c205a8fa2a202bb"
+    }
+  ],
+  "inventory_sha256": "14de3ec680044eb2d1254c74c49a0a0a361ec67426ed0799381d4c4edd205110",
+  "schema": "medstat.package-identity.v1",
+  "source_commit": "caac590817b8037865900bee75868f6ffd499d5d",
+  "source_tree": "a5673ae014596942c2020c517bd3d52346cd4037"
+}

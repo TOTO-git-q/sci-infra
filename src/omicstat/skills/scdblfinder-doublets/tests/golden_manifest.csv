@@ -1,0 +1,4 @@
+# env: container|R 4.6.1|Bioc 3.23|x86_64-pc-linux-gnu
+path,sha256,tier,exempt_fields
+tables/barcodes.csv,227a49d51424f90f02bfd7216a0e8cc307d6dc412ec5ca6594008ab1ee1e7a9b,container,
+tables/summary.csv,d6ba5d5261fe5a9a37741423281645f342c1c0d5ea1ecf02b552cfa0d6da4c85,container,

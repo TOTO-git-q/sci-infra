@@ -1,0 +1,65 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "omicstat-groupcompare",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/omicstat-groupcompare/scripts/gpc_distribution_adapter.R": "9060ab0480781dda6814b3d667fbe54ec0686929cb98ea57cc58644f332ae458",
+    "skills/omicstat-groupcompare/scripts/gpc_ported_baseline_classify.R": "8db701676c8b33c275e07bd3d7da25bc67e4ca51414f251769e8bf1a2219f12f",
+    "skills/omicstat-groupcompare/scripts/gpc_ported_descdist_core.R": "4333a09665c8da1eaa0d21c382887279a0a48b062e3afec6de985a573a0212bd",
+    "skills/omicstat-groupcompare/scripts/gpc_ported_var_typing.R": "425147909cae4e3de660e4e1f500bb68d3f3e66074e7bf9a2534c62ce4c21195",
+    "skills/omicstat-groupcompare/scripts/omicstat_groupcompare_core.R": "d71951b4cbe02c85799d83c5e6fd7c864a7d408d920ec5400b30bdaed04c84d3",
+    "skills/omicstat-groupcompare/scripts/omicstat_groupcompare_qc.R": "ee4446355210f29b84bc2aa047c9f2375107f417f9b6b523ca8d145213d2277f",
+    "skills/omicstat-groupcompare/scripts/omicstat_groupcompare_report.R": "3681878166ad096d0f1b3d69486ee156ae817a689bd48c10ebf68d62c17a2394",
+    "skills/omicstat-groupcompare/scripts/run_omicstat_groupcompare.R": "ea20371f7864a5a4c661b85f0217fd9050a1adfdeee502b4865616e118753a14",
+    "skills/omicstat-groupcompare/scripts/calls_registry.json": "9a76fb30fea913a705bfd63b438129dd92dd26d5b87bae70ed9230e26403d3ff",
+    "skills/omicstat-groupcompare/references/COPIED_FUNCTIONS.json": "213ff8ff17c04ded9eef251dc6ccd27004e2cb63c75f710805864f6c15d151e7",
+    "skills/omicstat-groupcompare/references/COPIED_TESTS.json": "54f8b06a33a4c1ef45fdd77e596134d9c15f15eb96d47aa2991cabe42184f02f",
+    "skills/omicstat-groupcompare/references/ERROR_MAPPING.json": "e21a21818dbbe6fdaa6eeb741e1e47e164b9d49edbde24f064079a18f80c593d",
+    "skills/omicstat-groupcompare/references/PORTED_TEST_CHECKS.patch": "90e829ba7801995b9b3bf11d4b218018d4550edff2799d670b5e41e56726571d",
+    "skills/omicstat-groupcompare/references/PORT_ADAPTATIONS.json": "5514acba6b017f119a0b3725b3d96bf63fcd810069b65f4fa0ebecf28923b7c7",
+    "skills/omicstat-groupcompare/references/PORT_SOURCE.json": "f9dafcd9f60aaea52d734a84ebbb2c5a97a56b2a1c53a6aee039b28df84d93ef",
+    "skills/omicstat-groupcompare/references/PORT_baseline_classify.R.patch": "46ed5f34cd80f6a7a653945065fabd4dc8964da77fcad4334b3e2a3f2e37c327",
+    "skills/omicstat-groupcompare/references/PORT_descdist_core.R.patch": "e3815b6da042af86163eb3ab9e8aaed88352df18ed8019fed2b19d6c99d9592f",
+    "skills/omicstat-groupcompare/references/PORT_var_typing.R.patch": "1fa169f5641041e26c6472132d69374a9e5fd244846356c840442f6bce541e8b",
+    "skills/omicstat-groupcompare/tests/golden_manifest.csv": "4bd262f1a6057782000765b4795d0a04ad2a91dc96320709d59fb3ab214e6f71"
+  },
+  "doc_hashes": {
+    "skills/omicstat-groupcompare/SKILL.md": "ae75cd0a7322c621a3c5eff5dee52f911582593d92adb334847c363b510923f4",
+    "skills/omicstat-groupcompare/references/method-basis.md": "7bfe64294c540e8821533209a070d6c0cb81116cd7beed63ce83a593eb446234",
+    "skills/omicstat-groupcompare/references/parameters.md": "78e73a69d1288541ffac192ce86c0ad001959821a142ea9117afd48e2750fd8a",
+    "skills/omicstat-groupcompare/references/port-methods.md": "e3680eb1eb86ccc74eaedb520852fd3836f5e275fb00f2e6907fcf0fc56a8559",
+    "skills/omicstat-groupcompare/references/qc-rules.md": "0f019bea131d9c8d59f5c241dc7ed9ac20fca3c0b90a95cdd4d25052f326af83",
+    "skills/omicstat-groupcompare/references/reporting-templates.md": "165a9877f1bfe9d2926f4355d72fb1ca92f76f7396ed91fba51f5935111bb428",
+    "skills/omicstat-groupcompare/references/troubleshooting.md": "230c7fd14fe205954b6c8e97ef26393d5dec90a60b10718179802278384192ef",
+    "skills/omicstat-groupcompare/references/validation.md": "ce7751c22c461c43b128859aff06bcb849ea3317f55581eb49a8d2f9d4bc2077",
+    "skills/omicstat-groupcompare/tests/anchors.R": "f5ee57048fd49a48837194dd020899cacac780bf2dd2393be7dfe24aae2582a4",
+    "skills/omicstat-groupcompare/tests/distribution_test_helpers.R": "9cf735c68dee0b4f9f913cca6c9da3e161ac422329625022dee5286e3eca7aa6",
+    "skills/omicstat-groupcompare/tests/make_inputs.R": "1b1491b15edd55ac510b2c924bb9b0c0050361b35b701046d7082772cecf30a2",
+    "skills/omicstat-groupcompare/tests/ported_distribution_checks.R": "09e56fa2ed9495fc750a5d6123d0d8373891a36c3d976ebeea02753fe3f78d60",
+    "skills/omicstat-groupcompare/tests/ported_source/baseline_classify.R": "513387cb8309fa4aeabc107353ee6d8ced2fefdfad769902b31ad3e72500572c",
+    "skills/omicstat-groupcompare/tests/ported_source/descdist_core.R": "16c96ed6ab0665f48ba2cbe9dc848ec8a604c15ae2c46b196048b591b4feba1d",
+    "skills/omicstat-groupcompare/tests/ported_source/distribution_checks_original.R": "e9d2cd2b75da45a2e8433ca2fc7ef79941e7f7da2662bf9f1b4c12c35c126e2c",
+    "skills/omicstat-groupcompare/tests/ported_source/omicstat_groupcompare_before.R": "9b594a3f6711bde7720415c5dc8f18667adf5b9fa2fb78d8db2bda6b4226cf47",
+    "skills/omicstat-groupcompare/tests/ported_source/test_harness.R": "b0212e576e2da2537d456215abc574d23368a77ddd364d27c3533cc4807243a3",
+    "skills/omicstat-groupcompare/tests/ported_source/var_typing.R": "382b654b1b7e284885fd9ef7983a77c36e6fa42045feab5722903c204017bb1b",
+    "skills/omicstat-groupcompare/tests/run_distribution_contracts.R": "d87d44d64223c2d846bfda7aab0bc84f0558b2e08d100fbeb421289380d2a4c8",
+    "skills/omicstat-groupcompare/tests/run_smoke_test.R": "e9e29613d6285ddd86e9ee952494e0ff280ce0e5b3262b62ad61a6a95eb4b782"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "stats": "4.6.1"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

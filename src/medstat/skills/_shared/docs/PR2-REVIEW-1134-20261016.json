@@ -1,0 +1,36 @@
+{
+  "schema_version": "medstat.review-1134.v1",
+  "date_utc": "2026-10-16",
+  "review_items": [
+    5
+  ],
+  "local_parent": "f401a72c31632acd2c975a196e5c6073e0aeaed0",
+  "expected_remote_parent": "bcf00472e5eeb5242f7e48cfe66dd40e3f8a8f66",
+  "runtime": "Isolated Linux R4.5.0 and Python3.12; Windows/R4.6 not certified",
+  "tests": {
+    "focused_python_pass": 2,
+    "hce_real_smoke_pass": 157,
+    "actual_prefix_scenario_pass": 1,
+    "original_csv_byte_identity": true,
+    "failures": 0,
+    "fresh_combined_count_cli_success": 8,
+    "original_identifiability_refusal_preserved": 1,
+    "fresh_original_table_csv_byte_identical": 42
+  },
+  "decisions": [
+    "Formatted per-component summaries are named *_component_summary.csv. Canonical *_effects.csv keeps effect_table.v1 even for --prefix trial_component.",
+    "The original fitted estimates and canonical CSV bytes are unchanged; the formatted CSV bytes are also unchanged apart from its filename.",
+    "The original unmodified full smoke passed 157 checks and leaves its empty working directory empty."
+  ],
+  "source_sha256": {
+    "mcp/test_count_metadata.py": "731f17043eba9b55bdbcaba7ec5812707334825153932c94fefd1ab2f6e81529",
+    "skills/hierarchical-endpoints/SKILL.md": "c720d9179f12b9508551c6a0057681f3ae71967bbdc9ec525be6105f1de0c8bd",
+    "skills/hierarchical-endpoints/outputs.json": "e381a6c4bce9a7289c95b7a98bda39f551e35d0ecc90ac8d23e1c010ce4be991",
+    "skills/hierarchical-endpoints/scripts/hce_render.R": "4da94ec9d8f78bf92962a12cf30244412c2440134903db0362274dc7bc0aa0ff",
+    "skills/hierarchical-endpoints/tests/test_component_prefix.R": "6fa69f6944f0f08af79179263869334163bb68f52607a7b437f47c2d6dcd0f29"
+  },
+  "limitations": [
+    "Development verification; final review, merge and deployment remain external.",
+    "Only synthetic test generators and count-only acceptance are committed. No patient rows or cross-repository result fixtures."
+  ]
+}

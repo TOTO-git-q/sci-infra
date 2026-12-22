@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medstat.local/schemas/llm_review.v1.schema.json",
+  "title": "LLM review answer v1",
+  "description": "The answer an advisory LLM reviewer must return to medstat_review. It reviews result logic and wording only. An answer that does not validate is recorded as a failed review and is never repaired.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["overall", "findings", "wording_flags", "unsupported_claims"],
+  "properties": {
+    "overall": {"enum": ["accept", "revise", "reject"]},
+    "summary": {"type": "string", "maxLength": 4000},
+    "findings": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "severity", "category", "location", "issue", "suggestion", "evidence_refs"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1, "maxLength": 40},
+          "severity": {"enum": ["blocker", "major", "minor"]},
+          "category": {"type": "string", "minLength": 1, "maxLength": 80},
+          "location": {"type": "string", "minLength": 1, "maxLength": 400},
+          "issue": {"type": "string", "minLength": 1, "maxLength": 4000},
+          "suggestion": {"type": "string", "maxLength": 4000},
+          "evidence_refs": {"type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 400}, "maxItems": 50}
+        }
+      }
+    },
+    "wording_flags": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["location", "text", "issue"],
+        "properties": {
+          "location": {"type": "string", "minLength": 1, "maxLength": 400},
+          "text": {"type": "string", "minLength": 1, "maxLength": 2000},
+          "issue": {"type": "string", "minLength": 1, "maxLength": 4000},
+          "suggestion": {"type": "string", "maxLength": 4000}
+        }
+      }
+    },
+    "unsupported_claims": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["location", "claim", "reason"],
+        "properties": {
+          "location": {"type": "string", "minLength": 1, "maxLength": 400},
+          "claim": {"type": "string", "minLength": 1, "maxLength": 2000},
+          "reason": {"type": "string", "minLength": 1, "maxLength": 4000},
+          "evidence_refs": {"type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 400}, "maxItems": 50}
+        }
+      }
+    }
+  }
+}

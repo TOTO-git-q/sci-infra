@@ -1,0 +1,12 @@
+This is the omics methods library. What matters most is how each processing and analysis step was run.
+- For every step: one "did" atom with subject = the step (for example "quality control", "normalization",
+  "clustering"), relation = "uses", object = the tool, value = the tool version if the text gives one.
+- For every parameter the text states for that step: one "did" atom with subject = "<step>:<tool>",
+  relation = the parameter name, value and unit as written.
+- Hooks for these atoms: the tool (type tool, role subject); the data type (type modality, role
+  context); the organism (type organism, role context) when stated.
+- When a step does what one of these omicstat modules does, add a hook {"type": "module", "text": <the
+  module name exactly as listed>, "role": "context"}; otherwise add no module hook:
+  <<MODULES>>
+- Statistical tests and multiple-testing handling are "did" atoms with subject = "statistics".
+- Results and limitations follow the general rules.

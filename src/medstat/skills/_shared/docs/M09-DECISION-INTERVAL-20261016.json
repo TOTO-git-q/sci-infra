@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-10-16",
+  "scope": "1104Z source-bound NI/TOST decision-interval exception; no estimator changes",
+  "formal_decision": "coordination/msgs/20261016-1104Z-claude-nhats-shards-and-ni-interval.md",
+  "formal_decision_git_blob": "d4a5a5e72cb70c101caaa133759bd7b18ede3584",
+  "expected_remote_parent": "ae7990b0f976a7b356a40e83a882b2a75127fe9f",
+  "runtime": "Isolated native Linux R 4.5.0 and Python 3.12; not Windows/R4.6 certification",
+  "source_sha256": {
+    "mcp/content_gate.py": "e45175dcd22c3e9e3a0999d8226f13df8ac743e50e19ef3055a11ba21abd9a45",
+    "mcp/content_producer.py": "aeacfeb97f39c079738e34e5c171207f5148f8864b69d7c788d3d98443a7b80b",
+    "mcp/test_decision_interval.py": "141e26814a21bcb2015e6334f833fc41cae96aa1a8a1dd115474c8e48c2ea749",
+    "skills/assoc-workflow/tests/test_content_optional_tables.R": "3dd14d419c7a0a8cb560f88a8cdc2fb1ac8814d3136cc849a407c88bb917548e"
+  },
+  "tests": {
+    "full_assoc_smoke": {
+      "passed": 472,
+      "failed": 0
+    },
+    "full_mcp": {
+      "passed": 323,
+      "subtests_passed": 257,
+      "skipped": 12,
+      "failed": 0
+    },
+    "fully_labeled_optional_tables": {
+      "real_cli_runs": 2,
+      "checks_passed": 19,
+      "failed": 0,
+      "blocking_rules": [],
+      "width_warning": "May remain warning; not waived"
+    },
+    "new_narrow_exception_unit_tests": {
+      "passed": 19,
+      "failed": 0
+    },
+    "saved_34_module_replay": {
+      "modules": 34,
+      "artifacts": 402,
+      "all_prior_rule_statuses_identical": true,
+      "pass": 256,
+      "warning": 122,
+      "explicit_exclusions": 24
+    }
+  },
+  "scientific_invariance": {
+    "old_non_display_table_csv_pairs_byte_identical": 437,
+    "numeric_cells_exact": 15648,
+    "independent_lm_validation": "Both actual NI and TOST estimates/90% t limits exactly match independent lm after canonical CSV serialization; main model CSV bytes identical across framings."
+  },
+  "decisions": [
+    "Only original assoc NI/TOST rows with alpha=.05 and declared ci_level=.9 can enable the exception. The source CSV hash, every row and effect-cell lineage must agree.",
+    "The actual header reads 90% CI, with original margin, alpha and method in its footnote. Generic 90%, alpha=.1/80%, wrong family, absent or forged metadata remain blocked.",
+    "TOST says two one-sided tests. NI says one one-sided test and its corresponding two-sided 90% decision interval; it must not be falsely described as TOST.",
+    "Other FT-T05 scenarios still require 95%; no interval is estimated, rescaled or relabeled.",
+    "PR4 Methods are untouched; prior formal diagnostic/non-submission exclusions remain explicit."
+  ],
+  "limits": [
+    "Twelve Windows/R4.6-specific tests are explicitly skipped.",
+    "Development acceptance and metadata/source-bound replay do not replace production review.",
+    "All PRs remain draft; no main merge or deployment."
+  ]
+}

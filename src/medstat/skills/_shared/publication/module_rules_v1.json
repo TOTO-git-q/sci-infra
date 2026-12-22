@@ -1,0 +1,317 @@
+{
+  "schema": "medstat.module_publication_rules",
+  "version": "1.0.0",
+  "rule_categories": ["universal_hard", "design_conditional", "advisory", "journal_specific"],
+  "severities": ["hard_error", "major", "minor", "info"],
+  "modules": [
+    {
+      "module": "agreement", "rule_id": "PUB-M-AGREEMENT-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["GRRAS", "Bland-Altman reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["kappa", "icc", "mean_difference", "limits_of_agreement"], "allow_no_effect_table": false, "requirements": ["identify raters, scale, and agreement design", "do not treat agreement as validity"]},
+      "artifact_aliases": {"report": "draft", "machine": "other"}, "artifact_expectations": ["agreement table", "agreement or Bland-Altman figure", "QC warnings", "provenance"],
+      "required_diagnostics": ["prevalence or bias paradox", "ICC design selection", "Bland-Altman clinical limits when used"],
+      "narrative_points": ["state rater count and scale", "distinguish reliability from validity"],
+      "causal_language": {"forbidden": ["caused", "effect of rater"], "restricted_to": []}
+    },
+    {
+      "module": "assoc-workflow", "rule_id": "PUB-M-ASSOC-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE"],
+      "effect_table_policy": {"primary_metrics": ["adjusted association estimate"], "allow_no_effect_table": false, "requirements": ["show model progression", "identify covariate set and analysis population"]},
+      "artifact_aliases": {}, "artifact_expectations": ["model table", "subgroup or sensitivity output when requested", "QC", "provenance"],
+      "required_diagnostics": ["model specification", "sparse data or collinearity warnings", "survey design diagnostics when weighted"],
+      "narrative_points": ["name the association measure", "separate prespecified from exploratory analyses"],
+      "causal_language": {"forbidden": ["caused", "effect"], "restricted_to": ["association unless a causal design contract is present"]}
+    },
+    {
+      "module": "baseline-table", "rule_id": "PUB-M-BASELINE-001", "category": "universal_hard", "severity": "hard_error",
+      "reporting_guidelines": ["STROBE", "CONSORT when randomized"],
+      "effect_table_policy": {"primary_metrics": ["distribution summary", "standardized_mean_difference"], "allow_no_effect_table": true, "requirements": ["state denominators, units, missingness, and summary statistic", "do not require significance testing for randomized baseline balance"]},
+      "artifact_aliases": {"*_table1.md": "tables", "*_table1.docx": "tables", "*_qc.*": "qc", "*_methods_snippet.md": "draft"}, "artifact_expectations": ["Table 1", "missingness output", "test or SMD log", "QC"],
+      "required_diagnostics": ["missingness", "distribution routing", "expected-cell or Fisher decision when tests are requested"],
+      "narrative_points": ["describe population rather than claim comparability from p values", "declare weighted versus unweighted denominators"],
+      "causal_language": {"forbidden": ["baseline imbalance caused", "balanced because p was non-significant"], "restricted_to": []}
+    },
+    {
+      "module": "causal-mediation", "rule_id": "PUB-M-MEDIATION-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["AGReMA"],
+      "effect_table_policy": {"primary_metrics": ["NDE", "NIE", "CDE", "proportion_mediated"], "allow_no_effect_table": false, "requirements": ["state estimand and scale", "report uncertainty for direct and indirect effects"]},
+      "artifact_aliases": {}, "artifact_expectations": ["mediation effects", "assumption or sensitivity output", "draft", "QC"],
+      "required_diagnostics": ["exposure-mediator interaction decision", "positivity or overlap", "identification assumptions"],
+      "narrative_points": ["distinguish total, direct, and indirect effects", "state unmeasured confounding assumptions"],
+      "causal_language": {"forbidden": ["proved mediation"], "restricted_to": ["causal terms only with an explicit causal estimand and assumptions"]}
+    },
+    {
+      "module": "competing-risks", "rule_id": "PUB-M-COMPRISK-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE"],
+      "effect_table_policy": {"primary_metrics": ["cause_specific_hr", "subdistribution_hr", "cumulative_incidence"], "allow_no_effect_table": false, "requirements": ["label estimand and competing event", "do not relabel CIF as 1-minus-KM"]},
+      "artifact_aliases": {}, "artifact_expectations": ["effect table", "CIF figure", "QC", "provenance"],
+      "required_diagnostics": ["event coding", "competing-event handling", "multistate diagnostics when used"],
+      "narrative_points": ["separate etiologic and prognostic interpretations", "state time horizon for absolute risks"],
+      "causal_language": {"forbidden": ["risk reduction"], "restricted_to": ["cause-specific versus subdistribution interpretation"]}
+    },
+    {
+      "module": "cpm-pipeline", "rule_id": "PUB-M-CPM-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["TRIPOD", "PROBAST"],
+      "effect_table_policy": {"primary_metrics": ["c_index", "calibration_slope", "brier_score", "net_benefit"], "allow_no_effect_table": false, "requirements": ["separate development, internal validation, and external validation"]},
+      "artifact_aliases": {}, "artifact_expectations": ["performance table", "calibration and DCA figures", "draft", "QC"],
+      "required_diagnostics": ["calibration", "discrimination", "optimism correction", "validation split or cohort"],
+      "narrative_points": ["avoid claiming clinical usefulness from discrimination alone", "state prediction horizon"],
+      "causal_language": {"forbidden": ["predictor caused outcome"], "restricted_to": []}
+    },
+    {
+      "module": "diagnostic-accuracy", "rule_id": "PUB-M-DIAGACC-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STARD 2015"],
+      "effect_table_policy": {"primary_metrics": ["sensitivity", "specificity", "likelihood_ratio", "auc"], "allow_no_effect_table": false, "requirements": ["report 2x2 denominators and confidence intervals", "identify index test, reference standard, and cutpoint source"]},
+      "artifact_aliases": {}, "artifact_expectations": ["2x2 table", "accuracy table", "ROC figure", "participant flow", "STARD checklist"],
+      "required_diagnostics": ["indeterminate result handling", "cutpoint optimism when data-driven", "reference-standard verification"],
+      "narrative_points": ["avoid calling AUC clinical utility", "state prevalence context for predictive values"],
+      "causal_language": {"forbidden": ["test caused diagnosis"], "restricted_to": []}
+    },
+    {
+      "module": "dose-response-meta", "rule_id": "PUB-M-DRMETA-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["PRISMA 2020", "MOOSE"],
+      "effect_table_policy": {"primary_metrics": ["pooled_dose_response", "highest_vs_lowest"], "allow_no_effect_table": false, "requirements": ["state exposure unit and reference dose", "identify one-stage or two-stage model"]},
+      "artifact_aliases": {}, "artifact_expectations": ["extraction table", "dose-response curve", "sensitivity table", "QC"],
+      "required_diagnostics": ["dose conversion", "reference-dose sensitivity", "nonlinearity and heterogeneity"],
+      "narrative_points": ["state contrast per exposure increment", "describe between-study heterogeneity"],
+      "causal_language": {"forbidden": ["dose caused outcome"], "restricted_to": ["association unless causal evidence is separately justified"]}
+    },
+    {
+      "module": "hierarchical-endpoints", "rule_id": "PUB-M-HCE-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["CONSORT extension principles"],
+      "effect_table_policy": {"primary_metrics": ["win_ratio", "win_odds", "net_benefit", "door_probability"], "allow_no_effect_table": false, "requirements": ["state endpoint hierarchy and tie rule", "report ties and component contributions"]},
+      "artifact_aliases": {"report": "draft", "machine": "other"}, "artifact_expectations": ["hierarchy table", "win or DOOR figure", "QC", "provenance"],
+      "required_diagnostics": ["tie-chain closure", "hierarchy-order sensitivity", "prespecification"],
+      "narrative_points": ["do not describe a win ratio without hierarchy", "report direction of desirability"],
+      "causal_language": {"forbidden": ["net benefit proves benefit"], "restricted_to": ["randomized comparison interpretation when applicable"]}
+    },
+    {
+      "module": "interaction-analysis", "rule_id": "PUB-M-INTERACTION-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["Knol and VanderWeele interaction reporting"],
+      "effect_table_policy": {"primary_metrics": ["RERI", "AP", "SI", "multiplicative_interaction"], "allow_no_effect_table": false, "requirements": ["label additive and multiplicative scales separately", "report reference categories"]},
+      "artifact_aliases": {"report": "draft"}, "artifact_expectations": ["joint-exposure table", "interaction estimates", "QC", "provenance"],
+      "required_diagnostics": ["risk coding", "scale selection", "sparse joint cells"],
+      "narrative_points": ["do not infer no interaction from only one scale", "describe joint exposure contrast"],
+      "causal_language": {"forbidden": ["synergy caused"], "restricted_to": ["causal interaction only with causal assumptions"]}
+    },
+    {
+      "module": "its-analysis", "rule_id": "PUB-M-ITS-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["EPOC interrupted time-series guidance"],
+      "effect_table_policy": {"primary_metrics": ["level_change", "slope_change", "counterfactual_difference"], "allow_no_effect_table": false, "requirements": ["state intervention date and time scale", "report uncertainty for level and slope changes"]},
+      "artifact_aliases": {}, "artifact_expectations": ["segmented-regression table", "counterfactual figure", "autocorrelation QC", "draft"],
+      "required_diagnostics": ["autocorrelation", "seasonality", "pre and post support", "intervention-date sensitivity"],
+      "narrative_points": ["separate immediate and gradual change", "describe concurrent interventions as a limitation"],
+      "causal_language": {"forbidden": ["intervention definitively caused"], "restricted_to": ["causal wording only with a defensible interrupted-time-series design"]}
+    },
+    {
+      "module": "latent-class", "rule_id": "PUB-M-LATENT-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["GRoLTS or latent-class reporting recommendations"],
+      "effect_table_policy": {"primary_metrics": ["aic", "bic", "entropy", "class_outcome_association"], "allow_no_effect_table": false, "requirements": ["distinguish class-defining indicators from external outcomes", "report classification uncertainty"]},
+      "artifact_aliases": {}, "artifact_expectations": ["model-selection table", "class profile figure", "QC", "draft"],
+      "required_diagnostics": ["model convergence", "class size", "entropy or posterior probabilities", "selection rationale"],
+      "narrative_points": ["avoid reifying latent classes", "state how uncertainty entered outcome analyses"],
+      "causal_language": {"forbidden": ["class caused outcome"], "restricted_to": []}
+    },
+    {
+      "module": "longitudinal-change", "rule_id": "PUB-M-LONGITUDINAL-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["CONSORT longitudinal outcome principles"],
+      "effect_table_policy": {"primary_metrics": ["time_specific_difference", "time_by_group_interaction"], "allow_no_effect_table": false, "requirements": ["state baseline handling and estimand", "identify repeated-measures model and covariance handling"]},
+      "artifact_aliases": {}, "artifact_expectations": ["longitudinal effects", "trajectory figure", "QC", "draft"],
+      "required_diagnostics": ["convergence", "missing visits", "covariance or residual diagnostics"],
+      "narrative_points": ["distinguish within-group change from between-group contrast", "give assessment time points"],
+      "causal_language": {"forbidden": ["improved because"], "restricted_to": ["treatment-effect language only for an appropriate trial estimand"]}
+    },
+    {
+      "module": "mendelian-randomization", "rule_id": "PUB-M-MR-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE-MR"],
+      "effect_table_policy": {"primary_metrics": ["ivw", "egger", "weighted_median", "weighted_mode"], "allow_no_effect_table": false, "requirements": ["state allele harmonization and scale", "report estimates with uncertainty for sensitivity estimators"]},
+      "artifact_aliases": {}, "artifact_expectations": ["MR estimate table", "instrument and diagnostic table", "MR figures", "draft"],
+      "required_diagnostics": ["instrument strength", "heterogeneity", "Egger intercept", "Steiger directionality"],
+      "narrative_points": ["state three instrumental-variable assumptions", "qualify pleiotropy-sensitive findings"],
+      "causal_language": {"forbidden": ["proved causality"], "restricted_to": ["causal language conditional on IV assumptions"]}
+    },
+    {
+      "module": "meta-engine", "rule_id": "PUB-M-META-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["PRISMA 2020", "MOOSE"],
+      "effect_table_policy": {"primary_metrics": ["pooled_effect", "prediction_interval", "heterogeneity"], "allow_no_effect_table": false, "requirements": ["mark study and pooled rows", "state effect measure, model, and zero-event handling"]},
+      "artifact_aliases": {}, "artifact_expectations": ["study characteristics", "forest and funnel figures", "sensitivity output", "draft"],
+      "required_diagnostics": ["heterogeneity", "influence analysis", "small-study assessment when supported"],
+      "narrative_points": ["avoid equating I2 with clinical importance", "separate pooled evidence from individual studies"],
+      "causal_language": {"forbidden": ["meta-analysis proved treatment effect"], "restricted_to": ["causal claims follow contributing study designs"]}
+    },
+    {
+      "module": "missing-data", "rule_id": "PUB-M-MI-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE", "TARMOS principles"],
+      "effect_table_policy": {"primary_metrics": ["pooled_analysis_estimate", "complete_case_comparison"], "allow_no_effect_table": false, "requirements": ["state variables imputed, m, iterations, and pooling rule", "report missingness denominators"]},
+      "artifact_aliases": {}, "artifact_expectations": ["missingness table", "imputation diagnostics", "comparison table", "QC"],
+      "required_diagnostics": ["chain convergence", "imputation model completeness", "complete-case comparison"],
+      "narrative_points": ["state missing-data assumption", "do not call imputation a cure for bias"],
+      "causal_language": {"forbidden": ["imputation corrected bias"], "restricted_to": []}
+    },
+    {
+      "module": "network-meta", "rule_id": "PUB-M-NMA-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["PRISMA-NMA"],
+      "effect_table_policy": {"primary_metrics": ["network_effect", "p_score", "league_table"], "allow_no_effect_table": false, "requirements": ["state reference treatment and desirability direction", "separate ranking from certainty of evidence"]},
+      "artifact_aliases": {}, "artifact_expectations": ["network graph", "league table", "inconsistency output", "draft"],
+      "required_diagnostics": ["transitivity", "global and local inconsistency", "sparse network checks"],
+      "narrative_points": ["avoid claiming the top-ranked treatment is definitively best", "describe indirectness"],
+      "causal_language": {"forbidden": ["ranking proves superiority"], "restricted_to": ["comparative-effect wording conditional on network assumptions"]}
+    },
+    {
+      "module": "propensity-score", "rule_id": "PUB-M-PS-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE", "PS analysis reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["ATT", "ATE", "overlap_effect"], "allow_no_effect_table": false, "requirements": ["state estimand, treatment definition, and weighting or matching method", "report balance before outcome interpretation"]},
+      "artifact_aliases": {}, "artifact_expectations": ["balance table", "Love plot", "effect table", "QC"],
+      "required_diagnostics": ["positivity", "weight distribution", "effective sample size", "post-adjustment balance"],
+      "narrative_points": ["state target population", "do not report effect before balance"],
+      "causal_language": {"forbidden": ["removed confounding"], "restricted_to": ["causal language conditional on exchangeability, positivity, and consistency"]}
+    },
+    {
+      "module": "rcs-analysis", "rule_id": "PUB-M-RCS-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE"],
+      "effect_table_policy": {"primary_metrics": ["spline_contrast", "nonlinearity_test", "threshold"], "allow_no_effect_table": false, "requirements": ["persist reportable spline contrasts, nonlinearity tests, and thresholds in the canonical effect-table schema", "state knots, reference value, and exposure unit", "do not describe a curve without uncertainty"]},
+      "artifact_aliases": {"*_curve.*": "figures", "*_draft.md": "draft", "*_qc.*": "qc", "session_info.txt": "provenance"}, "artifact_expectations": ["curve figure", "point contrasts", "knot sensitivity", "QC"],
+      "required_diagnostics": ["knot sensitivity", "nonlinearity test", "data support at exposure extremes"],
+      "narrative_points": ["describe shape relative to named reference", "avoid threshold claims without uncertainty"],
+      "causal_language": {"forbidden": ["exposure caused a U-shape"], "restricted_to": []}
+    },
+    {
+      "module": "recurrent-events", "rule_id": "PUB-M-RECURRENT-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["CONSORT recurrent-event reporting principles"],
+      "effect_table_policy": {"primary_metrics": ["first_event_effect", "all_event_effect", "event_rate"], "allow_no_effect_table": false, "requirements": ["separate first and recurrent event estimands", "state terminal-event handling"]},
+      "artifact_aliases": {}, "artifact_expectations": ["first and all-event tables", "event figure", "QC", "draft"],
+      "required_diagnostics": ["event ordering", "terminal-event handling", "overdispersion or frailty diagnostics"],
+      "narrative_points": ["do not conflate participants with events", "state time scale"],
+      "causal_language": {"forbidden": ["reduced all events"], "restricted_to": ["effect wording conditional on study design"]}
+    },
+    {
+      "module": "sample-size", "rule_id": "PUB-M-SAMPLESIZE-001", "category": "universal_hard", "severity": "hard_error",
+      "reporting_guidelines": ["CONSORT sample-size reporting", "Riley prediction-model sample-size guidance when relevant"],
+      "effect_table_policy": {"primary_metrics": ["required_sample_size", "required_events", "power", "precision"], "allow_no_effect_table": true, "requirements": ["state alpha, power or precision target, effect assumption, allocation, and attrition", "identify calculation design"]},
+      "artifact_aliases": {}, "artifact_expectations": ["sample-size table", "methods draft", "scenario QC", "provenance"],
+      "required_diagnostics": ["assumption plausibility", "rounding and attrition handling", "scenario sensitivity when supplied"],
+      "narrative_points": ["distinguish planned from achieved sample size", "do not describe power as post-hoc evidence"],
+      "causal_language": {"forbidden": ["powered to prove causation"], "restricted_to": []}
+    },
+    {
+      "module": "self-controlled", "rule_id": "PUB-M-SELFCTRL-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["SCCS reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["incidence_rate_ratio", "case_crossover_effect"], "allow_no_effect_table": false, "requirements": ["state observation, risk, and reference windows", "state self-controlled design variant"]},
+      "artifact_aliases": {}, "artifact_expectations": ["risk-window schematic", "effect table", "QC", "draft"],
+      "required_diagnostics": ["window overlap", "event-dependent exposure", "time-varying confounding or seasonality"],
+      "narrative_points": ["explain within-person comparison", "state eligibility and censoring assumptions"],
+      "causal_language": {"forbidden": ["self-controlled design eliminates all confounding"], "restricted_to": ["causal language conditional on within-person design assumptions"]}
+    },
+    {
+      "module": "survey-design", "rule_id": "PUB-M-SURVEY-001", "category": "universal_hard", "severity": "hard_error",
+      "reporting_guidelines": ["survey analysis reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["design_audit", "design_degrees_of_freedom"], "allow_no_effect_table": true, "requirements": ["state weights, strata, PSU, and target population", "distinguish weighted estimates from unweighted counts"]},
+      "artifact_aliases": {"*_design_audit.*": "draft", "*_qc.*": "qc", "*_design.rds": "provenance"}, "artifact_expectations": ["design audit", "weight advice", "QC", "design object"],
+      "required_diagnostics": ["lonely PSU", "weight selection", "cycle combination", "design degrees of freedom"],
+      "narrative_points": ["report weighting and variance estimation", "do not generalize beyond target population"],
+      "causal_language": {"forbidden": ["weights caused representativeness"], "restricted_to": []}
+    },
+    {
+      "module": "survival-nonph", "rule_id": "PUB-M-NONPH-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE survival reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["rmst_difference", "piecewise_hr", "milestone_survival"], "allow_no_effect_table": false, "requirements": ["state follow-up origin, event coding, tau, and time unit", "label time-varying effects"]},
+      "artifact_aliases": {}, "artifact_expectations": ["PH diagnostics", "survival or RMST figures", "effect table", "draft"],
+      "required_diagnostics": ["proportional-hazards diagnostics", "tau rationale", "censoring and support"],
+      "narrative_points": ["do not summarize non-proportional effects as one unqualified HR", "state milestone times"],
+      "causal_language": {"forbidden": ["hazard ratio proves benefit"], "restricted_to": ["effect language conditional on study design"]}
+    },
+    {
+      "module": "target-trial", "rule_id": "PUB-M-TARGETTRIAL-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["TARGET trial emulation reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["risk_difference", "risk_ratio", "weighted_effect"], "allow_no_effect_table": false, "requirements": ["state protocol, time zero, treatment strategies, and estimand", "report censoring and weighting diagnostics"]},
+      "artifact_aliases": {"report": "draft"}, "artifact_expectations": ["protocol summary", "balance and weight diagnostics", "effect table", "QC"],
+      "required_diagnostics": ["grace period", "cloning or censoring", "positivity", "weight truncation"],
+      "narrative_points": ["separate protocol from observed emulation", "state causal identification assumptions"],
+      "causal_language": {"forbidden": ["emulation proves causality"], "restricted_to": ["causal language conditional on explicit target-trial assumptions"]}
+    },
+    {
+      "module": "time-dependent-exposure", "rule_id": "PUB-M-TDE-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE", "time-dependent exposure reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["time_dependent_hr", "landmark_effect", "risk_set_effect"], "allow_no_effect_table": false, "requirements": ["state time zero, exposure onset, and terminal-event coding", "label naive comparison as bias diagnostic"]},
+      "artifact_aliases": {}, "artifact_expectations": ["time-dependent effect table", "risk or landmark figure", "QC", "draft"],
+      "required_diagnostics": ["immortal-time check", "risk-set support", "time-varying PH", "terminal-event handling"],
+      "narrative_points": ["do not present ever-exposed baseline estimate as primary", "state exposure irreversibility assumption"],
+      "causal_language": {"forbidden": ["post-baseline exposure caused outcome"], "restricted_to": ["causal language conditional on temporal and confounding assumptions"]}
+    },
+    {
+      "module": "trend-analysis", "rule_id": "PUB-M-TREND-001", "category": "design_conditional", "severity": "major",
+      "reporting_guidelines": ["STROBE", "population trend reporting guidance"],
+      "effect_table_policy": {"primary_metrics": ["annual_percent_change", "aapc", "weighted_trend"], "allow_no_effect_table": false, "requirements": ["state calendar or survey cycle, standardization, and denominator", "identify joinpoint selection and uncertainty"]},
+      "artifact_aliases": {"*_qc.*": "qc", "*_results.*": "draft", "*_trend.*": "figures"}, "artifact_expectations": ["trend table", "trend figure", "QC", "methods or results draft"],
+      "required_diagnostics": ["cycle ordering", "age standardization", "joinpoint support", "survey design when weighted"],
+      "narrative_points": ["distinguish temporal association from intervention effect", "state rate denominator"],
+      "causal_language": {"forbidden": ["trend was caused by"], "restricted_to": []}
+    },
+    {
+      "module": "descriptive-distribution",
+      "rule_id": "PUB-M-DESCDIST-001",
+      "category": "design_conditional",
+      "severity": "major",
+      "reporting_guidelines": [
+        "STROBE descriptive reporting principles"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [
+          "mean",
+          "mean_difference",
+          "proportion",
+          "proportion_difference",
+          "quantile",
+          "quantile_difference",
+          "smd",
+          "cdf"
+        ],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module aggregate estimates table; do not mislabel descriptive contrasts as fitted causal effects",
+          "Identify fixed groups, reference, native units, quantile/CDF grids and target weights",
+          "State pointwise conditional bootstrap uncertainty or explicit finite-record no-inference mode"
+        ]
+      },
+      "artifact_aliases": {
+        "*_estimates.csv": "tables",
+        "*_case_flow.csv": "tables",
+        "*_conditions.csv": "qc",
+        "*_guardrails.json": "qc",
+        "*_suppression_report.json": "qc",
+        "*_figures_withheld.json": "qc",
+        "*_manifest.json": "other"
+      },
+      "artifact_expectations": [
+        "Suppressed aggregate estimates",
+        "Shared sanitized conditions and release-only case flow",
+        "Whitelisted figures or an explicit withheld-figure report",
+        "Guardrails, suppression report and source-hashed manifest"
+      ],
+      "required_diagnostics": [
+        "Person-grain uniqueness checked before exclusions",
+        "Fixed positive target support; no post-hoc target renormalization",
+        "Person count and effective-sample-size suppression",
+        "Grid tail and adjacent-positive-increment suppression",
+        "Bootstrap degeneracy and valid-replicate fraction when applicable",
+        "Input/exclusion/event counts withheld from exported case flow"
+      ],
+      "narrative_points": [
+        "Joint standardization means one outcome across joint categorical strata",
+        "Weighted empirical quantiles preserve native ties",
+        "Finite grids do not establish full distribution equality or stochastic dominance",
+        "A binary proportion is not a person-time incidence rate"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proved causality",
+          "caused",
+          "proved equivalent distributions"
+        ],
+        "restricted_to": [
+          "Descriptive contrasts under prespecified fixed weights; no causal interpretation"
+        ]
+      }
+    }
+  ]
+}

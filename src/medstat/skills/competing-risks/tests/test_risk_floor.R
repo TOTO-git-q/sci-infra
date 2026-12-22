@@ -1,0 +1,10 @@
+#!/usr/bin/env Rscript
+args <- commandArgs(trailingOnly=FALSE)
+p <- sub("^--file=", "", args[grep("^--file=",args)][[1]])
+source(file.path(dirname(p),"..","scripts","cr_core.R"))
+d <- data.frame(t=1:20,g=rep(c("a","b"),each=10))
+c <- data.frame(time=c(1,2,11,12),strata=c("a","a","b","b"))
+n <- cr_curve_risk_support(c,d,"t","g")
+stopifnot(identical(n,c(10L,9L,10L,9L)),nrow(c[n>=10,,drop=FALSE])==2)
+stopifnot(identical(cr_curve_risk_support(data.frame(time=c(1,11,12,21)),d,"t"),c(20L,10L,9L,0L)))
+cat("PASS: CIF risk-floor uses unweighted group-specific pre-event risk sets\n")

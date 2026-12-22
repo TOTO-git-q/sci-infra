@@ -1,0 +1,94 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "omicstat-intensity-diff",
+  "lane": "R",
+  "domain": "expression",
+  "entry": "scripts/run_omicstat_intensity_diff.R",
+  "version": "1.1.0",
+  "qc_prefix": "IDF",
+  "primary_package": "omicstat",
+  "engine_packages": [
+    "limma"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "feature_table",
+      "sample_table"
+    ]
+  },
+  "figure_builders": [
+    "os_volcano",
+    "os_pca_plot",
+    "os_heatmap"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 78,
+    "question": "Two-group differential abundance on a generic intensity matrix (proteomics, metabolomics, lipidomics) with limma or Welch t"
+  },
+  "publication": {
+    "rule_category": "universal_hard"
+  },
+  "status": "candidate",
+  "status_notes": [
+    "new_in_stage2",
+    "owner_acceptance_pending"
+  ],
+  "inputs": [
+    {
+      "flag": "--matrix",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--samples",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--reference",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--target",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--log2-transform",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "yes|no",
+      "role": "scientific"
+    },
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    }
+  ],
+  "reference": {
+    "enabled": false,
+    "added_at": "2026-12-07"
+  }
+}

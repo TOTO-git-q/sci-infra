@@ -1,0 +1,316 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "scanpy-purity",
+  "lane": "py",
+  "domain": "single-cell",
+  "entry": "scripts/run_scanpy_purity.py",
+  "version": "1.0.0",
+  "qc_prefix": "YP",
+  "primary_package": "scanpy",
+  "engine_packages": [
+    "anndata",
+    "scanpy",
+    "scikit-learn"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "AnnData"
+    ]
+  },
+  "figure_builders": [],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "question": "Neighbour purity and isolated-cell flags for UMAP display curation",
+    "order": 21
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "legacy_override": {
+      "module": "scanpy-purity",
+      "rule_id": "PUB-M-SCANPY_PURITY-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Report the full descriptive tables and measured cell/cluster denominators; these diagnostics are not inferential effect estimates"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft",
+        "purity.csv",
+        "retained_cells.csv"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review",
+        "Record the selected graph or representation and all explicit purity, neighbour and island parameters",
+        "Check per-cell purity/island flags and retained IDs against the full input cell denominator",
+        "The output object is not silently subset; handoff and embedded state must retain display_only"
+      ],
+      "narrative_points": [
+        "Neighbour purity and island flags are display/curation diagnostics, not a validated cell classifier",
+        "Report n_removed/n_denominator and n_retained; any subset and subsequent rerun must be explicit",
+        "Curated cells must not support proportions, pseudobulk, markers or differential expression; use the original cohort",
+        "Report exact user choices, locked package versions, seed and provenance; any figure-only cap must appear in its caption"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "validated cell type",
+          "curated cells establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive annotation or display/curation diagnostics"
+        ]
+      }
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "legacy_slim",
+    "preserve_sealed_documentation",
+    "legacy_acceptance_retained_not_newly_signed"
+  ],
+  "inputs": [
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--species",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--annotation",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--sample-col",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--counts-layer",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--label-col",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--purity-threshold",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "num in [0, 1]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--embedding-neighbors",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "int in [1, 1000]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--embedding-purity-threshold",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "num in [0, 1]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--island-eps",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "num in [0.000000000001, 1000000000000]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--island-min-samples",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "int in [1, 2147483647]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--island-min-size",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "int in [1, 2147483647]",
+      "role": "scientific"
+    },
+    {
+      "flag": "--study-contract",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "--study-contract-sha256 is supplied; a hash never replaces the actual validated contract bytes."
+      ]
+    },
+    {
+      "flag": "--input",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "No --from-run is supplied; exactly one direct input or upstream run is required."
+      ]
+    },
+    {
+      "flag": "--from-run",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "No --input is supplied; exactly one direct input or upstream run is required."
+      ]
+    },
+    {
+      "flag": "--upstream-object",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "string",
+      "role": "scientific",
+      "required_when": [
+        "The upstream handoff contains multiple AnnData objects; select exactly one by its recorded name."
+      ]
+    },
+    {
+      "flag": "--label-island-eps",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "num in [0.000000000001, 1000000000000]",
+      "role": "presentation",
+      "required_when": [
+        "--label-placement largest-island is requested."
+      ]
+    },
+    {
+      "flag": "--label-island-min-samples",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "int in [1, 2147483647]",
+      "role": "presentation",
+      "required_when": [
+        "--label-placement largest-island is requested."
+      ]
+    },
+    {
+      "flag": "--graph-key",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "string",
+      "role": "scientific",
+      "required_when": [
+        "No --use-rep is supplied; choose one graph or representation."
+      ]
+    },
+    {
+      "flag": "--use-rep",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "string",
+      "role": "scientific",
+      "required_when": [
+        "No --graph-key is supplied; choose one graph or representation."
+      ]
+    },
+    {
+      "flag": "--n-neighbors",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "int in [1, 1000]",
+      "role": "scientific",
+      "required_when": [
+        "A --use-rep representation is supplied instead of an existing graph."
+      ]
+    }
+  ],
+  "reference": {
+    "enabled": true,
+    "order": 39,
+    "added_at": "2026-10-04",
+    "legacy_entry": {
+      "module": "scanpy-purity",
+      "entry_script": "scripts/run_scanpy_purity.py",
+      "entry_status": "implemented_routed"
+    }
+  },
+  "migration": {
+    "baseline": "7164ee1ed8514f158e0b15c89ba24aaa1043b43c",
+    "calls_registry_sha256": "421fe6b7946c987b48150f29cbd362ed609c7042d9cddf4a0560340a0d280a5c",
+    "pack_present": false,
+    "implemented_new": true
+  }
+}

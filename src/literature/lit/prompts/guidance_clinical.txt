@@ -1,0 +1,20 @@
+This is the clinical articles library. Three kinds of items matter here:
+- Statistical methods: for every analysis step, one "did" atom with subject = the step (for example
+  "missing data", "confounder adjustment", "dose-response", "sensitivity analysis"), relation = "uses",
+  object = the method, value = the software or package with its version if the text gives one.
+- For every setting the text states for that method: one "did" atom with subject = "<step>:<method>",
+  relation = the setting as the paper names it, value and unit as written.
+- Hooks for these atoms: the method (type method); the step (type stat, role context).
+- Every method and parameter choice in the paper is extracted in the paper's own words (statement and
+  quote), whether or not it matches a name below; the names never decide what you extract or how you
+  word it. They are only labels you may add in passing: when a step plainly does what one of these
+  medstat modules does, you may add {"type": "module", "text": <the module name exactly as listed>,
+  "role": "context"} to the step atom and to its setting atoms:
+  <<MODULES>>
+- Main results: "found" atoms with subject = the exposure or intervention, relation = the effect,
+  object = the outcome, value = the estimate as written, evidence filled in; hooks for the exposure
+  (type other or method), the outcome (type outcome, role object) and the population (type population,
+  role context).
+- Limitations and future work: "gap" atoms in the authors' terms, with hooks for what is missing.
+- Context should carry the design, the data source or cohort (also as a hook of type dataset) and the
+  sample size when stated.

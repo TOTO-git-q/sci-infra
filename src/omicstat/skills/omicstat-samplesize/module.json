@@ -1,0 +1,437 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "omicstat-samplesize",
+  "lane": "R",
+  "domain": "basic-stats",
+  "entry": "scripts/run_omicstat_samplesize.R",
+  "version": "0.1.0",
+  "qc_prefix": "SSZ",
+  "primary_package": "omicstat",
+  "engine_packages": [
+    "pwr",
+    "gsDesign"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "development_sample_size_plan"
+    ]
+  },
+  "figure_builders": [
+    "os_diag_xy"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 75,
+    "question": "A priori independent biological-unit sample sizes or event requirements for five explicit laboratory designs"
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "reporting_guidelines": [
+      "Specify the planning design, target power and assumed effect"
+    ],
+    "effect_table_policy": {},
+    "artifact_aliases": {
+      "tables/plan.csv": "primary_table"
+    },
+    "artifact_expectations": [
+      "selected plan table",
+      "power curve plot"
+    ],
+    "required_diagnostics": [
+      "Review candidate planning status (SSZ-90)",
+      "Exclude technical repeats from biological sample size (SSZ-91)"
+    ],
+    "narrative_points": [
+      "Report independent units required for the selected plan",
+      "Describe sensitivity to the planning scenarios"
+    ],
+    "causal_language": {}
+  },
+  "status": "accepted",
+  "status_notes": [
+    "owner_accepted_2026_10_20"
+  ],
+  "reference": {
+    "enabled": true,
+    "added_at": "2026-10-17",
+    "order": 54,
+    "discovery_profile": {
+      "module": "omicstat-samplesize",
+      "epmc_query": "METHODS:\"sample size\" OR METHODS:\"power\"",
+      "meta": false,
+      "signal_regex": "(?:sample size|power)",
+      "profile_status": "weak",
+      "validation_rounds": 0,
+      "note": "Owner accepted execution on 2026-10-20. Search terms have no screened corpus or curated evidence yet; no scientific default is inferred."
+    }
+  },
+  "inputs": [
+    {
+      "flag": "--design",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "mean_2sample|mean_paired|anova|prop_2sample|survival_logrank",
+      "role": "scientific"
+    },
+    {
+      "flag": "--alpha",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "num",
+      "role": "scientific"
+    },
+    {
+      "flag": "--power",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "num",
+      "role": "scientific"
+    },
+    {
+      "flag": "--ratio",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "num",
+      "role": "scientific"
+    },
+    {
+      "flag": "--dropout",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "num",
+      "role": "scientific"
+    },
+    {
+      "flag": "--sided",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "two|one",
+      "role": "scientific"
+    },
+    {
+      "flag": "--direction",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "two-sided|group1-higher|group1-lower|omnibus",
+      "role": "scientific"
+    },
+    {
+      "flag": "--groups",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--power-grid",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--biological-unit",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "animal|donor|biological-sample|independent-culture",
+      "role": "scientific"
+    },
+    {
+      "flag": "--unit-description",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--technical-replicates",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "int",
+      "role": "scientific"
+    },
+    {
+      "flag": "--technical-policy",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "excluded-from-n",
+      "role": "scientific"
+    },
+    {
+      "flag": "--planning-stage",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "a-priori",
+      "role": "scientific"
+    },
+    {
+      "flag": "--effect-source",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "minimal-important-difference|independent-pilot|external-literature|standardized-convention",
+      "role": "scientific"
+    },
+    {
+      "flag": "--effect-rationale",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--outcome-unit",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--mean1",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_2sample"
+      ]
+    },
+    {
+      "flag": "--mean2",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_2sample"
+      ]
+    },
+    {
+      "flag": "--sd",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_2sample and neither sd1 nor sd2 is supplied",
+        "design=anova and f is absent"
+      ]
+    },
+    {
+      "flag": "--sd1",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_2sample and sd is absent",
+        "design=mean_paired and sd-diff is absent"
+      ]
+    },
+    {
+      "flag": "--sd2",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_2sample and sd is absent",
+        "design=mean_paired and sd-diff is absent"
+      ]
+    },
+    {
+      "flag": "--mean-diff",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_paired"
+      ]
+    },
+    {
+      "flag": "--sd-diff",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_paired and the sd1/sd2/corr triple is absent"
+      ]
+    },
+    {
+      "flag": "--corr",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=mean_paired and sd-diff is absent"
+      ]
+    },
+    {
+      "flag": "--k",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "int",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=anova"
+      ]
+    },
+    {
+      "flag": "--f",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=anova and means/sd are absent"
+      ]
+    },
+    {
+      "flag": "--means",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "string",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=anova and f is absent"
+      ]
+    },
+    {
+      "flag": "--p1",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=prop_2sample"
+      ]
+    },
+    {
+      "flag": "--p2",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=prop_2sample"
+      ]
+    },
+    {
+      "flag": "--hr",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific",
+      "conditional_required": true,
+      "required_when": [
+        "design=survival_logrank"
+      ]
+    },
+    {
+      "flag": "--event-prob",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "num",
+      "role": "scientific"
+    },
+    {
+      "flag": "--journal",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "nature|cell|science|generic",
+      "role": "presentation"
+    },
+    {
+      "flag": "--study-contract",
+      "default": "none",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--development-mode",
+      "default": false,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "switch",
+      "role": "execution"
+    },
+    {
+      "flag": "--seed",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "int",
+      "role": "execution"
+    },
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--spec",
+      "default": null,
+      "source": "Explicit reviewed OmicStat entry declaration; native help pending",
+      "required": false,
+      "type_label": "path",
+      "role": "execution"
+    }
+  ],
+  "ported_from": "TOTO-git-q/medstat@12292d020ef4a8575a3a1db880b81786ee3547fa:skills/sample-size/"
+}

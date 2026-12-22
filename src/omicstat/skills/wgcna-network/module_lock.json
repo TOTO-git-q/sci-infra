@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "wgcna-network",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/wgcna-network/scripts/run_wgcna_network.R": "ed41ea313fd7f4432387f648e79134ee695240665ec4f2cff0c7fd09b1177f40",
+    "skills/wgcna-network/scripts/wgcna_network_core.R": "3f1a94cf953d023bfc35984848801de87432743090e8568c6da1fd4ec766e749",
+    "skills/wgcna-network/scripts/wgcna_network_qc.R": "d7a81d26214257102d1ee0f9fc85d4ee796f2c9dcfab7142678b0164eb4cdf6b",
+    "skills/wgcna-network/scripts/wgcna_network_report.R": "b52c8ebe98e9fd878bf89004aab49394999fb3357d9d3cf137d347be30c17118",
+    "skills/wgcna-network/scripts/calls_registry.json": "98a7ee83eae344d17e70ec213fa44431b7639c5ac05bbf24413eeb66c20e23c5",
+    "skills/wgcna-network/tests/golden_manifest.csv": "80f405bf97bbe30a4f4c5fa9dc08eae58a5f05f2da25a72e957a86eb4eeff4c6"
+  },
+  "doc_hashes": {
+    "skills/wgcna-network/SKILL.md": "0eb07cb094524b07a9c3b818625043780776269e3828dad12b61de2217bcd001",
+    "skills/wgcna-network/references/method-basis.md": "b87cf4700299da2cadc0d3180c43879e93b16131d0f23b83269a387e269c0e1e",
+    "skills/wgcna-network/references/options.md": "4679c8d6451772b057d7360fa6695267da6fa8aedf33aa0aeeb56ce40308daa3",
+    "skills/wgcna-network/references/parameters.md": "9a4a71886b44fcc679c8ba31eb23c5c254e6c8cc404367ba17a494841caa7398",
+    "skills/wgcna-network/references/qc-rules.md": "cc8beacedc132d2781ad8b26f98f12878a124692743ef46e4b3f1564aeb88f3c",
+    "skills/wgcna-network/references/reporting-templates.md": "4917f143ce5566d779122e002fce73b1458605defec268d539f679209f5b37fd",
+    "skills/wgcna-network/references/troubleshooting.md": "eb97b3f822cd1147cab2bb7afac4ea191e6fb6ef25c2a60262c5acf8298254a8",
+    "skills/wgcna-network/tests/fixtures/make_female_liver.R": "b67f77fb35a11068e64bfb16d554733bf0df42069cd88f79964bbbb709399240",
+    "skills/wgcna-network/tests/run_smoke_test.R": "2bae638fadfee5cadf66490834ccc13a78a0b83ead2763f605f9b841455fd2d6",
+    "acceptance/exemplars/wgcna-network/PACK.md": "9e8de9e2880526c7b45ff67ebd8109543e6c4b08a7e76cddc24e0fd07796d282"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "WGCNA": "1.74"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "limma-voom",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/limma-voom/scripts/limma_voom_core.R": "7e01a5eaaa1ae9f0df49d97966ee3d11f514dfd61716ddbab7e204312fc75e5b",
+    "skills/limma-voom/scripts/limma_voom_qc.R": "2ef18574851c41fe43ffe47983b1904913d5395efeeda3b6cad266fa8a1f3d6a",
+    "skills/limma-voom/scripts/limma_voom_report.R": "b4df0e286353ab5226a7328c1efad7c2943a63eb2da4ce672fcdc3f91ed7c481",
+    "skills/limma-voom/scripts/run_limma_voom.R": "64c187d74c87415c9752edcd207eec717d3837073f427512b1bab9d64fee3fd5",
+    "skills/limma-voom/scripts/calls_registry.json": "d9dd36fab031be22b9b75a56c8d05bbd17033795981bc7a11898305893d1cd63",
+    "skills/limma-voom/tests/golden_manifest.csv": "4125663c6acf20939890ca0a452da219b94f924fbe8d35f15316a0b97b47c0d6"
+  },
+  "doc_hashes": {
+    "skills/limma-voom/SKILL.md": "38af208a48ff22b5f48740aef1e42b16fba7e1224de8ce4d95c13e0873421339",
+    "skills/limma-voom/references/method-basis.md": "74ce989b36127bc5e05ba2f583fbfea9cc3e8c7e9546083c81ea4b7122877768",
+    "skills/limma-voom/references/options.md": "d89cb0fd6b62974ec525afd0cf25c82c8b816cea317689e40940dfc6a6b77542",
+    "skills/limma-voom/references/parameters.md": "2368089ac746a7df5d4b53dbdc2a0076710600c4513525958c221489be447755",
+    "skills/limma-voom/references/qc-rules.md": "55f1c653a8e196febd6ea2ad2223af4bfb2745de2618f0b6e8dc52215e1ef3f9",
+    "skills/limma-voom/references/reporting-templates.md": "5264f9d853c13662ac51497d02a1b990568b66fff162260e12ea1344657f08a4",
+    "skills/limma-voom/references/troubleshooting.md": "6259b4e43e5f60b85dd9e5fe89c82895430f6640de9479103f65daa443af301f",
+    "skills/limma-voom/tests/fixtures/guide_yoruba.R": "999d929ecaf7ad4533b36491437ee056f5ffcb1df1d969cb5735f7819925bbc2",
+    "skills/limma-voom/tests/fixtures/make_gse63310.R": "09524eb6b3a9d4558fcead8a22086550b58046c45831b6caa70d6e833790e429",
+    "skills/limma-voom/tests/run_smoke_test.R": "148d5712e36912e842ed13132e30be7c7fd829e66d430c044cf2bc19ab8e6f9e",
+    "acceptance/exemplars/limma-voom/PACK.md": "73f00228cf7f0a5c979071b3eaf05d8c55a5ffcdad1a3699568573f94fba5e4f"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "edgeR": "4.10.5",
+    "limma": "3.68.5"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

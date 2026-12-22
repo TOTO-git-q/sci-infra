@@ -1,0 +1,6 @@
+case,argv,expected_code,stage
+missing-dbr,"[""--input"", ""{fixtures}/counts.rds"", ""--format"", ""rds"", ""--development-mode"", ""--seed"", ""20261207"", ""--outdir"", ""{outdir}""]",OS_MISSING_PARAMETER,input
+invalid-dbr,"[""--input"", ""{fixtures}/counts.rds"", ""--format"", ""rds"", ""--dbr"", ""0.7"", ""--development-mode"", ""--seed"", ""20261207"", ""--outdir"", ""{outdir}""]",OS_INVALID_PARAMETER,input
+include-pcs-above-dims,"[""--input"", ""{fixtures}/counts.rds"", ""--format"", ""rds"", ""--dbr"", ""0.05"", ""--dims"", ""10"", ""--include-pcs"", ""19"", ""--development-mode"", ""--seed"", ""20261207"", ""--outdir"", ""{outdir}""]",OS_INVALID_PARAMETER,input
+fractional,"[""--input"", ""{fixtures}/fractional.rds"", ""--format"", ""rds"", ""--dbr"", ""0.05"", ""--development-mode"", ""--seed"", ""20261207"", ""--outdir"", ""{outdir}""]",OS_INVALID_INPUT,input
+zero-count-cell,"[""--input"", ""{fixtures}/zero-cell.rds"", ""--format"", ""rds"", ""--dbr"", ""0.05"", ""--development-mode"", ""--seed"", ""20261207"", ""--outdir"", ""{outdir}""]",OS_INVALID_INPUT,input

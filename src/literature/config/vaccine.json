@@ -1,0 +1,10 @@
+{
+  "library": "vaccine",
+  "daily_cap": 10,
+  "max_minutes": 30,
+  "page_size": 25,
+  "lookback_days": 7,
+  "citation_watch": {"since_year": 2025, "recheck_days": 14, "max_resolves": 60},
+  "auto_watches": {"daily_cap": 5, "daily_total": 20, "max_enabled": 20, "ttl_days": 30, "min_papers": 3, "log_days": 30},
+  "gate": {"k": 5, "percentile": 10, "min_papers": 20}
+}

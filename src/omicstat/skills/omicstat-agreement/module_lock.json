@@ -1,0 +1,44 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "omicstat-agreement",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/omicstat-agreement/scripts/agreement_ported_core.R": "01c2cd140a11282c2c6642ce8160633bdbb8236e53c9c6592ff46a0f0220ca8c",
+    "skills/omicstat-agreement/scripts/agreement_ported_qc.R": "767bc1a09e7d9c4f39d9600ba5e4600cab03046bf24bcc2eb58ae292e88e94b8",
+    "skills/omicstat-agreement/scripts/omicstat_agreement_core.R": "a669e501be7d009f2d6f9eb63f96c648556eb236192796e9dc8adf4e8f5012dd",
+    "skills/omicstat-agreement/scripts/omicstat_agreement_qc.R": "7d39dcb3cf14472cee189ad93467b9dcab18b7c87d01f608e0f0f8134f9796e1",
+    "skills/omicstat-agreement/scripts/omicstat_agreement_report.R": "2c66e77e6dcc91cc1b6c3cda11ce8ddcfb3fb07b2c0a99d2021c0c7eeea7de38",
+    "skills/omicstat-agreement/scripts/run_omicstat_agreement.R": "82c6df27f72383fe7c42bcc076a0c973448a944c8c16a3caec652fa9ce569c94",
+    "skills/omicstat-agreement/scripts/calls_registry.json": "4865b6ee67434a1f137b4cb620df0a410da400ca95fe6f86c752acded5234ddb",
+    "skills/omicstat-agreement/references/COPIED_FUNCTIONS.json": "7b575e08ca8a3ce01efddac44f213350065939f6e8f39445784e50f08a1f7ec1",
+    "skills/omicstat-agreement/references/ERROR_MAPPING.json": "7be54c348f0797f60e250b2dcf424355615d49a6a3da7de9cbeca58510def48d",
+    "skills/omicstat-agreement/references/PORT_ADAPTATIONS.json": "57d7e3cb59c622bfe8ed98e7db738f4c80300f2e9614e90d605719232e423fee",
+    "skills/omicstat-agreement/references/PORT_SOURCE.json": "72d38fcfb978ec86690730d08e398c8e211aeb67d5def06723bdbcbaa0c86dab",
+    "skills/omicstat-agreement/tests/golden_manifest.csv": "b0f214a64ef1843df777b0714fe6d8c04d08b712f24e4069ac509790a835968f"
+  },
+  "doc_hashes": {
+    "skills/omicstat-agreement/SKILL.md": "6d3d6698961abb544fcd38268846507cedc8e22c4f41c0e4f4f92c56c24f73e8",
+    "skills/omicstat-agreement/references/method-basis.md": "a48e4f7f5795624c9152213628912e6d90d9a28dba69cce6fa8f69497db6555d",
+    "skills/omicstat-agreement/references/parameters.md": "942a77698be3709c0be6f8954170571673a50681ff815f57ca6d85ef55c269f2",
+    "skills/omicstat-agreement/references/qc-rules.md": "f1f5c5faaae6a9475680aeb6f8b3f4b0fc9fd85bded64568227aeab41a9a3fcf",
+    "skills/omicstat-agreement/tests/run_anchors.R": "a46fde3e123d6f26c107456970682bfd9c8c48c10f16aede0a9b42f00d4e2355",
+    "skills/omicstat-agreement/tests/run_smoke_test.R": "e0ed998f9aadd6870b9e72d7a09b22a3a5ba0ab81b0c3fd3d31adb2145c54352",
+    "skills/omicstat-agreement/tests/test_helpers.R": "8c3d533948eb78bba6d702765d1bf3788c8d00c41de5af990df7b19b90553d0a",
+    "acceptance/exemplars/omicstat-agreement/PACK.md": "9b50aa362c24d889b6c13cbf58f305460d46e7ed48994e8036bfcd8053bd111c"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {},
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

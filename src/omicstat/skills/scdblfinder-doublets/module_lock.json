@@ -1,0 +1,34 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "scdblfinder-doublets",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/scdblfinder-doublets/scripts/run_scdblfinder_doublets.R": "4201f6cab6d4fe83bdb7ea395df840b1f5430c2cdafa1d24f623ba05f5143116",
+    "skills/scdblfinder-doublets/scripts/calls_registry.json": "0e4b2de0cca150d37a011f0bffc31474a839fefd9ef09b7b1f758f0a63934ed5",
+    "skills/scdblfinder-doublets/tests/golden_manifest.csv": "2e53dd441f910b1ab77a4a42a6495356a9eddff9416aaccc8b55a802ad150cf2"
+  },
+  "doc_hashes": {
+    "skills/scdblfinder-doublets/SKILL.md": "65d1222194f296f8a01e51628280f0ea3b1a713ea474a5e9ffa071baee5fef7c",
+    "skills/scdblfinder-doublets/references/parameters.md": "ba7c75102608f42f3d863699887d0630114025c3289c30fdaeb99a3ce7668712",
+    "skills/scdblfinder-doublets/tests/make_inputs.R": "e80ace44d84c77ff57fe51952c69b39c8f823fec1fbcf189a0d6dee512653edd",
+    "skills/scdblfinder-doublets/tests/run_smoke_test.R": "3ccef8e20e4177c4afc1f5cf9f757fdd8af9b8629b54cd6df1095476d7f048e0"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "scDblFinder": "1.26.9",
+    "BiocParallel": "1.46.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

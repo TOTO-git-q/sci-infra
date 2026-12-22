@@ -1,0 +1,517 @@
+{
+  "schema_version": "medstat.module-output.v1",
+  "module": "dta-meta",
+  "artifacts": [
+    {
+      "glob": "outputs.json",
+      "kind": "provenance",
+      "role": "content_gate_inventory",
+      "schema": null
+    },
+    {
+      "glob": "*.display.csv",
+      "kind": "table",
+      "role": "display_table",
+      "schema": null
+    },
+    {
+      "glob": "*.rds",
+      "kind": "object",
+      "role": "serialized_object",
+      "schema": null
+    },
+    {
+      "glob": "*.rda",
+      "kind": "object",
+      "role": "serialized_object",
+      "schema": null
+    },
+    {
+      "glob": "*.RData",
+      "kind": "object",
+      "role": "serialized_object",
+      "schema": null
+    },
+    {
+      "glob": "objects/*",
+      "kind": "object",
+      "role": "serialized_object",
+      "schema": null
+    },
+    {
+      "glob": "*case_flow.csv",
+      "kind": "table",
+      "role": "case_flow",
+      "schema": "case_flow.v1"
+    },
+    {
+      "glob": "*conditions.csv",
+      "kind": "qc",
+      "role": "conditions",
+      "schema": null
+    },
+    {
+      "glob": "*table1_data.csv",
+      "kind": "table",
+      "role": "table1",
+      "schema": "baseline_table.v1"
+    },
+    {
+      "glob": "*effect_table.csv",
+      "kind": "table",
+      "role": "effect_table",
+      "schema": "effect_table.v1"
+    },
+    {
+      "glob": "*results.json",
+      "kind": "machine",
+      "role": "results",
+      "schema": null
+    },
+    {
+      "glob": "*guardrails.json",
+      "kind": "qc",
+      "role": "guardrails",
+      "schema": null
+    },
+    {
+      "glob": "*suppression_report.json",
+      "kind": "qc",
+      "role": "suppression",
+      "schema": null
+    },
+    {
+      "glob": "*figures_withheld.json",
+      "kind": "qc",
+      "role": "figures_withheld",
+      "schema": null
+    },
+    {
+      "glob": "*manifest.json",
+      "kind": "provenance",
+      "role": "manifest",
+      "schema": null
+    },
+    {
+      "glob": "*session*",
+      "kind": "provenance",
+      "role": "session_info",
+      "schema": null
+    },
+    {
+      "glob": "*spec*.yaml",
+      "kind": "provenance",
+      "role": "spec_used",
+      "schema": null
+    },
+    {
+      "glob": "*spec*.yml",
+      "kind": "provenance",
+      "role": "spec_used",
+      "schema": null
+    },
+    {
+      "glob": "*run_settings.yaml",
+      "kind": "provenance",
+      "role": "spec_used",
+      "schema": null
+    },
+    {
+      "glob": "*command_used.txt",
+      "kind": "provenance",
+      "role": "command",
+      "schema": null
+    },
+    {
+      "glob": "*table_provenance.txt",
+      "kind": "provenance",
+      "role": "table_provenance",
+      "schema": null
+    },
+    {
+      "glob": "*curve_data.csv",
+      "kind": "table",
+      "role": "curve_data",
+      "schema": null
+    },
+    {
+      "glob": "*_qc.*",
+      "kind": "qc",
+      "role": "quality_checks",
+      "schema": null
+    },
+    {
+      "glob": "*_warnings.*",
+      "kind": "qc",
+      "role": "quality_checks",
+      "schema": null
+    },
+    {
+      "glob": "*warnings.*",
+      "kind": "qc",
+      "role": "quality_checks",
+      "schema": null
+    },
+    {
+      "glob": "*design_audit.*",
+      "kind": "qc",
+      "role": "design_audit",
+      "schema": null
+    },
+    {
+      "glob": "*_draft.md",
+      "kind": "draft",
+      "role": "draft",
+      "schema": null
+    },
+    {
+      "glob": "*methods_snippet.md",
+      "kind": "draft",
+      "role": "methods",
+      "schema": null
+    },
+    {
+      "glob": "*footnote.md",
+      "kind": "draft",
+      "role": "footnote",
+      "schema": null
+    },
+    {
+      "glob": "*forest.png",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "meta",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*forest.pdf",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "meta",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*forest.svg",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "meta",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*sroc.png",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "roc_curve",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*sroc.pdf",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "roc_curve",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*sroc.svg",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "roc_curve",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "study_or_summary_unit",
+        "note": "Study/SNP-level aggregate figure; do not misrepresent study counts as participant counts. D4 study-level exception requires consumer policy."
+      }
+    },
+    {
+      "glob": "*.png",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.pdf",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.svg",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.jpg",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.jpeg",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.tif",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.tiff",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "*.eps",
+      "kind": "figure",
+      "role": "figure",
+      "schema": null,
+      "figure_type": "unsupported",
+      "min_mark_n": null,
+      "min_mark_n_evidence": {
+        "source_globs": [
+          "*effect_table.csv",
+          "*case_flow.csv"
+        ],
+        "unit": "individuals",
+        "note": "Counts in source tables are denominator evidence, not proof of the smallest plotted mark; null until a plot-specific count is supplied."
+      }
+    },
+    {
+      "glob": "qc/*",
+      "kind": "qc",
+      "role": "quality_checks",
+      "schema": null
+    },
+    {
+      "glob": "provenance/*",
+      "kind": "provenance",
+      "role": "provenance",
+      "schema": null
+    },
+    {
+      "glob": "publication/*",
+      "kind": "provenance",
+      "role": "publication",
+      "schema": null
+    },
+    {
+      "glob": "machine/*",
+      "kind": "machine",
+      "role": "results",
+      "schema": null
+    },
+    {
+      "glob": "draft/*",
+      "kind": "draft",
+      "role": "draft",
+      "schema": null
+    },
+    {
+      "glob": "report/*",
+      "kind": "draft",
+      "role": "draft",
+      "schema": null
+    },
+    {
+      "glob": "supplementary/*",
+      "kind": "table",
+      "role": "supplementary",
+      "schema": null
+    },
+    {
+      "glob": "tables/*",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.csv",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.tsv",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.md",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.txt",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.docx",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.xlsx",
+      "kind": "table",
+      "role": "table",
+      "schema": null
+    },
+    {
+      "glob": "*.json",
+      "kind": "machine",
+      "role": "metadata",
+      "schema": null
+    },
+    {
+      "glob": "*.yaml",
+      "kind": "provenance",
+      "role": "spec_used",
+      "schema": null
+    },
+    {
+      "glob": "*.yml",
+      "kind": "provenance",
+      "role": "spec_used",
+      "schema": null
+    }
+  ],
+  "headline_rule": {
+    "selectors": [
+      {
+        "source_globs": [
+          "*effect_table.csv"
+        ],
+        "where": {},
+        "basis": "unique estimable effect in the declared primary output; multiple primary rows require explicit downstream selection"
+      }
+    ]
+  }
+}

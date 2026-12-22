@@ -1,0 +1,161 @@
+{
+  "schema_version": "medstat.content-rules.v1",
+  "implementation": "mcp/content_gate.py",
+  "modules": [
+    "agreement",
+    "assoc-workflow",
+    "baseline-table",
+    "causal-mediation",
+    "competing-risks",
+    "corr-structure",
+    "cpm-pipeline",
+    "descriptive-distribution",
+    "diagnostic-accuracy",
+    "did-analysis",
+    "dose-response-meta",
+    "dta-meta",
+    "hierarchical-endpoints",
+    "interaction-analysis",
+    "interval-censored-survival",
+    "its-analysis",
+    "latent-class",
+    "longitudinal-change",
+    "mendelian-randomization",
+    "meta-engine",
+    "missing-data",
+    "network-meta",
+    "ordinal-regression",
+    "propensity-score",
+    "quantile-regression",
+    "rcs-analysis",
+    "recurrent-events",
+    "sample-size",
+    "self-controlled",
+    "survey-design",
+    "survival-nonph",
+    "target-trial",
+    "time-dependent-exposure",
+    "trend-analysis"
+  ],
+  "rules": [
+    {
+      "rule_id": "FT-T01",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T02",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T03",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T04",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T05",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T06",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T07",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-T08",
+      "kind": "table",
+      "blocking": false
+    },
+    {
+      "rule_id": "FT-T09",
+      "kind": "table",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F01",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F02",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F03",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F04",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F05",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F06",
+      "kind": "figure",
+      "blocking": true
+    },
+    {
+      "rule_id": "FT-F07",
+      "kind": "figure",
+      "blocking": true
+    }
+  ],
+  "boundary_decision": "20261016-0815Z-claude-manifests-and-final-boundaries",
+  "confidence_interval_required_figure_types": [
+    "forest",
+    "rcs_curve_ci",
+    "gam_curve_ci",
+    "km_curve",
+    "cumulative_incidence",
+    "calibration_binned",
+    "meta",
+    "quantile_grid_curve",
+    "grouped_bar",
+    "trend"
+  ],
+  "confidence_interval_exempt_figure_types": [
+    "dca_curve",
+    "roc_curve",
+    "nomogram",
+    "flow_diagram",
+    "distribution",
+    "histogram",
+    "box",
+    "heatmap",
+    "network",
+    "balance",
+    "funnel"
+  ],
+  "decisions": [
+    "FT-F04 confidence intervals apply to effect-estimate families, not DCA net-benefit curves or structural/distribution displays. References remain mandatory for every submission figure.",
+    "Fitted conditional/grouped estimates remain interval-required; family metadata cannot opt out by estimate_drawn=false.",
+    "Distribution figures default to supplementary; legacy CPM calibration rugs are diagnostic-only and excluded from submission inventory.",
+    "No scientific fit, confidence interval or M04 individual-mark privacy policy is changed.",
+    "Scatter estimate lines require their own confidence band; point error bars do not satisfy line uncertainty. Composite panels are checked individually against their true families.",
+    "Suite-owned model diagnostics and scree are diagnostic_only; listed existing estimate displays without confidence bands are non_submission. Producer assertions cannot exclude arbitrary files.",
+    "Width warnings remain nonblocking. Formal family acceptance does not grant privacy release: individual marks and unknown minimum mark counts retain the executor restriction."
+  ],
+  "conditional_confidence_interval_figure_types": [
+    "scatter",
+    "composite"
+  ]
+}

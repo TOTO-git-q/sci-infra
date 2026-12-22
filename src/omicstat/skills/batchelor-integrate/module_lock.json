@@ -1,0 +1,39 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "batchelor-integrate",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/batchelor-integrate/scripts/batchelor_integrate_core.R": "c349bbddff3f5abf634a6abd8a5779a8eeff583f58b63057c4cc0e634351f160",
+    "skills/batchelor-integrate/scripts/run_batchelor_integrate.R": "efef96b68f7a38f1ccbe8424be4c56928ef4111bafe97e2040fd8dbb8389962b",
+    "skills/batchelor-integrate/scripts/calls_registry.json": "18e379557d0b1221755249dabdb806abe2a73cda34bbcde1c35d02ea7d4ffe12",
+    "skills/batchelor-integrate/tests/golden_manifest.csv": "1775c0b744908430ebfbb1476fa7e5c6a76fe6be10154d815fb2ca9087568ce7"
+  },
+  "doc_hashes": {
+    "skills/batchelor-integrate/SKILL.md": "9afab8199633bef79509fe1e3afa5a467613433eb8751c9aa697cbece13dcfc6",
+    "skills/batchelor-integrate/references/options.md": "212ba77b441e62144a722b233aadcfd099ba8828e779cb82ae6353058b654e28",
+    "skills/batchelor-integrate/tests/fixtures/make_brain.R": "e2e2bb650fbd0fceac06a7fdf61dd913c817c6df06b3641e483692056f458536",
+    "skills/batchelor-integrate/tests/run_smoke_test.R": "0231e22ef99e4d65001474880f984499ee777ebef56b882185436a3128dbafad",
+    "acceptance/exemplars/batchelor-integrate/PACK.md": "02a176b4c399a179545f240c17c8150e8bb10b1ba51155a4a2c561ab240bf110"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "scran": "1.40.0",
+    "BiocParallel": "1.46.0",
+    "batchelor": "1.28.0",
+    "scater": "1.40.2",
+    "bluster": "1.22.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

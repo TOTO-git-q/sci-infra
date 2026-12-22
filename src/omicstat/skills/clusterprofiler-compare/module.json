@@ -1,0 +1,163 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "clusterprofiler-compare",
+  "lane": "R",
+  "domain": "enrichment",
+  "entry": "scripts/run_clusterprofiler_compare.R",
+  "version": "1.1.0",
+  "qc_prefix": "CX",
+  "primary_package": "clusterProfiler",
+  "engine_packages": [
+    "clusterProfiler"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "enrichment_table"
+    ]
+  },
+  "figure_builders": [],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "question": "Compare enrichment across prespecified gene lists",
+    "order": 12
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "legacy_override": {
+      "module": "clusterprofiler-compare",
+      "rule_id": "PUB-M-CLUSTERPROFILER_COMPARE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Compare enrichment across prespecified gene lists",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "legacy_slim",
+    "preserve_sealed_documentation",
+    "legacy_acceptance_retained_not_newly_signed"
+  ],
+  "inputs": [
+    {
+      "flag": "--seed",
+      "default": 20260925,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--database",
+      "default": "GO",
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--top-n-per-group",
+      "default": 5,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--journal",
+      "default": "nature",
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--manifest",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "input"
+    },
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--study-contract",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "--study-contract-sha256 is supplied; a hash never replaces the actual validated contract bytes."
+      ]
+    },
+    {
+      "flag": "--pool",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "TRUE|FALSE",
+      "role": "scientific",
+      "required_when": [
+        "--ontology ALL is requested."
+      ]
+    }
+  ],
+  "reference": {
+    "enabled": true,
+    "order": 10,
+    "added_at": "2026-10-04",
+    "legacy_entry": {
+      "module": "clusterprofiler-compare",
+      "entry_script": "scripts/run_clusterprofiler_compare.R",
+      "entry_status": "implemented_routed"
+    }
+  },
+  "migration": {
+    "baseline": "7164ee1ed8514f158e0b15c89ba24aaa1043b43c",
+    "calls_registry_sha256": "c83d16c73808ad0200b8955ad1f5ab54e286922642aefe7e56d47b1f1fdae5aa",
+    "pack_present": true,
+    "implemented_new": false
+  }
+}

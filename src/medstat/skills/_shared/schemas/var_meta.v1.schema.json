@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MedStat original-unit variable metadata",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "label",
+      "unit",
+      "scale"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "unit": {
+        "type": "string"
+      },
+      "scale": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      }
+    }
+  }
+}

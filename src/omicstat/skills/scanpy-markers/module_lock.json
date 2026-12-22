@@ -1,0 +1,79 @@
+{
+  "code_hashes": {
+    "skills/scanpy-markers/module.json": "bb366ced5ebd36a64be2a3b3700410a24fce2745ca0c3ca46d54c65c602ed4c1",
+    "skills/scanpy-markers/scripts/calls_registry.json": "d2df939442a69eaaaaf8b19d3d9022d54d74adecf33c5e16695abdb8625fa053",
+    "skills/scanpy-markers/scripts/run_scanpy_markers.py": "a7bdd75afa4f3e88c17783af1f84189bdf8d08febcfe2afdfe7e077180e51edd",
+    "skills/scanpy-markers/scripts/scanpy_markers_core.py": "d37d9b4534dc79520524ad8a3bbe4977e380788e00fded6738b1ebcfd1f0de0c",
+    "skills/scanpy-markers/scripts/scanpy_markers_qc.py": "2fc9a7e15cc9b856d769e2d3d393485da5acf1284117a5a9fd1c6cc556b45435",
+    "skills/scanpy-markers/scripts/scanpy_markers_report.py": "caec4197bee4d8341e110747fa09f17f0ed74d0c90196f02f328565e863bab86",
+    "skills/scanpy-markers/tests/golden_manifest.csv": "58f825a4449dd3df26ddf90b2cf32bbfa25124800d99f94724020c7610ded722"
+  },
+  "doc_hashes": {
+    "env/py/py-env.json": "2290f720fde7470d58b993032ebe33d54ee340efdbf0a6c9dea857d6cc54a020",
+    "env/py/uv.lock": "6bd74ac095704c5a54ccaccfd0ebcb413a9ca757cd8fcd1af7ed781cde1c91c3",
+    "env/py_lock.txt": "48b6fcfb434e78f1b61031661fd3f3c9968b26e352b6e591d66422743368a089",
+    "skills/_shared/py/tests/make_exec_visual_request.py": "514722e092730e3e05a8c051e0897889117b49495778edd1d987ca5befc46bf8",
+    "skills/_shared/py/tests/make_idmap_parity_fixture.py": "0871004ea73fba35857b26c0ad0dd67b6248706c1a39f837f4d3095756908393",
+    "skills/_shared/py/tests/make_render_fixture.py": "102944f76211c8cd58632e8ee55c7bc9e004a634670585e7b610e8b0c2a5641b",
+    "skills/_shared/py/tests/make_standardization_render_fixture.py": "04feca08b949d7e3764df78a09fc562829c41f101cf0d29d72869c53617446b8",
+    "skills/_shared/py/tests/s4_option_replay.py": "fe2aa19cb81a9fb8614c83b36b490a4df8a9560ff54bbb4b85313d36cb9bad16",
+    "skills/_shared/py/tests/sc_anchor.py": "b293440529c44956f6e034361e9711d8596bc5f1e3e97d2574a5229097e4fed1",
+    "skills/_shared/py/tests/sc_smoke_support.py": "12aeb5984ed4619db6eb1112c75822778259ab83bc034c59a618e68255b8d089",
+    "skills/_shared/py/tests/test_figure_semantics.py": "7621fc0d3154da2f00badb6e1d4e9e95da569321503107a1a75283bf878c7343",
+    "skills/_shared/py/tests/test_idmap.py": "25e79af340b6cccffadeda297800365525917227cc05114ea282e49a90e8a362",
+    "skills/_shared/py/tests/test_matrix_request.py": "b5f5a44a708720cee82a04f82e28199a14c461c1d332955d5afc6b65fe5139aa",
+    "skills/_shared/py/tests/test_ospy.py": "4312f390e59329aa54a4f77ba61a2bd7a76664d6fb3ac66863091bff1ef153e3",
+    "skills/_shared/py/tests/test_sc_contracts.py": "a087554e262dcfc36f94b8c1f4c957e16789a725be6756084913f9f540476459",
+    "skills/_shared/py/tests/test_user_genesets.py": "509372a5812bc3b5616af602014b1c1bae367b9478e0aaaf8c7fc6473d7bddee",
+    "skills/scanpy-markers/SKILL.md": "22a6408f5ab1495f89b673ae21913acb1496c41384c31c52835243714ae703db",
+    "skills/scanpy-markers/references/display-figure-size.md": "5fdbc2dcc158489696c9e7e36641c230bdbc865021b4b6ff9310ac0a72e3542e",
+    "skills/scanpy-markers/references/display-options.md": "446b44f7c15191f52948bce6eb4c88044570a00071d48fd22afc0b2748e35179",
+    "skills/scanpy-markers/references/method-basis.md": "8d94338e99735bdb0247f68293d432a0022a96bb213201203c74ed7223b75457",
+    "skills/scanpy-markers/references/options.md": "275a3b3effc12fed4c34c6a5bab61bcd12c2b6e400196b71cbec965ab08ba682",
+    "skills/scanpy-markers/references/parameters.md": "3eb6f2ec2e79cee64c99580b237a1a7db9438f059c27aea9ffa754c1c2d198d9",
+    "skills/scanpy-markers/references/qc-rules.md": "5902c49c3eda16bbcd93fa70fc2844c24e72109391b6c6bfdb9a05df673cb6f8",
+    "skills/scanpy-markers/references/reporting-templates.md": "dcbd0073dbae3f112d08a977f2db5e36882fb6960e2d93e12384e293358ed7d6",
+    "skills/scanpy-markers/references/troubleshooting.md": "7c0335a14ce5d40280a54f4a9aca983b9c25948dece4eea5c46f65bf9c29b88e",
+    "skills/scanpy-markers/tests/README.md": "bc811fbf1efd3104399d01ee2f0918aedd29e32908dc0c22cb640e545c05af40",
+    "skills/scanpy-markers/tests/fixtures/make_anchor.py": "c4c1ec2d8d4605f53893f627b5a587b37d2da404aa7c8c4e8d5cde13061bc090",
+    "skills/scanpy-markers/tests/generate_golden.sh": "17b07b47778056aff9d72066e4716afd2f8ba24f06ba9e7ca71387f1b8c1115b",
+    "skills/scanpy-markers/tests/golden/acceptance.json": "b44eb038309dfd43d7385a66aea8e16de8627943237594409a95c3a18826c036",
+    "skills/scanpy-markers/tests/golden/feature_table.csv": "aece765fc039f03eaea4819b83f8ef6e246ac69366d904c502792d9295adb25e",
+    "skills/scanpy-markers/tests/golden/marker_details.csv": "1e0d05974b9235c12ed1347cc9e5663f083b8a689e6a048a9d513818f4c2e375",
+    "skills/scanpy-markers/tests/golden/marker_dot_data.csv": "ee3dabe3642ee5d60a523852a1cf3eba9ff6fc396bf3ac661f23c69545236311",
+    "skills/scanpy-markers/tests/golden/numeric.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "skills/scanpy-markers/tests/golden/rank_genes_groups_native.csv": "07a20b490e964ff566ac5226fe45b84a784ad6636271a06d6d9eb4c9f2478a98",
+    "skills/scanpy-markers/tests/golden/tolerance_policy.json": "ee1e7ceac58c24350ffd6d378d2e10e18a4df25aa941cf10330a2ba708d89054",
+    "skills/scanpy-markers/tests/marker_regressions.py": "6ab3f5fed68039854af3e3d2574f2bbfd9a445f5ce693ffb4c4bd3e4c32b28bb",
+    "skills/scanpy-markers/tests/run_smoke_test.py": "6fba186777668b85095a114f62d66866db6f71f12db6da9ae9d5459c8ebe1579",
+    "tools/capture_locked_defaults.py": "122e0f3be6571d7f8b6ef247f3905af87bf27c26b729c971c94744b56183b15a",
+    "tools/check_calls.py": "d83bb390509d57663107ba8ec1fd6c02d6c37032dfef09db6ec97888ad38486f",
+    "tools/make_module_lock.py": "160e9fd9bc69ad7647d0f7bb992d15cb33a2137a5eaa8e0fa6c836c6ba3ac621",
+    "tools/seal_python.py": "3896585acdd0a7b19b112323cd92e63f6257c274c1d98a4de34b03b83eb51cde"
+  },
+  "environment": {
+    "image_id": "sha256:dedf331e03f3832cbd069bd3c75af3ac1a6f4f1daf88eea6f72204a3b114b96f",
+    "packages": {
+      "anndata": "0.13.3.post0",
+      "scanpy": "1.12.4",
+      "scvi-tools": "1.5.1",
+      "torch": "2.14.0+cpu"
+    },
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.36",
+    "py_env_version": "2026.09.1",
+    "python": "3.12.13"
+  },
+  "image_digest": "sha256:dedf331e03f3832cbd069bd3c75af3ac1a6f4f1daf88eea6f72204a3b114b96f",
+  "module": "scanpy-markers",
+  "module_version": "1.0.1",
+  "packages": {
+    "anndata": "0.13.3.post0",
+    "scanpy": "1.12.4"
+  },
+  "schema": "omicstat.module_lock.v2",
+  "shared_runtime": {
+    "files": 85,
+    "fingerprint": "1edc6100ca0068b0b09fb09566791716fa40462874bc473815de846c2dd5f0ae",
+    "lane": "py"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medstat.local/schemas/case_flow.v1.schema.json",
+  "title": "MedStat case-flow v1 row",
+  "type": "object",
+  "required": [
+    "analysis_id",
+    "step",
+    "stage",
+    "reason",
+    "n",
+    "n_remaining",
+    "n_events"
+  ],
+  "properties": {
+    "analysis_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "step": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stage": {
+      "enum": [
+        "input",
+        "exclusion",
+        "analysed"
+      ]
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "n": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "n_remaining": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "n_events": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    }
+  },
+  "additionalProperties": false
+}

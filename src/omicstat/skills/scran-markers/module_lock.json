@@ -1,0 +1,36 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "scran-markers",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/scran-markers/scripts/run_scran_markers.R": "39845c8b1cc4d218aabbbf80b366ca1d544657cd4fba708ff44cac677539fbaf",
+    "skills/scran-markers/scripts/scran_markers_core.R": "7d594a8084f72565435c66827fe186bd0d4c1fb5ed8e53c617b16f3ba153fc1c",
+    "skills/scran-markers/scripts/calls_registry.json": "e47530539c7766743777635ce8d4746a9489f1ee7df5d40a85757f70ad3c18d6",
+    "skills/scran-markers/tests/golden_manifest.csv": "371c6645b02eb3e008a4a0d99b317abf6111dd52e08f7b1f5053c70b4a25b2b9"
+  },
+  "doc_hashes": {
+    "skills/scran-markers/SKILL.md": "ae0b33fa690ddb7b881dc32ea6b9d198fed6fb19fc527d83768a1211aa4e8eab",
+    "skills/scran-markers/references/options.md": "6bd1e1276755e190c3cfb10789abbfc03ec8f54e1c8d09b736e6df991a7716ad",
+    "skills/scran-markers/tests/fixtures/make_grun.R": "fa5e9b64004b28f7ac2126cb86a135108cd2803e20948919763fb46e9b07efdb",
+    "skills/scran-markers/tests/run_smoke_test.R": "8bd39befdb704c51e903b4ee36471cfe57afa927012a26215278b9d99526912b",
+    "acceptance/exemplars/scran-markers/PACK.md": "940318cb3f4072513ecbb70f5146a66365adb6acc4550118774b5cfacf76311d"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "scran": "1.40.0",
+    "BiocParallel": "1.46.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

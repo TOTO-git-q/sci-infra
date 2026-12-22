@@ -1,0 +1,1122 @@
+{
+  "schema": "omicstat.registry.v1",
+  "generated_by": "tools/sync_registry.py",
+  "source": "skills/*/module.json (status == accepted)",
+  "count": 62,
+  "modules": [
+    {
+      "name": "omicstat-selftest",
+      "lane": "R",
+      "domain": "environment",
+      "entry": "scripts/run_omicstat_selftest.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "ST",
+      "order": 0,
+      "question": "Test the R environment and output contract",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "colour_registry",
+          "feature_table"
+        ]
+      }
+    },
+    {
+      "name": "omicstat-selftest-py",
+      "lane": "py",
+      "domain": "environment",
+      "entry": "scripts/run_omicstat_selftest_py.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "PY",
+      "order": 1,
+      "question": "Test the Python environment and cross-lane figure contract",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "feature_table"
+        ]
+      }
+    },
+    {
+      "name": "deseq2-wald",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_deseq2_wald.R",
+      "version": "1.2.0",
+      "status": "accepted",
+      "qc_prefix": "DW",
+      "order": 2,
+      "question": "Two-group bulk RNA-seq or a prespecified contrast; DESeq2 Wald and shrinkage",
+      "handoff": {
+        "inputs": [
+          "count_matrix",
+          "sample_table"
+        ],
+        "outputs": [
+          "DESeqDataSet",
+          "colour_registry",
+          "count_matrix",
+          "expression_matrix",
+          "feature_table",
+          "ranked_list",
+          "ranked_list_meta",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "deseq2-qc",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_deseq2_qc.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "DQ",
+      "order": 3,
+      "question": "Bulk RNA-seq sample QC, variance stabilization, PCA and distances",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "colour_registry",
+          "count_matrix",
+          "expression_matrix",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "deseq2-lrt",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_deseq2_lrt.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "DL",
+      "order": 4,
+      "question": "Multi-group or time-course bulk expression likelihood-ratio test",
+      "handoff": {
+        "inputs": [
+          "count_matrix",
+          "sample_table"
+        ],
+        "outputs": [
+          "DESeqDataSet",
+          "colour_registry",
+          "count_matrix",
+          "expression_matrix",
+          "feature_table",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "edger-qlf",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_edger_qlf.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "EQ",
+      "order": 5,
+      "question": "Bulk count differential expression with edgeR quasi-likelihood",
+      "handoff": {
+        "inputs": [
+          "count_matrix",
+          "sample_table"
+        ],
+        "outputs": [
+          "DGEList",
+          "colour_registry",
+          "count_matrix",
+          "expression_matrix",
+          "feature_table",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "limma-voom",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_limma_voom.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "LV",
+      "order": 6,
+      "question": "RNA-seq linear modelling with voom or explicit sample-quality weights",
+      "handoff": {
+        "inputs": [
+          "count_matrix",
+          "sample_table"
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "name": "limma-array",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_limma_array.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "LA",
+      "order": 7,
+      "question": "Already-normalized microarray expression differential analysis",
+      "handoff": {
+        "inputs": [
+          "expression_matrix",
+          "sample_table"
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "name": "limma-dupcor",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_limma_dupcor.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "LD",
+      "order": 8,
+      "question": "Repeated-measure expression analysis with a prespecified subject block",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "sva-batch",
+      "lane": "R",
+      "domain": "bulk-de",
+      "entry": "scripts/run_sva_batch.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "SB",
+      "order": 9,
+      "question": "Batch correction for visualization/scoring, or surrogate variables",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "batch_corrected_matrix",
+          "colour_registry",
+          "sample_table",
+          "sv_table"
+        ]
+      }
+    },
+    {
+      "name": "clusterprofiler-ora",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_clusterprofiler_ora.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "CO",
+      "order": 10,
+      "question": "Over-representation of a thresholded gene list against tested genes",
+      "handoff": {
+        "inputs": [
+          "feature_table"
+        ],
+        "outputs": [
+          "eligible_universe",
+          "enrichment_table",
+          "gene_list"
+        ]
+      }
+    },
+    {
+      "name": "clusterprofiler-gsea",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_clusterprofiler_gsea.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "CG",
+      "order": 11,
+      "question": "Ranked gene-set enrichment using clusterProfiler",
+      "handoff": {
+        "inputs": [
+          "ranked_list"
+        ],
+        "outputs": [
+          "enrichment_table",
+          "ranked_list"
+        ]
+      }
+    },
+    {
+      "name": "clusterprofiler-compare",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_clusterprofiler_compare.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "CX",
+      "order": 12,
+      "question": "Compare enrichment across prespecified gene lists",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "enrichment_table"
+        ]
+      }
+    },
+    {
+      "name": "fgsea-prerank",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_fgsea_prerank.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "FG",
+      "order": 13,
+      "question": "Fast enrichment of a full prespecified ranked gene list",
+      "handoff": {
+        "inputs": [
+          "ranked_list"
+        ],
+        "outputs": [
+          "enrichment_table",
+          "gene_sets",
+          "ranked_list"
+        ]
+      }
+    },
+    {
+      "name": "gsva-score",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_gsva_score.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "GV",
+      "order": 14,
+      "question": "One pathway score per sample; not an automatic inference route",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "gene_set_sizes",
+          "gene_sets",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "limma-camera",
+      "lane": "R",
+      "domain": "enrichment",
+      "entry": "scripts/run_limma_camera.R",
+      "version": "1.1.1",
+      "status": "accepted",
+      "qc_prefix": "LC",
+      "order": 15,
+      "question": "Competitive or self-contained gene-set tests; single roast tests one set",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "enrichment_table",
+          "expression_matrix",
+          "gene_sets",
+          "ranked_list",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-qc",
+      "lane": "py",
+      "domain": "sc-qc",
+      "entry": "scripts/run_scanpy_qc.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "YQ",
+      "order": 16,
+      "question": "AnnData raw-count QC with explicitly supplied cell/gene/doublet thresholds",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-cluster",
+      "lane": "py",
+      "domain": "sc-cluster",
+      "entry": "scripts/run_scanpy_cluster.py",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "YC",
+      "order": 17,
+      "question": "AnnData normalization, HVG, PCA, Leiden and UMAP",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-markers",
+      "lane": "py",
+      "domain": "sc-markers",
+      "entry": "scripts/run_scanpy_markers.py",
+      "version": "1.0.1",
+      "status": "accepted",
+      "qc_prefix": "YM",
+      "order": 18,
+      "question": "Descriptive cluster markers, never cell-wise condition inference",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scvi-integrate",
+      "lane": "py",
+      "domain": "sc-integration",
+      "entry": "scripts/run_scvi_integrate.py",
+      "version": "1.2.0",
+      "status": "accepted",
+      "qc_prefix": "VI",
+      "order": 19,
+      "question": "CPU scVI latent-space batch integration, preserving original counts/clusters",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-annotate",
+      "lane": "py",
+      "domain": "sc-annotation",
+      "entry": "scripts/run_scanpy_annotate.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "YA",
+      "order": 20,
+      "question": "Marker-panel descriptive cluster naming with an explicit label map",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-purity",
+      "lane": "py",
+      "domain": "single-cell",
+      "entry": "scripts/run_scanpy_purity.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "YP",
+      "order": 21,
+      "question": "Neighbour purity and isolated-cell flags for UMAP display curation",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanpy-ingest",
+      "lane": "py",
+      "domain": "single-cell",
+      "entry": "scripts/run_scanpy_ingest.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "YG",
+      "order": 22,
+      "question": "Query projection onto a fixed reference UMAP with ingest",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "scanvi-annotate",
+      "lane": "py",
+      "domain": "sc-annotation",
+      "entry": "scripts/run_scanvi_annotate.py",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "VA",
+      "order": 23,
+      "question": "CPU scANVI label transfer from a verified local scVI run",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "AnnData"
+        ]
+      }
+    },
+    {
+      "name": "seurat-qc",
+      "lane": "R",
+      "domain": "sc-qc",
+      "entry": "scripts/run_seurat_qc.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SQ",
+      "order": 24,
+      "question": "Seurat raw-count quality control",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "Seurat"
+        ]
+      }
+    },
+    {
+      "name": "seurat-cluster",
+      "lane": "R",
+      "domain": "sc-cluster",
+      "entry": "scripts/run_seurat_cluster.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "OSC",
+      "order": 25,
+      "question": "Seurat normalization and clustering",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "Seurat"
+        ]
+      }
+    },
+    {
+      "name": "seurat-integrate",
+      "lane": "R",
+      "domain": "sc-integration",
+      "entry": "scripts/run_seurat_integrate.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SI",
+      "order": 26,
+      "question": "Seurat batch integration",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "Seurat"
+        ]
+      }
+    },
+    {
+      "name": "seurat-markers",
+      "lane": "R",
+      "domain": "sc-markers",
+      "entry": "scripts/run_seurat_markers.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SM",
+      "order": 27,
+      "question": "Seurat cluster markers",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "Seurat"
+        ]
+      }
+    },
+    {
+      "name": "seurat-modulescore",
+      "lane": "R",
+      "domain": "sc-scoring",
+      "entry": "scripts/run_seurat_modulescore.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "OSS",
+      "order": 28,
+      "question": "Seurat gene-program scores",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "Seurat"
+        ]
+      }
+    },
+    {
+      "name": "scater-qc",
+      "lane": "R",
+      "domain": "sc-qc",
+      "entry": "scripts/run_scater_qc.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "XQ",
+      "order": 29,
+      "question": "SCE per-cell quality control",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "scran-cluster",
+      "lane": "R",
+      "domain": "sc-cluster",
+      "entry": "scripts/run_scran_cluster.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "XC",
+      "order": 30,
+      "question": "SCE pooling, HVG, PCA, graph clustering and UMAP",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "batchelor-integrate",
+      "lane": "R",
+      "domain": "sc-integration",
+      "entry": "scripts/run_batchelor_integrate.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "XI",
+      "order": 31,
+      "question": "SingleCellExperiment batch integration",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "scran-markers",
+      "lane": "R",
+      "domain": "sc-markers",
+      "entry": "scripts/run_scran_markers.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "XM",
+      "order": 32,
+      "question": "SingleCellExperiment cluster marker scores",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "aucell-score",
+      "lane": "R",
+      "domain": "sc-scoring",
+      "entry": "scripts/run_aucell_score.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "AU",
+      "order": 33,
+      "question": "Single-cell gene-set activity by AUCell",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "singler-annotate",
+      "lane": "R",
+      "domain": "sc-annotation",
+      "entry": "scripts/run_singler_annotate.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SA",
+      "order": 34,
+      "question": "Reference cell-type annotation by SingleR",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "muscat-pseudobulk",
+      "lane": "R",
+      "domain": "sc-pseudobulk",
+      "entry": "scripts/run_muscat_pseudobulk.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "MP",
+      "order": 35,
+      "question": "Replicated differential expression within cell types / pseudobulk",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "speckle-propeller",
+      "lane": "R",
+      "domain": "sc-proportions",
+      "entry": "scripts/run_speckle_propeller.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SP",
+      "order": 36,
+      "question": "Cell-type proportion differences across replicated samples",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "cellchat-communication",
+      "lane": "R",
+      "domain": "sc-communication",
+      "entry": "scripts/run_cellchat_communication.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "CC",
+      "order": 37,
+      "question": "Inferred cell-cell ligand-receptor communication by CellChat",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "monocle3-trajectory",
+      "lane": "R",
+      "domain": "sc-trajectory",
+      "entry": "scripts/run_monocle3_trajectory.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "MT",
+      "order": 38,
+      "question": "Monocle3 graph trajectory, rooted pseudotime and graph-associated genes",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "slingshot-trajectory",
+      "lane": "R",
+      "domain": "sc-trajectory",
+      "entry": "scripts/run_slingshot_trajectory.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "SL",
+      "order": 39,
+      "question": "Lineages and pseudotime / Slingshot, tradeSeq",
+      "handoff": {
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    {
+      "name": "wgcna-network",
+      "lane": "R",
+      "domain": "network",
+      "entry": "scripts/run_wgcna_network.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "WG",
+      "order": 40,
+      "question": "Normalized bulk expression: exploratory coexpression modules and traits",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "WGCNA_network",
+          "colour_registry",
+          "module_eigengenes"
+        ]
+      }
+    },
+    {
+      "name": "maftools-landscape",
+      "lane": "R",
+      "domain": "mutation",
+      "entry": "scripts/run_maftools_landscape.R",
+      "version": "1.0.0",
+      "status": "accepted",
+      "qc_prefix": "MF",
+      "order": 41,
+      "question": "Somatic MAF: mutation landscape, TMB and cooccurrence",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "MAF"
+        ]
+      }
+    },
+    {
+      "name": "immunedeconv-infiltration",
+      "lane": "R",
+      "domain": "infiltration",
+      "entry": "scripts/run_immunedeconv_infiltration.R",
+      "version": "1.1.0",
+      "status": "accepted",
+      "qc_prefix": "ID",
+      "order": 42,
+      "question": "Human bulk TPM: explicit offline infiltration method",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "expression_matrix",
+          "infiltration"
+        ]
+      }
+    },
+    {
+      "name": "drc-dose",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_drc_dose.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "DRC",
+      "order": 43,
+      "question": "Independent biological-unit dose-response estimation",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_drc",
+          "development_model_metadata"
+        ]
+      }
+    },
+    {
+      "name": "lme4-lmm",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_lme4_lmm.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "LMM",
+      "order": 44,
+      "question": "Gaussian linear mixed-effects models for repeated subjects",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_lmerMod",
+          "development_model_metadata"
+        ]
+      }
+    },
+    {
+      "name": "emmeans-contrast",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_emmeans_contrast.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "EMM",
+      "order": 45,
+      "question": "Declared marginal contrasts from a verified lme4 candidate model",
+      "handoff": {
+        "inputs": [
+          "development_lmerMod",
+          "development_model_metadata"
+        ],
+        "outputs": [
+          "development_emmGrid",
+          "development_model_metadata"
+        ]
+      }
+    },
+    {
+      "name": "proda-diff",
+      "lane": "R",
+      "domain": "expression",
+      "entry": "scripts/run_proda_diff.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "PD",
+      "order": 46,
+      "question": "Two-group protein abundance with probabilistic dropout",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "feature_table",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "msstats-diff",
+      "lane": "R",
+      "domain": "expression",
+      "entry": "scripts/run_msstats_diff.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "MS",
+      "order": 47,
+      "question": "MSstats protein abundance contrasts with declared biological replication",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "feature_table",
+          "sample_table"
+        ]
+      }
+    },
+    {
+      "name": "drc-calibrate",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_drc_calibrate.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "CAL",
+      "order": 48,
+      "question": "Standard-curve inverse prediction and dilution titers",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_drc-calibrate",
+          "development_model_metadata"
+        ]
+      }
+    },
+    {
+      "name": "nlme-dose",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_nlme_dose.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "NLD",
+      "order": 49,
+      "question": "Repeated-subject nonlinear dose-response models",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_nlme-dose",
+          "development_model_metadata"
+        ]
+      }
+    },
+    {
+      "name": "omicstat-groupcompare",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_omicstat_groupcompare.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "GPC",
+      "order": 50,
+      "question": "Prespecified biological-unit tests, source advisory diagnostics, or independent fixed-grid distribution effects",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_group_comparison"
+        ]
+      }
+    },
+    {
+      "name": "omicstat-ddct",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_omicstat_ddct.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "DDC",
+      "order": 51,
+      "question": "Normalize qPCR Ct per biological unit and reference gene using prespecified delta-delta-Ct",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_ddct"
+        ]
+      }
+    },
+    {
+      "name": "survival-expr",
+      "lane": "R",
+      "domain": "expr-survival",
+      "entry": "scripts/run_survival_expr.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "SRV",
+      "order": 52,
+      "question": "Associate prespecified genes with right-censored survival using expression handoff, continuous Cox and declared KM cutoffs",
+      "handoff": {
+        "inputs": [
+          "expression_matrix"
+        ],
+        "outputs": [
+          "development_expression_survival"
+        ]
+      }
+    },
+    {
+      "name": "glmnet-coxsig",
+      "lane": "R",
+      "domain": "expr-survival",
+      "entry": "scripts/run_glmnet_coxsig.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "CXS",
+      "order": 53,
+      "question": "Train a prespecified expression LASSO-Cox signature and validate frozen coefficients with time-dependent ROC",
+      "handoff": {
+        "inputs": [
+          "expression_matrix",
+          "cox_signature"
+        ],
+        "outputs": [
+          "cox_signature"
+        ]
+      }
+    },
+    {
+      "name": "reactomepa-ora",
+      "lane": "R",
+      "domain": "annotation",
+      "entry": "scripts/run_reactomepa_ora.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "RPA",
+      "order": 54,
+      "question": "Run Reactome over-representation with explicit eligible Entrez background and frozen offline annotation",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "enrichment_table"
+        ]
+      }
+    },
+    {
+      "name": "dropletutils-emptydrops",
+      "lane": "R",
+      "domain": "annotation",
+      "entry": "scripts/run_dropletutils_emptydrops.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "EDP",
+      "order": 55,
+      "question": "Identify nonempty droplets with emptyDrops from unfiltered counts and explicit FDR/lower",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "omicstat-samplesize",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_omicstat_samplesize.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "SSZ",
+      "order": 75,
+      "question": "A priori independent biological-unit sample sizes or event requirements for five explicit laboratory designs",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_sample_size_plan"
+        ]
+      }
+    },
+    {
+      "name": "omicstat-agreement",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_omicstat_agreement.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "OAG",
+      "order": 76,
+      "question": "Explicit-design method or rater agreement: Bland-Altman limits and CI, ICC form, Cohen or Fleiss kappa",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "development_agreement_model"
+        ]
+      }
+    },
+    {
+      "name": "proc-roc",
+      "lane": "R",
+      "domain": "basic-stats",
+      "entry": "scripts/run_proc_roc.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "ROC",
+      "order": 77,
+      "question": "Independent-unit biomarker discrimination, explicit-direction ROC/AUC, exploratory cutoffs and adjusted paired DeLong comparisons",
+      "handoff": {
+        "inputs": [
+          "expression_matrix",
+          "feature_table"
+        ],
+        "outputs": [
+          "development_roc_model"
+        ]
+      }
+    },
+    {
+      "name": "scdblfinder-doublets",
+      "lane": "R",
+      "domain": "sc-qc",
+      "entry": "scripts/run_scdblfinder_doublets.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "SDF",
+      "order": 90,
+      "question": "Score and call heterotypic doublets in one droplet library with scDblFinder from raw UMI counts and an explicit expected doublet rate",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment"
+        ]
+      }
+    },
+    {
+      "name": "decontx-ambient",
+      "lane": "R",
+      "domain": "sc-qc",
+      "entry": "scripts/run_decontx_ambient.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "DCX",
+      "order": 91,
+      "question": "Estimate per-cell ambient RNA contamination and corrected counts for one droplet library with decontX from raw UMI counts bound by provenance",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "SingleCellExperiment",
+          "ambient_corrected_counts"
+        ]
+      }
+    },
+    {
+      "name": "chipseeker-chromatin",
+      "lane": "R",
+      "domain": "epigenomics",
+      "entry": "scripts/run_chipseeker_chromatin.R",
+      "version": "0.1.0",
+      "status": "accepted",
+      "qc_prefix": "CSC",
+      "order": 92,
+      "question": "Annotate ChIP-seq or ATAC peaks with the nearest transcript or gene, genomic region and distance to TSS using ChIPseeker and a declared hg38 or mm10 genome",
+      "handoff": {
+        "inputs": [],
+        "outputs": [
+          "peak_annotation"
+        ]
+      }
+    }
+  ]
+}

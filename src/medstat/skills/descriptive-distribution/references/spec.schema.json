@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:topic-exchange:descdist-spec:v1",
+  "title": "Provisional B2 descdist.v1 specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "spec_version",
+    "analysis",
+    "outcome"
+  ],
+  "properties": {
+    "spec_version": {
+      "const": "descdist.v1"
+    },
+    "analysis": {
+      "enum": [
+        "distribution_comparison",
+        "direct_standardization",
+        "joint_standardization",
+        "weighted_quantiles"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable internal participant identifier, one person per input row; never exported",
+      "default": "row_key"
+    },
+    "outcome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_levels": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "reference_group": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Differences are comparison minus this reference"
+    },
+    "strata": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "standard_population": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "weight"
+        ],
+        "properties": {
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Each row must have exactly all strata fields plus weight. Unique cells; weights sum to one. Same target for all groups."
+    },
+    "weight": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nonnegative per-person weights; this is not a survey design specification"
+    },
+    "estimand": {
+      "enum": [
+        "mean",
+        "proportion"
+      ],
+      "default": "mean"
+    },
+    "quantile_grid": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "exclusiveMaximum": 1
+      },
+      "minItems": 1,
+      "maxItems": 101,
+      "uniqueItems": true,
+      "default": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ]
+    },
+    "cdf_grid": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1,
+      "maxItems": 101,
+      "uniqueItems": true
+    },
+    "inference": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "enum": [
+            "none",
+            "iid_stratified_bootstrap"
+          ]
+        },
+        "replicates": {
+          "type": "integer",
+          "minimum": 200,
+          "maximum": 100000,
+          "default": 2000
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 20261010
+        },
+        "confidence_level": {
+          "const": 0.95,
+          "default": 0.95
+        },
+        "min_success_fraction": {
+          "type": "number",
+          "minimum": 0.95,
+          "maximum": 1,
+          "default": 0.95
+        }
+      }
+    },
+    "min_cell_n": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 1000000,
+      "default": 10
+    },
+    "make_figures": {
+      "type": "boolean",
+      "default": true
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1,
+      "default": "native units",
+      "description": "Display metadata only, never a numeric conversion"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "group"
+        ]
+      },
+      "then": {
+        "required": [
+          "group_levels"
+        ]
+      }
+    },
+    {
+      "if": {
+        "anyOf": [
+          {
+            "required": [
+              "group_levels"
+            ]
+          },
+          {
+            "required": [
+              "reference_group"
+            ]
+          }
+        ]
+      },
+      "then": {
+        "required": [
+          "group"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "analysis": {
+            "const": "distribution_comparison"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "group",
+          "group_levels",
+          "reference_group"
+        ],
+        "properties": {
+          "group_levels": {
+            "minItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "analysis": {
+            "enum": [
+              "direct_standardization",
+              "joint_standardization"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "strata",
+          "standard_population"
+        ],
+        "not": {
+          "required": [
+            "weight"
+          ]
+        }
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "strata"
+              ]
+            },
+            {
+              "required": [
+                "standard_population"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "analysis": {
+            "const": "joint_standardization"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "strata": {
+            "minItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "analysis": {
+            "const": "weighted_quantiles"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "weight",
+          "cdf_grid"
+        ],
+        "properties": {
+          "inference": {
+            "properties": {
+              "method": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "not": {
+          "required": [
+            "weight"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "analysis": {
+            "enum": [
+              "distribution_comparison",
+              "direct_standardization"
+            ]
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "cdf_grid"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "estimand"
+        ],
+        "properties": {
+          "estimand": {
+            "const": "proportion"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "analysis": {
+            "const": "direct_standardization"
+          }
+        }
+      }
+    }
+  ],
+  "x-runtime-checks": [
+    "Increasing grids; unique distinct input column roles",
+    "Fixed target keys exactly match strata; categories literal strings; weights sum within 1e-10",
+    "Reserved internal stratifier names rejected",
+    "One complete unique ID per input person before complete-case exclusions",
+    "Nonfinite/censored numeric values require upstream handling and are rejected",
+    "Target support and disclosure checks precede release; no unsupported-cell renormalization"
+  ]
+}

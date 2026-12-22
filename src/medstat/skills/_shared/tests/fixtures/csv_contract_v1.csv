@@ -1,0 +1,9 @@
+age,exposure,exposure__scaled,event,group
+31,10,1,0,"A, alpha"
+42,20,2,1,Beta
+53,30,3,0,伽马
+64,40,4,1,"A, alpha"
+NA,NA,NA,NA,NA
+75,50,5,0,
+86,60,6,1,Beta
+97,70,7,0,伽马

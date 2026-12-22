@@ -1,0 +1,21 @@
+{
+  "_note": "Copy to a private path and point MEDSTAT_REVIEW_BACKENDS at it. 'default' is used when medstat_review is called without a backend; omit it (or leave MEDSTAT_REVIEW_BACKENDS unset) and medstat_review writes only the packet and prompt (dry run). The reviewer is advisory: it never edits estimates, reviewer decisions or human statuses.",
+  "default": "codex_exec_example",
+  "backends": {
+    "codex_exec_example": {
+      "type": "codex_exec",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "high",
+      "codex_bin": "codex",
+      "timeout_s": 1800
+    },
+    "local_command_example": {
+      "type": "command",
+      "argv": ["python", "my_local_reviewer.py"],
+      "timeout_s": 900
+    },
+    "off": {
+      "type": "none"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "fgsea-prerank",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/fgsea-prerank/scripts/fgsea_prerank_core.R": "f1d9882cdde8a8308af83c1f69b2e7114975ad5ce2ee1ced8182c655f91071fa",
+    "skills/fgsea-prerank/scripts/fgsea_prerank_qc.R": "3f7d0a433bf6123447f160e2275ac64070bec8c8ce877b0fc0dfdca11d08ed84",
+    "skills/fgsea-prerank/scripts/fgsea_prerank_report.R": "fb5613cd8069abc74aed1233edea7a11e5686df4b83a0eff11ab655ce3102a23",
+    "skills/fgsea-prerank/scripts/run_fgsea_prerank.R": "127190fab4c5249ecc127280f725825e1e312cbb0a7451392fb84da950609f74",
+    "skills/fgsea-prerank/scripts/calls_registry.json": "d17e617910d4b9c6b28dcc6895358bae9ec5b3ef31d97e3a959526a9ed4ce2ba",
+    "skills/fgsea-prerank/tests/golden_manifest.csv": "796520565e5ab5f67ed9beb6e24107769ad7fdb9d005b6994a200bb9149edcda"
+  },
+  "doc_hashes": {
+    "skills/fgsea-prerank/SKILL.md": "85d982ec149567bed35117e755b52addffe90c0bb1b603e520a92ee266c3f62d",
+    "skills/fgsea-prerank/references/method-basis.md": "7a5d0c96663c098cd604d8f0d3246a15fb7716fc1a00392fcd6b7b8a7ba6c1a1",
+    "skills/fgsea-prerank/references/options.md": "ae2aaca7110c84c7342171a2cf20054712b59beb4f3b5051e39a866cf737e007",
+    "skills/fgsea-prerank/references/parameters.md": "b7251d2c781c3f3225341dd28fb76392e1520da41dd03f5402853ea68b684e4e",
+    "skills/fgsea-prerank/references/qc-rules.md": "e47cada350fb3a0e99f36f4e76c60dceffa679fedee44432076ef6f71a85b68b",
+    "skills/fgsea-prerank/references/reporting-templates.md": "901a188d9ed8bf0cf3041fff68146b2f454703d75d6eec0e9ba971c1f31c86ad",
+    "skills/fgsea-prerank/references/troubleshooting.md": "fe1db644990e6b7a6e29095b648425e137b04bd3313b61af6a62832be28274a4",
+    "skills/fgsea-prerank/tests/run_smoke_test.R": "4448b7990b8d25928669ae7d5f09211967250c3d3fb2c8b4841cb8b68fee4d6b",
+    "acceptance/exemplars/fgsea-prerank/PACK.md": "36d35a4709a01be8b79a4d8dadeffdc1d7371b9f4b552833c014c0bc17731cfe"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "fgsea": "1.38.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

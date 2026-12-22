@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "deseq2-qc",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/deseq2-qc/scripts/deseq2_qc_core.R": "1adbf9bdc4d45ea48e6abc7e0ef0df45d3654fd28a88211c1c163c9f2386d6cb",
+    "skills/deseq2-qc/scripts/deseq2_qc_qc.R": "156076f21229a6bafe877cb8a1c60f4ba47cb6a22b2a653e6e9ea00119cbc538",
+    "skills/deseq2-qc/scripts/deseq2_qc_report.R": "a8c2a528ed11ebe8b2692a7d52ce211ebe14cbcb3b62013113163b3ecdcc00a2",
+    "skills/deseq2-qc/scripts/run_deseq2_qc.R": "142d79090d3a913449eba3616bcca3cb06e10b4e97a50ee7ce3a27ca40518884",
+    "skills/deseq2-qc/scripts/calls_registry.json": "16d9f292665a0c86e6ac8503d3d1ece2b68210cc8b8407ea0b0ffba84f4cd303",
+    "skills/deseq2-qc/tests/golden_manifest.csv": "301e0f875b9cdd14ace6a36790131a722cf6f36f590eb69d3c232c3d8372776f"
+  },
+  "doc_hashes": {
+    "skills/deseq2-qc/SKILL.md": "1cfb8fd9a84c280079addffa2010d393fb198b0325cce1de0cf542fcb7c7f474",
+    "skills/deseq2-qc/references/method-basis.md": "ce0db1a33178388eb18a3dbf8295de5ad46e0bdb16a623a29c12fe77b9321a22",
+    "skills/deseq2-qc/references/options.md": "440cf0e4df085d3860922fb5c41ae8c3f96ee574eb07d3ae9acbb7a78d824530",
+    "skills/deseq2-qc/references/parameters.md": "1dd6d251a1160e8f7fb881087d78077eedb688c6c609dd486db6f0fc622f066e",
+    "skills/deseq2-qc/references/qc-rules.md": "e79129b41b292fbcffc3e9414877c1fca634777da1d0155e31631198f927aadb",
+    "skills/deseq2-qc/references/reporting-templates.md": "143133b261cf0fb7749f286f8f963df3cd2016325c571f271d37579f2000685a",
+    "skills/deseq2-qc/references/troubleshooting.md": "86bb4e47266f146ecb4bf7ac4c99205ece29aa5da0b2bd184bc39ba6e50d77d7",
+    "skills/deseq2-qc/tests/fixtures/make_pasilla.R": "4f017c1565fb4b49af3bf04fd924e2a388e830434b7ebcef7dc27859a29f0a1c",
+    "skills/deseq2-qc/tests/run_smoke_test.R": "9fc3b2fc403e0926384a62fcc7964a6865a4d1c41be558d22578c45901a27dd7",
+    "acceptance/exemplars/deseq2-qc/PACK.md": "7a9c9833d03c7c334a5d91a4691d1c4f2bc6857dd5959fd17698d5146f5dc4b3"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "DESeq2": "1.52.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

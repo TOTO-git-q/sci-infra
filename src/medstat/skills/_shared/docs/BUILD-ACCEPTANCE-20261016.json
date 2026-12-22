@@ -1,0 +1,94 @@
+{
+  "schema_version": "medstat.build-acceptance.v1",
+  "recorded_at": "2026-10-15T21:20:00Z",
+  "scope": "BUILD-PLAN-for-dot-20261016 P0/P1 only",
+  "acceptance": "blocked_by_pre_existing_scientific_output_contract_failures",
+  "deployment": "not_performed",
+  "runtime": {
+    "r": "R version 4.5.0 (2025-04-11)",
+    "packages": {
+      "survey": "4.5",
+      "mitools": "2.4",
+      "gtsummary": "2.6.1",
+      "cardx": "0.3.4",
+      "broom": "1.0.13",
+      "SCCS": "1.7",
+      "cobalt": "5.0.0",
+      "prais": "1.2.0",
+      "lpSolve": "5.6.23",
+      "adjustedCurves": "0.12.0",
+      "eventglm": "1.4.5",
+      "presize": "0.3.11",
+      "mediation": "4.5.1"
+    }
+  },
+  "representative_cli": {
+    "modules": 34,
+    "successful": 34,
+    "data": "invented or public smoke fixtures"
+  },
+  "inventory": {
+    "files": 808,
+    "unclassified_files": 0,
+    "figures": 132,
+    "figures_with_finite_type": 132,
+    "canonical_effect_files": 34,
+    "invalid_canonical_effect_files": 2
+  },
+  "flow": {
+    "checked_modules": 33,
+    "checked_mismatches": 0,
+    "release_only_not_checked": [
+      "descriptive-distribution"
+    ],
+    "additional_limit": "Generic meta inputs without participant N retain unavailable count provenance; no zero is invented."
+  },
+  "python_strict": {
+    "passed": 178,
+    "failed": 3,
+    "skipped": 12,
+    "subtests_passed": 254,
+    "failure_causes": [
+      "longitudinal-change slopes have absent n_unweighted (also repeated by M07 gate)",
+      "hierarchical-endpoints DOOR n_events exceeds n_unweighted"
+    ]
+  },
+  "topic_tests": {
+    "passed": 80,
+    "failed": 0,
+    "real_fixtures": "external authorized cache only, not distributed"
+  },
+  "frozen_m03_full_smokes_after_dependency_repairs": {
+    "passed_modules": 30,
+    "failed_modules": [
+      "assoc-workflow",
+      "rcs-analysis",
+      "its-analysis",
+      "propensity-score"
+    ],
+    "not_a_claim": "Not a complete rerun of every original smoke on final HEAD; final HEAD has 34 actual representative CLIs."
+  },
+  "legacy_csv_comparison": {
+    "modules": 34,
+    "raw_status_counts": {
+      "byte_equal": 306,
+      "changed": 6,
+      "new": 2
+    },
+    "interpretation": "Two corr-structure CSVs also reproduce exactly under separately tested serial RNG; other differences are clock/path/provenance. Added M04 files are new, not replacements."
+  },
+  "external_regression_counts": {
+    "headline_distinct_topics": 10,
+    "headline_additional_boundary_cases": 2,
+    "topic_lint_accepted": 250,
+    "topic_lint_historical": 30,
+    "cohort_archives": 3,
+    "messages_read_only": 472,
+    "decisions_with_metadata": 31
+  },
+  "published_heads": {
+    "medstat": "7cfd7091331c72914b5a28121c183cc8d116d15b",
+    "topic_exchange": "9034ff1492f54ae7f313e1b6037b9845c04e6390"
+  },
+  "publication_state": "Later local commits are not uploaded; permission pending; PR creation paused."
+}

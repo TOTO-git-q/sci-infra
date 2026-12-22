@@ -1,0 +1,22 @@
+{
+  "prompt_version": "extract-v1",
+  "library_versions": {"clinical": "extract-v2+clinical.3"},
+  "libraries": ["omics", "vaccine", "clinical"],
+  "daily_papers": 30,
+  "max_minutes": 150,
+  "max_attempts": 3,
+  "max_prompt_chars": 100000,
+  "max_atoms": 40,
+  "role": "extraction",
+  "model": "gpt-6.2-sol",
+  "policy_root": "~/clinical-research-automation",
+  "reserve_calls": 10,
+  "concurrency_waits": 10,
+  "query_hit_days": 30,
+  "library_titles": {"omics": "omics methods", "vaccine": "vaccine research", "clinical": "clinical research articles"},
+  "section_order": {
+    "omics": ["methods", "results", "limitations", "discussion", "abstract", "other", "introduction"],
+    "vaccine": ["abstract", "methods", "results", "discussion", "limitations", "other", "introduction"],
+    "clinical": ["abstract", "methods", "results", "limitations", "discussion", "other", "introduction"]
+  }
+}

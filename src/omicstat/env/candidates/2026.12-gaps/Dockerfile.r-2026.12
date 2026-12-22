@@ -1,0 +1,20 @@
+# omicstat-r 2026.12-gaps: 38 packages added on top of the sealed omicstat-r:2026.10.4 image
+# (Bioconductor 3.23 repositories, CRAN snapshot 2026-09-15 already set in Rprofile.site).
+# Build ONLY through env/candidates/2026.12-gaps/build_2026_12.sh, which passes the base image by id.
+# Build context = repository root.
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+
+LABEL org.omicstat.candidate="2026.12-gaps" \
+      org.omicstat.candidate_lane="R"
+
+COPY env/candidates/2026.12-gaps/r_addons_lock.csv /opt/omicstat/env/candidates/2026.12-gaps/r_addons_lock.csv
+COPY env/candidates/2026.12-gaps/install_r_gaps.R /opt/omicstat/env/candidates/2026.12-gaps/install_r_gaps.R
+
+# Installs the roots, then fails the build unless the closure equals the lock and no earlier package changed.
+RUN Rscript /opt/omicstat/env/candidates/2026.12-gaps/install_r_gaps.R \
+      /opt/omicstat/env/candidates/2026.12-gaps/r_addons_lock.csv \
+    && Rscript /opt/omicstat/env/r/write_pkg_lock.R /opt/omicstat/pkg_lock.csv
+
+WORKDIR /omicstat
+CMD ["R", "--no-save"]

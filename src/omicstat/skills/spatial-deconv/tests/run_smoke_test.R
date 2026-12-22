@@ -1,0 +1,17 @@
+# requires: spacexr SpatialExperiment SummarizedExperiment jsonlite digest
+here<-dirname(normalizePath(sub('^--file=','',grep('^--file=',commandArgs(FALSE),value=TRUE)[1])))
+if(!requireNamespace('spacexr',quietly=TRUE)){cat('SKIP: spacexr is not installed in this image (needs omicstat-r:2026.12-gaps)\n');quit(status=0)}
+entry<-file.path(here,'../scripts/run_spatial_deconv.R')
+fx<-tempfile();out<-tempfile();dir.create(fx)
+stopifnot(system2('Rscript',c(shQuote(file.path(here,'make_inputs.R')),shQuote(fx)))==0)
+base<-c('--cell-type-col','cell_type','--mode','doublet','--max-cores','1','--development-mode','--seed','20261207')
+run<-function(spatial,reference,outdir)system2('Rscript',c(shQuote(entry),shQuote(c('--spatial',file.path(fx,spatial),'--reference',file.path(fx,reference),base,'--outdir',outdir))),stdout=TRUE,stderr=TRUE)
+msg<-run('spatial.rds','reference.rds',out);stopifnot(is.null(attr(msg,'status')))
+d<-utils::read.csv(file.path(out,'tables/pixel_weights.csv'),stringsAsFactors=FALSE,check.names=FALSE)
+w<-as.matrix(d[,grep('^weight_',names(d)),drop=FALSE]);cs<-rowSums(w)
+stopifnot(nrow(d)>0L,!anyDuplicated(d$pixel),all(abs(cs-1)<1e-6|abs(cs)<1e-8),all(w>=-1e-8));cat('PASS one weight row per pixel; rows sum to 1 or 0\n')
+stopifnot(file.exists(file.path(out,'tables/celltype_summary.csv')),file.exists(file.path(out,'figures/dominant_celltype.png')),file.exists(file.path(out,'qc/qc_results.csv')));cat('PASS summary, figure and QC table\n')
+h<-jsonlite::fromJSON(file.path(out,'objects/handoff.json'));stopifnot(isTRUE(h$state$spatial_deconvolved),!isTRUE(h$state$qc_complete));cat('PASS candidate handoff\n')
+msg<-run('spatial.rds','reference-one-type.rds',tempfile());stopifnot(any(grepl('OS_INVALID_DESIGN',msg)));cat('PASS single-type reference refused\n')
+msg<-run('spatial-fractional.rds','reference.rds',tempfile());stopifnot(any(grepl('OS_INVALID_INPUT',msg)));cat('PASS fractional spatial counts refused\n')
+unlink(c(fx,out),recursive=TRUE)

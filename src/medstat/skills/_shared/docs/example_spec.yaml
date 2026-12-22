@@ -1,0 +1,50 @@
+# example_spec.yaml -- NHANES-style unified analysis spec.
+# See spec_schema.md for the field-by-field definition and which module consumes what.
+# This example is deliberately close to the shape spec_to_args() and the shared tests
+# exercise: continuous exposure (BMI) -> Cox mortality outcome, three adjustment tiers,
+# complex-survey design, one subgroup set, one mediator, a small sensitivity menu.
+
+data: nhanes_2011_2018.csv
+id: SEQN
+
+survey:
+  weights: WTMEC8YR
+  strata: SDMVSTRA
+  psu: SDMVPSU
+  cycles: 4
+  nest: true
+
+exposure:
+  var: bmi
+  type: continuous
+  transform: none
+  quantiles: 4
+  ref: median
+
+outcome:
+  var: mortstat
+  type: cox
+  time: permth_exm
+  event: 1
+
+models:
+  model1: []
+  model2: [age, sex, race]
+  model3: [age, sex, race, smoke, alcohol, pa, htn, dm, egfr]
+
+subgroups: [agegrp, sex, race, smoke]
+
+mediators: [crp, hba1c]
+
+sensitivity: [cc_vs_mi, trim_1_99, exclude_early_events, evalue]
+
+rcs:
+  knots: 4
+  trunc: [0.01, 0.99]
+  threshold: auto
+
+output:
+  outdir: out/
+  prefix: bmi_mortality
+  lang: en
+  seed: 20250813

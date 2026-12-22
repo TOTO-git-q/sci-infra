@@ -1,0 +1,43 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "limma-camera",
+  "module_version": "1.1.1",
+  "code_hashes": {
+    "skills/limma-camera/scripts/limma_camera_core.R": "bdc6083ef9b7e30b141ff93158032c6576be2eb43cb1d72557ec84857f41b489",
+    "skills/limma-camera/scripts/limma_camera_qc.R": "a3d667d961a43fa60ebf9d7d3ead529493c76573d6e58865b0b7d6fef26fa08c",
+    "skills/limma-camera/scripts/limma_camera_report.R": "2dfb3ac28b9436d6b75ed38d56cc2f254a131791ee05c181e1575605414c6f29",
+    "skills/limma-camera/scripts/run_limma_camera.R": "7ed606c2c7fd531c019ef03e50472c654f49736884d0b3fc5a31fcc5ee5c5df5",
+    "skills/limma-camera/scripts/calls_registry.json": "4e6e2ec17ffa92b821a60977042b97f1db3cc73c36bede11f134055d20f238ae",
+    "skills/limma-camera/tests/golden_manifest.csv": "7268e078a83cc03550241429d7530107254ae7c0a707beeb7bb7599d8e82aab1"
+  },
+  "doc_hashes": {
+    "skills/limma-camera/SKILL.md": "39bfdab4c938a574f96473d24e99109fc93f8c4d90f5a35ea7b38cf66d2a0cec",
+    "skills/limma-camera/references/method-basis.md": "150a793a5cf24e5edb170a0d265cbf8358cffba0e3dcb6ffb2645580f9f85e24",
+    "skills/limma-camera/references/options.md": "878b66a1cc92352fa8033ef51fbd87e4f93a34a7ff4d9290f23f5565c1930b6f",
+    "skills/limma-camera/references/parameters.md": "054ce6ada55a9adfb8e04f6a2fcc25a63e0b185ddd2442afe7784cef439a5fb8",
+    "skills/limma-camera/references/qc-rules.md": "045438b23de587683857b000b46f374976eb91a2f1467f9615e28a4b7d016f60",
+    "skills/limma-camera/references/reporting-templates.md": "abbea01d338a23eed8f9ad6170f5a796ab5ef2df42f35060a35b0267f9aab61a",
+    "skills/limma-camera/references/troubleshooting.md": "a7f1ac05039b746628573b4c74bf69265fc41b820d324a02019f5ae11b75a11f",
+    "skills/limma-camera/tests/fixtures/make_yoruba.R": "def4e4f0c1f0d861d6b11220b7d85605a1cc17d8151c5b5276ed50715599c04a",
+    "skills/limma-camera/tests/registry_values_check.R": "4c714bcfc99d3bd0171e56b8ae0a93c4674581c779928924a2cf3253aba84b67",
+    "skills/limma-camera/tests/run_smoke_test.R": "115a03b32575ca9bbb49c9c6fd0acd9a7c7a8cfa4ccd8c3371b156ea44f1fa49",
+    "acceptance/exemplars/limma-camera/PACK.md": "00dc012f579c4a8e89426a060fce966f4ba0c424f14015e6302bba1687e62d80"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "limma": "3.68.5"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

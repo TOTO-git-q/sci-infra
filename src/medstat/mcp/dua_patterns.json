@@ -1,0 +1,5 @@
+{
+  "dua": {
+    "patterns": ["mimic", "eicu", "physionet", "\\binspire\\b"]
+  }
+}

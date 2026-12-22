@@ -1,0 +1,9 @@
+{
+  "dua": {
+    "patterns": [
+      "mimic",
+      "eicu",
+      "restricted_dataset"
+    ]
+  }
+}

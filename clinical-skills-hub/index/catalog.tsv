@@ -1,0 +1,846 @@
+repo	group	name	path
+claude-statistical-analysis-skill	(root)	statistical-analysis	repos/claude-statistical-analysis-skill/SKILL.md
+data-analytics-skills	01-data-quality-validation	data-quality-audit	repos/data-analytics-skills/01-data-quality-validation/data-quality-audit/SKILL.md
+data-analytics-skills	01-data-quality-validation	metric-reconciliation	repos/data-analytics-skills/01-data-quality-validation/metric-reconciliation/SKILL.md
+data-analytics-skills	01-data-quality-validation	programmatic-eda	repos/data-analytics-skills/01-data-quality-validation/programmatic-eda/SKILL.md
+data-analytics-skills	01-data-quality-validation	query-validation	repos/data-analytics-skills/01-data-quality-validation/query-validation/SKILL.md
+data-analytics-skills	01-data-quality-validation	schema-mapper	repos/data-analytics-skills/01-data-quality-validation/schema-mapper/SKILL.md
+data-analytics-skills	02-documentation-knowledge	analysis-assumptions-log	repos/data-analytics-skills/02-documentation-knowledge/analysis-assumptions-log/SKILL.md
+data-analytics-skills	02-documentation-knowledge	analysis-documentation	repos/data-analytics-skills/02-documentation-knowledge/analysis-documentation/SKILL.md
+data-analytics-skills	02-documentation-knowledge	data-catalog-entry	repos/data-analytics-skills/02-documentation-knowledge/data-catalog-entry/SKILL.md
+data-analytics-skills	02-documentation-knowledge	metric-reconciliation	repos/data-analytics-skills/02-documentation-knowledge/metric-reconciliation/SKILL.md
+data-analytics-skills	02-documentation-knowledge	schema-mapper	repos/data-analytics-skills/02-documentation-knowledge/schema-mapper/SKILL.md
+data-analytics-skills	02-documentation-knowledge	semantic-model-builder	repos/data-analytics-skills/02-documentation-knowledge/semantic-model-builder/SKILL.md
+data-analytics-skills	02-documentation-knowledge	sql-to-business-logic	repos/data-analytics-skills/02-documentation-knowledge/sql-to-business-logic/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	ab-test-analysis	repos/data-analytics-skills/03-data-analysis-investigation/ab-test-analysis/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	business-metrics-calculator	repos/data-analytics-skills/03-data-analysis-investigation/business-metrics-calculator/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	cohort-analysis	repos/data-analytics-skills/03-data-analysis-investigation/cohort-analysis/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	funnel-analysis	repos/data-analytics-skills/03-data-analysis-investigation/funnel-analysis/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	root-cause-investigation	repos/data-analytics-skills/03-data-analysis-investigation/root-cause-investigation/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	segmentation-analysis	repos/data-analytics-skills/03-data-analysis-investigation/segmentation-analysis/SKILL.md
+data-analytics-skills	03-data-analysis-investigation	time-series-analysis	repos/data-analytics-skills/03-data-analysis-investigation/time-series-analysis/SKILL.md
+data-analytics-skills	04-data-storytelling-visualization	dashboard-specification	repos/data-analytics-skills/04-data-storytelling-visualization/dashboard-specification/SKILL.md
+data-analytics-skills	04-data-storytelling-visualization	data-narrative-builder	repos/data-analytics-skills/04-data-storytelling-visualization/data-narrative-builder/SKILL.md
+data-analytics-skills	04-data-storytelling-visualization	executive-summary-generator	repos/data-analytics-skills/04-data-storytelling-visualization/executive-summary-generator/SKILL.md
+data-analytics-skills	04-data-storytelling-visualization	insight-synthesis	repos/data-analytics-skills/04-data-storytelling-visualization/insight-synthesis/SKILL.md
+data-analytics-skills	04-data-storytelling-visualization	visualization-builder	repos/data-analytics-skills/04-data-storytelling-visualization/visualization-builder/SKILL.md
+data-analytics-skills	05-stakeholder-communication	analysis-qa-checklist	repos/data-analytics-skills/05-stakeholder-communication/analysis-qa-checklist/SKILL.md
+data-analytics-skills	05-stakeholder-communication	impact-quantification	repos/data-analytics-skills/05-stakeholder-communication/impact-quantification/SKILL.md
+data-analytics-skills	05-stakeholder-communication	methodology-explainer	repos/data-analytics-skills/05-stakeholder-communication/methodology-explainer/SKILL.md
+data-analytics-skills	05-stakeholder-communication	stakeholder-requirements-gathering	repos/data-analytics-skills/05-stakeholder-communication/stakeholder-requirements-gathering/SKILL.md
+data-analytics-skills	05-stakeholder-communication	technical-to-business-translator	repos/data-analytics-skills/05-stakeholder-communication/technical-to-business-translator/SKILL.md
+data-analytics-skills	06-workflow-optimization	analysis-planning	repos/data-analytics-skills/06-workflow-optimization/analysis-planning/SKILL.md
+data-analytics-skills	06-workflow-optimization	analysis-retrospective	repos/data-analytics-skills/06-workflow-optimization/analysis-retrospective/SKILL.md
+data-analytics-skills	06-workflow-optimization	context-packager	repos/data-analytics-skills/06-workflow-optimization/context-packager/SKILL.md
+data-analytics-skills	06-workflow-optimization	peer-review-template	repos/data-analytics-skills/06-workflow-optimization/peer-review-template/SKILL.md
+medical-research-skills	(root)	skill-auditor	repos/medical-research-skills/skill-auditor/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	arxiv-preflight	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/arxiv-preflight/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	author-response-builder	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/author-response-builder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	claim-strength-calibrator	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/claim-strength-calibrator/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	conference-abstract-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/conference-abstract-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	consistency-checker-across-manuscript	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/consistency-checker-across-manuscript/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	cover-letter-drafter	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/cover-letter-drafter/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	discussion-composer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/discussion-composer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	figure-legend-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/figure-legend-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	grant-specific-aims-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/grant-specific-aims-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	graphical-abstract-generator	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/graphical-abstract-generator/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	introduction-logic-builder	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/introduction-logic-builder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	introduction-section-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/introduction-section-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	latex-manuscript-format-converter	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/latex-manuscript-format-converter/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	lay-summary-for-cross-disciplinary-teams	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/lay-summary-for-cross-disciplinary-teams/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	limitation-and-risk-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/limitation-and-risk-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	medical-english-precision-editor	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/medical-english-precision-editor/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	methods-section-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/methods-section-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	paper-sprint-review	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/paper-sprint-review/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	poster-storyline-builder	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/poster-storyline-builder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	reference-integrity-checker	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/reference-integrity-checker/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	reporting-guideline-compliance-checker	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/reporting-guideline-compliance-checker/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	results-section-structurer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/results-section-structurer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	results-section-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/results-section-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	revision-strategy-planner	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/revision-strategy-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	slide-deck-for-lab-meeting	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/slide-deck-for-lab-meeting/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	table-narrative-writer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/table-narrative-writer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	target-journal-matcher	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/target-journal-matcher/SKILL.md
+medical-research-skills	awesome-med-research-skills/Academic Writing	title-and-abstract-optimizer	repos/medical-research-skills/awesome-med-research-skills/Academic Writing/title-and-abstract-optimizer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	batch-effect-correction	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/batch-effect-correction/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	cerna-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/cerna-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	cibersort-immune-infiltration-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/cibersort-immune-infiltration-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	consensus-clustering-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/consensus-clustering-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	decision-curve-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/decision-curve-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	decision-tree-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/decision-tree-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	deg-screening-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/deg-screening-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	differential-expression-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/differential-expression-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	elastic-net-feature-selection	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/elastic-net-feature-selection/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	estimate-immune-score-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/estimate-immune-score-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	external-model-validation	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/external-model-validation/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	gene-protein-expression-matrix-normalization	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/gene-protein-expression-matrix-normalization/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	gokegg-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/gokegg/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	gsea	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/gsea/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	gsva-analysis-and-visualization	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/gsva-analysis-and-visualization/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	hierarchical-clustering-plot	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/hierarchical-clustering-plot/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	immune-pathway-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/immune-pathway-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	km-survival-curve	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/km-survival-curve/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	knn-imputation	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/knn-imputation/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	lasso-logistics-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/lasso-logistics-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	lightgbm-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/LightGBM-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	lncrna-regulatory-network-construction-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/lncrna-regulatory-network-construction-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	model-calibration-curve	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/model-calibration-curve/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	nomogram-construction	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/nomogram-construction/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	pca-dimensionality-reduction	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/pca-dimensionality-reduction/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	ppi-network-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/ppi-network-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	rf-model-importance-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/rf-model-importance-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	roc-diagnostic-performance	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/roc-diagnostic-performance/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	sample-correlation-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/sample-correlation-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	sample-group-sankey-plot	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/sample-group-sankey-plot/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	ssgsea-immune-infiltration-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/ssgsea-immune-infiltration-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	svm-model-importance-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/svm-model-importance-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	tf-target-gene-regulatory-network	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/tf-target-gene-regulatory-network/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	time-dependent-roc	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/time-dependent-roc/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	umap-tsne-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/umap-tsne-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	univariate-multivariable-cox-regression	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/univariate-multivariable-cox-regression/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	wgcna-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/wgcna-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Data Analysis	xgboost-analysis	repos/medical-research-skills/awesome-med-research-skills/Data Analysis/XGBoost-analysis/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	basic-discovery-translational-opportunity-finder	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/basic-discovery-translational-opportunity-finder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	bioinformatics-translational-opportunity-finder	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/bioinformatics-translational-opportunity-finder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	biomarker-landscape-scanner	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/biomarker-landscape-scanner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	biomedical-search-strategy-builder	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/biomedical-search-strategy-builder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	clinical-question-clarifier	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/clinical-question-clarifier/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	contradictory-findings-resolver	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/contradictory-findings-resolver/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	disease-mechanism-evidence-map	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/disease-mechanism-evidence-map/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	drug-target-evidence-landscape	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/drug-target-evidence-landscape/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	evidence-level-ranker	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/evidence-level-ranker/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	figure-first-paper-reader	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/figure-first-paper-reader/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	high-value-paper-screener	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/high-value-paper-screener/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	medical-research-gap-finder	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/medical-research-gap-finder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	medical-research-literature-reader-pro	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/medical-research-literature-reader-pro/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	medical-topic-saturation-and-whitespace-checker	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/medical-topic-saturation-and-whitespace-checker/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	method-gap-detector	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/method-gap-detector/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	methods-reverse-engineer	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/methods-reverse-engineer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	multi-database-literature-collector	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/multi-database-literature-collector/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	novelty-vs-feasibility-assessor	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/novelty-vs-feasibility-assessor/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	paper-to-claim-verifier	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/paper-to-claim-verifier/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	population-gap-detector	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/population-gap-detector/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	preprint-surveillance-finder	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/preprint-surveillance-finder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	result-reliability-checker	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/result-reliability-checker/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	study-design-identifier	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/study-design-identifier/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	topic-evidence-mapper	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/topic-evidence-mapper/SKILL.md
+medical-research-skills	awesome-med-research-skills/Evidence Insight	unmet-clinical-need-extractor	repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/unmet-clinical-need-extractor/SKILL.md
+medical-research-skills	awesome-med-research-skills/Other	bianque	repos/medical-research-skills/awesome-med-research-skills/Other/bianque/SKILL.md
+medical-research-skills	awesome-med-research-skills/Other	mendel	repos/medical-research-skills/awesome-med-research-skills/Other/mendel/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	active-comparator-single-soc-faers-safety-comparison	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/active-comparator-single-soc-faers-safety-comparison/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	aim-and-hypothesis-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/aim-and-hypothesis-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	animal-and-cell-validation-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/animal-and-cell-validation-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	bidirectional-multi-phenotype-mr-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/bidirectional-multi-phenotype-mr-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	bulk-omics-integrative-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/bulk-omics-integrative-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	case-control-study-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/case-control-study-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	clinical-cohort-protocol-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/clinical-cohort-protocol-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	comorbidity-common-immune-biomarker-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/comorbidity-common-immune-biomarker-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	comparative-network-toxicology-shared-mechanism-reference-grounded	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/comparative-network-toxicology-shared-mechanism-reference-grounded/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	confounder-and-bias-control-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/confounder-and-bias-control-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	conventional-non-oncology-hub-gene-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/conventional-non-oncology-hub-gene-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	conventional-oncology-hub-gene-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/conventional-oncology-hub-gene-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	cross-disease-shared-biomarker-network-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/cross-disease-shared-biomarker-network-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	drug-repurposing-study-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/drug-repurposing-study-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	dual-disease-shared-transcriptome-biomarker-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/dual-disease-shared-transcriptome-biomarker-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	endpoint-definition-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/endpoint-definition-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	faers-pharmacovigilance-disproportionality-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/faers-pharmacovigilance-disproportionality-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	feasibility-aware-study-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/feasibility-aware-study-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	generic-phenotype-scoring-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/generic-phenotype-scoring-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	inclusion-exclusion-criteria-builder	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/inclusion-exclusion-criteria-builder/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	mechanism-to-validation-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/mechanism-to-validation-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	medical-research-algorithm-matcher	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/medical-research-algorithm-matcher/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	medical-research-gap-to-study-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/medical-research-gap-to-study-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	mendelian-randomization-protocol-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/mendelian-randomization-protocol-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	mr-scrna-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/mr-scrna-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	multi-omics-clinical-integration-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/multi-omics-clinical-integration-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	nhanes-clinical-retrospective-biomarker-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/nhanes-clinical-retrospective-biomarker-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	non-tumor-mechanism-guided-diagnostic-ml-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/non-tumor-mechanism-guided-diagnostic-ml-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	pcd-immune-oncology-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/pcd-immune-oncology-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	primary-plan-recommender	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/primary-plan-recommender/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	process-related-diagnostic-biomarker-nomogram-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/process-related-diagnostic-biomarker-nomogram-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	prognostic-biomarker-protocol-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/prognostic-biomarker-protocol-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	qtl-colocalization-study-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/qtl-colocalization-study-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	real-world-evidence-study-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/real-world-evidence-study-designer/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	sample-size-and-power-planning-assistant	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/sample-size-and-power-planning-assistant/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-cell-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-cell-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-compound-network-toxicology-disease-link-reference-grounded	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-compound-network-toxicology-disease-link-reference-grounded/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-drug-adverse-effect-hub-first-network-pharmacology	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-drug-adverse-effect-hub-first-network-pharmacology/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-drug-adverse-effect-pathway-anchored-network-pharmacology	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-drug-adverse-effect-pathway-anchored-network-pharmacology/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-drug-faers-safety-profile-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-drug-faers-safety-profile-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	single-gene-oncology-reference-grounded-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/single-gene-oncology-reference-grounded-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	study-objective-refiner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/study-objective-refiner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	translational-study-blueprint	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/translational-study-blueprint/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	treatment-response-predictor-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/treatment-response-predictor-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	tumor-immune-infiltration-diagnostic-ml-research-planner	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/tumor-immune-infiltration-diagnostic-ml-research-planner/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	two-sample-mr-exposure-screening-reference-grounded	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/two-sample-mr-exposure-screening-reference-grounded/SKILL.md
+medical-research-skills	awesome-med-research-skills/Protocol Design	validation-strategy-designer	repos/medical-research-skills/awesome-med-research-skills/Protocol Design/validation-strategy-designer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	abstract-summarizer	repos/medical-research-skills/scientific-skills/Academic Writing/abstract-summarizer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	abstract-trimmer	repos/medical-research-skills/scientific-skills/Academic Writing/abstract-trimmer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	academic-abstract-refiner	repos/medical-research-skills/scientific-skills/Academic Writing/academic-abstract-refiner/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	academic-highlight-generator	repos/medical-research-skills/scientific-skills/Academic Writing/academic-highlight-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	adverse-event-narrative	repos/medical-research-skills/scientific-skills/Academic Writing/adverse-event-narrative/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	anatomy-quiz-master	repos/medical-research-skills/scientific-skills/Academic Writing/anatomy-quiz-master/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	anki-card-creator	repos/medical-research-skills/scientific-skills/Academic Writing/anki-card-creator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	authorship-credit-gen	repos/medical-research-skills/scientific-skills/Academic Writing/authorship-credit-gen/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	automated-soap-note-generator	repos/medical-research-skills/scientific-skills/Academic Writing/automated-soap-note-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	biomed-outline-generator	repos/medical-research-skills/scientific-skills/Academic Writing/biomed-outline-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	biotech-pitch-deck-narrative	repos/medical-research-skills/scientific-skills/Academic Writing/biotech-pitch-deck-narrative/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	blind-review-sanitizer	repos/medical-research-skills/scientific-skills/Academic Writing/blind-review-sanitizer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	citation-formatter	repos/medical-research-skills/scientific-skills/Academic Writing/citation-formatter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	clinical-decision-support	repos/medical-research-skills/scientific-skills/Academic Writing/clinical-decision-support/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	conference-abstract-adaptor	repos/medical-research-skills/scientific-skills/Academic Writing/conference-abstract-adaptor/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	conference-poster-pitch	repos/medical-research-skills/scientific-skills/Academic Writing/conference-poster-pitch/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	cover-letter-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/cover-letter-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	cover-letter-generator	repos/medical-research-skills/scientific-skills/Academic Writing/cover-letter-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	dei-statement-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/dei-statement-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	digital-twin-discharge-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/digital-twin-discharge-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	discharge-summary-writer	repos/medical-research-skills/scientific-skills/Academic Writing/discharge-summary-writer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	discussion-section-architect	repos/medical-research-skills/scientific-skills/Academic Writing/discussion-section-architect/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	ectd-xml-compiler	repos/medical-research-skills/scientific-skills/Academic Writing/ectd-xml-compiler/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	ehr-semantic-compressor	repos/medical-research-skills/scientific-skills/Academic Writing/ehr-semantic-compressor/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	faq-generator	repos/medical-research-skills/scientific-skills/Academic Writing/faq-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	figure-legend-gen	repos/medical-research-skills/scientific-skills/Academic Writing/figure-legend-gen/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	figure-reference-checker	repos/medical-research-skills/scientific-skills/Academic Writing/figure-reference-checker/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	find-paper-references	repos/medical-research-skills/scientific-skills/Academic Writing/find-paper-references/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	format-references-endnote	repos/medical-research-skills/scientific-skills/Academic Writing/format-references-endnote/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	format-references-zotero	repos/medical-research-skills/scientific-skills/Academic Writing/format-references-zotero/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	grant-budget-justification	repos/medical-research-skills/scientific-skills/Academic Writing/grant-budget-justification/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	grant-mock-reviewer	repos/medical-research-skills/scientific-skills/Academic Writing/grant-mock-reviewer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	grant-proposal-assistant	repos/medical-research-skills/scientific-skills/Academic Writing/grant-proposal-assistant/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	graph-interpretation	repos/medical-research-skills/scientific-skills/Academic Writing/graph-interpretation/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	hipaa-compliance-auditor	repos/medical-research-skills/scientific-skills/Academic Writing/hipaa-compliance-auditor/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	iacuc-protocol-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/iacuc-protocol-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	irb-application-assistant	repos/medical-research-skills/scientific-skills/Academic Writing/irb-application-assistant/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	journal-club-presenter	repos/medical-research-skills/scientific-skills/Academic Writing/journal-club-presenter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	journal-cover-prompter	repos/medical-research-skills/scientific-skills/Academic Writing/journal-cover-prompter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	labarchive-integration	repos/medical-research-skills/scientific-skills/Academic Writing/labarchive-integration/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	latex-posters	repos/medical-research-skills/scientific-skills/Academic Writing/latex-posters/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	lay-press-release-writer	repos/medical-research-skills/scientific-skills/Academic Writing/lay-press-release-writer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	lay-summary-gen	repos/medical-research-skills/scientific-skills/Academic Writing/lay-summary-gen/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	linkedin-optimizer	repos/medical-research-skills/scientific-skills/Academic Writing/linkedin-optimizer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	literature-review	repos/medical-research-skills/scientific-skills/Academic Writing/literature-review/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	market-access-value	repos/medical-research-skills/scientific-skills/Academic Writing/market-access-value/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-cv-resume-builder	repos/medical-research-skills/scientific-skills/Academic Writing/medical-cv-resume-builder/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-device-mdr-auditor	repos/medical-research-skills/scientific-skills/Academic Writing/medical-device-mdr-auditor/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-email-polisher	repos/medical-research-skills/scientific-skills/Academic Writing/medical-email-polisher/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-imaging-review	repos/medical-research-skills/scientific-skills/Academic Writing/medical-imaging-review/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-review-writer-architect	repos/medical-research-skills/scientific-skills/Academic Writing/medical-review-writer-architect/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-scribe-dictation	repos/medical-research-skills/scientific-skills/Academic Writing/medical-scribe-dictation/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medical-translation	repos/medical-research-skills/scientific-skills/Academic Writing/medical-translation/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	medication-adherence-message-gen	repos/medical-research-skills/scientific-skills/Academic Writing/medication-adherence-message-gen/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meeting-minutes	repos/medical-research-skills/scientific-skills/Academic Writing/meeting-minutes/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-analysis-methods-generator	repos/medical-research-skills/scientific-skills/Academic Writing/meta-analysis-methods-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-baseline-generator	repos/medical-research-skills/scientific-skills/Academic Writing/meta-baseline-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-manuscript-generator	repos/medical-research-skills/scientific-skills/Academic Writing/meta-manuscript-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-results-forest-plot-analyzer	repos/medical-research-skills/scientific-skills/Academic Writing/meta-results-forest-plot-analyzer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-results-funnel-plot-generator	repos/medical-research-skills/scientific-skills/Academic Writing/meta-results-funnel-plot-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-results-risk-of-bias	repos/medical-research-skills/scientific-skills/Academic Writing/meta-results-risk-of-bias/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	meta-results-sensitivity-analysis	repos/medical-research-skills/scientific-skills/Academic Writing/meta-results-sensitivity-analysis/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	method-writing	repos/medical-research-skills/scientific-skills/Academic Writing/method-writing/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	microbiome-diversity-reporter	repos/medical-research-skills/scientific-skills/Academic Writing/microbiome-diversity-reporter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	moa-explainer	repos/medical-research-skills/scientific-skills/Academic Writing/moa-explainer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	molecular-review-workflow	repos/medical-research-skills/scientific-skills/Academic Writing/molecular-review-workflow/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	networking-email-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/networking-email-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	nih-biosketch-builder	repos/medical-research-skills/scientific-skills/Academic Writing/nih-biosketch-builder/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	nsfc-grant-writer	repos/medical-research-skills/scientific-skills/Academic Writing/nsfc-grant-writer/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	paper-web	repos/medical-research-skills/scientific-skills/Academic Writing/paper-2-web/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	patent-assistant	repos/medical-research-skills/scientific-skills/Academic Writing/patent-assistant/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	patient-recruitment-ad-gen	repos/medical-research-skills/scientific-skills/Academic Writing/patient-recruitment-ad-gen/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	peer-review	repos/medical-research-skills/scientific-skills/Academic Writing/peer-review/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	peer-review-response-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/peer-review-response-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	personal-statement	repos/medical-research-skills/scientific-skills/Academic Writing/personal-statement/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	poster-layout-planner	repos/medical-research-skills/scientific-skills/Academic Writing/poster-layout-planner/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	presentation-hook	repos/medical-research-skills/scientific-skills/Academic Writing/presentation-hook/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	prior-auth-letter-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/prior-auth-letter-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	q-and-a-prep-partner	repos/medical-research-skills/scientific-skills/Academic Writing/q-and-a-prep-partner/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	radiology-image-quiz	repos/medical-research-skills/scientific-skills/Academic Writing/radiology-image-quiz/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	rebuttal-letter-strategist	repos/medical-research-skills/scientific-skills/Academic Writing/rebuttal-letter-strategist/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	recommendation-letter-assistant	repos/medical-research-skills/scientific-skills/Academic Writing/recommendation-letter-assistant/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	reference-style-sync	repos/medical-research-skills/scientific-skills/Academic Writing/reference-style-sync/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	regulatory-submission	repos/medical-research-skills/scientific-skills/Academic Writing/regulatory-submission/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	residency-interview-prep	repos/medical-research-skills/scientific-skills/Academic Writing/residency-interview-prep/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	response-letter	repos/medical-research-skills/scientific-skills/Academic Writing/response-letter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	response-tone-polisher	repos/medical-research-skills/scientific-skills/Academic Writing/response-tone-polisher/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	sample-size-power-calculator	repos/medical-research-skills/scientific-skills/Academic Writing/sample-size-power-calculator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	semantic-consistency-auditor	repos/medical-research-skills/scientific-skills/Academic Writing/semantic-consistency-auditor/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	study-limitations-drafter	repos/medical-research-skills/scientific-skills/Academic Writing/study-limitations-drafter/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	style-journal-rewrite	repos/medical-research-skills/scientific-skills/Academic Writing/style-journal-rewrite/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	systematic-review	repos/medical-research-skills/scientific-skills/Academic Writing/systematic-review/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	tone-adjuster	repos/medical-research-skills/scientific-skills/Academic Writing/tone-adjuster/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	usmle-case-generator	repos/medical-research-skills/scientific-skills/Academic Writing/usmle-case-generator/SKILL.md
+medical-research-skills	scientific-skills/Academic Writing	visual-content-desc	repos/medical-research-skills/scientific-skills/Academic Writing/visual-content-desc/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	adme-property-predictor	repos/medical-research-skills/scientific-skills/Data Analysis/adme-property-predictor/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	anndata	repos/medical-research-skills/scientific-skills/Data Analysis/anndata/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	baseline-extraction-for-clinical-trials	repos/medical-research-skills/scientific-skills/Data Analysis/baseline-extraction-for-clinical-trials/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	bio-causal-genomics-mediation-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/bio-causal-genomics-mediation-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	bio-causal-genomics-pleiotropy-detection	repos/medical-research-skills/scientific-skills/Data Analysis/bio-causal-genomics-pleiotropy-detection/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython	repos/medical-research-skills/scientific-skills/Data Analysis/biopython/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython-advanced	repos/medical-research-skills/scientific-skills/Data Analysis/biopython-advanced/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython-alignment	repos/medical-research-skills/scientific-skills/Data Analysis/biopython-alignment/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython-phylo	repos/medical-research-skills/scientific-skills/Data Analysis/biopython-phylo/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython-sequence-io	repos/medical-research-skills/scientific-skills/Data Analysis/biopython-sequence-io/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	biopython-structure	repos/medical-research-skills/scientific-skills/Data Analysis/biopython-structure/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	bioservices	repos/medical-research-skills/scientific-skills/Data Analysis/bioservices/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	case-control-study-quality-assessment-nos	repos/medical-research-skills/scientific-skills/Data Analysis/Case-control-study-quality-assessment-nos/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	circos-plot-generator	repos/medical-research-skills/scientific-skills/Data Analysis/circos-plot-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	clinical-data-cleaner	repos/medical-research-skills/scientific-skills/Data Analysis/clinical-data-cleaner/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	cnv-caller-plotter	repos/medical-research-skills/scientific-skills/Data Analysis/cnv-caller-plotter/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	cobrapy	repos/medical-research-skills/scientific-skills/Data Analysis/cobrapy/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	code-refactor-for-reproducibility	repos/medical-research-skills/scientific-skills/Data Analysis/code-refactor-for-reproducibility/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	cohort-study-quality-assessment-nos	repos/medical-research-skills/scientific-skills/Data Analysis/cohort-study-quality-assessment-nos/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	crispr-screen-analyzer	repos/medical-research-skills/scientific-skills/Data Analysis/crispr-screen-analyzer/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	data-stats-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/data-stats-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	data-transform	repos/medical-research-skills/scientific-skills/Data Analysis/data-transform/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	deeptools	repos/medical-research-skills/scientific-skills/Data Analysis/deeptools/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	diagnostic-study-quality-assessment-quadas	repos/medical-research-skills/scientific-skills/Data Analysis/diagnostic-study-quality-assessment-quadas-2/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	d-molecule-ray-tracer	repos/medical-research-skills/scientific-skills/Data Analysis/3d-molecule-ray-tracer/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	dnanexus-integration	repos/medical-research-skills/scientific-skills/Data Analysis/dnanexus-integration/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	epidemiology	repos/medical-research-skills/scientific-skills/Data Analysis/epidemiology/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	etetoolkit	repos/medical-research-skills/scientific-skills/Data Analysis/etetoolkit/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	experimental-data-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/experimental-data-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	exploratory-data-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/exploratory-data-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	facs-gating-viz-style	repos/medical-research-skills/scientific-skills/Data Analysis/facs-gating-viz-style/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	fastqc-report-interpreter	repos/medical-research-skills/scientific-skills/Data Analysis/fastqc-report-interpreter/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	flowio	repos/medical-research-skills/scientific-skills/Data Analysis/flowio/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	forest-plot-styler	repos/medical-research-skills/scientific-skills/Data Analysis/forest-plot-styler/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	gene-structure-mapper	repos/medical-research-skills/scientific-skills/Data Analysis/gene-structure-mapper/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	geniml	repos/medical-research-skills/scientific-skills/Data Analysis/geniml/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	geopandas	repos/medical-research-skills/scientific-skills/Data Analysis/geopandas/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	graphical-abstract-wizard	repos/medical-research-skills/scientific-skills/Data Analysis/graphical-abstract-wizard/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	gtars	repos/medical-research-skills/scientific-skills/Data Analysis/gtars/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	heatmap-beautifier	repos/medical-research-skills/scientific-skills/Data Analysis/heatmap-beautifier/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	histolab	repos/medical-research-skills/scientific-skills/Data Analysis/histolab/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	lab-budget-forecaster	repos/medical-research-skills/scientific-skills/Data Analysis/lab-budget-forecaster/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	lamindb	repos/medical-research-skills/scientific-skills/Data Analysis/lamindb/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	lipinski-rule-filter	repos/medical-research-skills/scientific-skills/Data Analysis/lipinski-rule-filter/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	matchms	repos/medical-research-skills/scientific-skills/Data Analysis/matchms/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	matplotlib	repos/medical-research-skills/scientific-skills/Data Analysis/matplotlib/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	mechanism-flowchart	repos/medical-research-skills/scientific-skills/Data Analysis/mechanism-flowchart/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	mendelian-randomisation	repos/medical-research-skills/scientific-skills/Data Analysis/mendelian-randomisation/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-abstract-screener	repos/medical-research-skills/scientific-skills/Data Analysis/meta-abstract-screener/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/meta-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-baujat-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-baujat-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	metabolomics-workbench-database	repos/medical-research-skills/scientific-skills/Data Analysis/metabolomics-workbench-database/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-criteria-generator	repos/medical-research-skills/scientific-skills/Data Analysis/meta-criteria-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-feasibility-analyzer	repos/medical-research-skills/scientific-skills/Data Analysis/meta-feasibility-analyzer/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-forest-binary-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-forest-binary-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-forest-continuous-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-forest-continuous-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-forest-model-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-forest-model-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-funnel-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-funnel-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	metagenomic-krona-chart	repos/medical-research-skills/scientific-skills/Data Analysis/metagenomic-krona-chart/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-picos-generator	repos/medical-research-skills/scientific-skills/Data Analysis/meta-picos-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-radial-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-radial-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-rob-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-rob2-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-screening-fulltext	repos/medical-research-skills/scientific-skills/Data Analysis/meta-screening-fulltext/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-sensitivity-plot	repos/medical-research-skills/scientific-skills/Data Analysis/meta-sensitivity-plot/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	meta-title-generator	repos/medical-research-skills/scientific-skills/Data Analysis/meta-title-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	motif-logo-generator	repos/medical-research-skills/scientific-skills/Data Analysis/motif-logo-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	neoantigen-predictor	repos/medical-research-skills/scientific-skills/Data Analysis/neoantigen-predictor/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	neurokit	repos/medical-research-skills/scientific-skills/Data Analysis/neurokit2/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	neuropixels-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/neuropixels-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	outcome-extraction-for-clinical-trials	repos/medical-research-skills/scientific-skills/Data Analysis/outcome-extraction-for-clinical-trials/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	outlier-detection-handler	repos/medical-research-skills/scientific-skills/Data Analysis/outlier-detection-handler/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pathml	repos/medical-research-skills/scientific-skills/Data Analysis/pathml/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pathology-roi-selector	repos/medical-research-skills/scientific-skills/Data Analysis/pathology-roi-selector/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	phylogenetic-tree-styler	repos/medical-research-skills/scientific-skills/Data Analysis/phylogenetic-tree-styler/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	preclinical-pkpd-analyst	repos/medical-research-skills/scientific-skills/Data Analysis/preclinical-pkpd-analyst/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	probast-quality-assessment-for-prediction-model-studies	repos/medical-research-skills/scientific-skills/Data Analysis/probast-quality-assessment-for-prediction-model-studies/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	protocol-deviation-classifier	repos/medical-research-skills/scientific-skills/Data Analysis/protocol-deviation-classifier/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pseudotime-trajectory-viz	repos/medical-research-skills/scientific-skills/Data Analysis/pseudotime-trajectory-viz/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pydeseq	repos/medical-research-skills/scientific-skills/Data Analysis/pydeseq2/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pydicom	repos/medical-research-skills/scientific-skills/Data Analysis/pydicom/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pyhealth	repos/medical-research-skills/scientific-skills/Data Analysis/pyhealth/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pyopenms-skill	repos/medical-research-skills/scientific-skills/Data Analysis/pyopenms-skill/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	pysam	repos/medical-research-skills/scientific-skills/Data Analysis/pysam/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	quadas-c-assessment-for-diagnostic-accuracy-studies	repos/medical-research-skills/scientific-skills/Data Analysis/quadas-c-assessment-for-diagnostic-accuracy-studies/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	quality-assessment	repos/medical-research-skills/scientific-skills/Data Analysis/quality-assessment/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	quapas-quality-assessment-for-prognosis-studies	repos/medical-research-skills/scientific-skills/Data Analysis/quapas-quality-assessment-for-prognosis-studies/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	rct-bias-assessment-rob	repos/medical-research-skills/scientific-skills/Data Analysis/rct-bias-assessment-rob2/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	rowan	repos/medical-research-skills/scientific-skills/Data Analysis/rowan/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	sanger-chromatogram-qa	repos/medical-research-skills/scientific-skills/Data Analysis/sanger-chromatogram-qa/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	scanpy	repos/medical-research-skills/scientific-skills/Data Analysis/scanpy/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	scikit-bio	repos/medical-research-skills/scientific-skills/Data Analysis/scikit-bio/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	scikit-survival	repos/medical-research-skills/scientific-skills/Data Analysis/scikit-survival/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	scrna-cell-type-annotator	repos/medical-research-skills/scientific-skills/Data Analysis/scrna-cell-type-annotator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	scvi-tools	repos/medical-research-skills/scientific-skills/Data Analysis/scvi-tools/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	seaborn	repos/medical-research-skills/scientific-skills/Data Analysis/seaborn/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	sequence-alignment	repos/medical-research-skills/scientific-skills/Data Analysis/sequence-alignment/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	shap	repos/medical-research-skills/scientific-skills/Data Analysis/shap/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	singlecell-portal	repos/medical-research-skills/scientific-skills/Data Analysis/singlecell-portal/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	smiles-de-salter	repos/medical-research-skills/scientific-skills/Data Analysis/smiles-de-salter/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	spatial-transcriptomics-mapper	repos/medical-research-skills/scientific-skills/Data Analysis/spatial-transcriptomics-mapper/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	statistical-analysis	repos/medical-research-skills/scientific-skills/Data Analysis/statistical-analysis/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	statistical-analysis-advisor	repos/medical-research-skills/scientific-skills/Data Analysis/statistical-analysis-advisor/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	study-design-scale-selector	repos/medical-research-skills/scientific-skills/Data Analysis/study-design-scale-selector/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	survival-analysis-km	repos/medical-research-skills/scientific-skills/Data Analysis/survival-analysis-km/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	survival-curve-risk-table	repos/medical-research-skills/scientific-skills/Data Analysis/survival-curve-risk-table/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	table-1-generator	repos/medical-research-skills/scientific-skills/Data Analysis/table-1-generator/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	table-1-generator-advanced	repos/medical-research-skills/scientific-skills/Data Analysis/table-1-generator-advanced/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	tooluniverse-statistical-modeling	repos/medical-research-skills/scientific-skills/Data Analysis/tooluniverse-statistical-modeling/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	torchdrug-english	repos/medical-research-skills/scientific-skills/Data Analysis/TorchDrug-English/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	toxicity-structure-alert	repos/medical-research-skills/scientific-skills/Data Analysis/toxicity-structure-alert/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	upset-plot-converter	repos/medical-research-skills/scientific-skills/Data Analysis/upset-plot-converter/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	variant-pathogenicity-predictor	repos/medical-research-skills/scientific-skills/Data Analysis/variant-pathogenicity-predictor/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	volcano-plot-labeler	repos/medical-research-skills/scientific-skills/Data Analysis/volcano-plot-labeler/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	volcano-plot-script	repos/medical-research-skills/scientific-skills/Data Analysis/volcano-plot-script/SKILL.md
+medical-research-skills	scientific-skills/Data Analysis	western-blot-quantifier	repos/medical-research-skills/scientific-skills/Data Analysis/western-blot-quantifier/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	acronym-unpacker	repos/medical-research-skills/scientific-skills/Evidence Insight/acronym-unpacker/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	alphafold-db	repos/medical-research-skills/scientific-skills/Evidence Insight/alphafold-db/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	arboreto	repos/medical-research-skills/scientific-skills/Evidence Insight/arboreto/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	arxiv-database	repos/medical-research-skills/scientific-skills/Evidence Insight/arxiv-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	biogrid-orcs	repos/medical-research-skills/scientific-skills/Evidence Insight/biogrid-orcs/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	bio-ontology-mapper	repos/medical-research-skills/scientific-skills/Evidence Insight/bio-ontology-mapper/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	biopython-entrez	repos/medical-research-skills/scientific-skills/Evidence Insight/biopython-entrez/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	biorxiv-database	repos/medical-research-skills/scientific-skills/Evidence Insight/biorxiv-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	blockbuster-therapy-predictor	repos/medical-research-skills/scientific-skills/Evidence Insight/blockbuster-therapy-predictor/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	brenda-database	repos/medical-research-skills/scientific-skills/Evidence Insight/brenda-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	cellosaurus-api	repos/medical-research-skills/scientific-skills/Evidence Insight/cellosaurus-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	cellxgene-census	repos/medical-research-skills/scientific-skills/Evidence Insight/cellxgene-census/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	chea-api	repos/medical-research-skills/scientific-skills/Evidence Insight/chea-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	chembl-database	repos/medical-research-skills/scientific-skills/Evidence Insight/chembl-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	citation-chasing-mapping	repos/medical-research-skills/scientific-skills/Evidence Insight/citation-chasing-mapping/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	citation-management	repos/medical-research-skills/scientific-skills/Evidence Insight/citation-management/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	citation-network	repos/medical-research-skills/scientific-skills/Evidence Insight/citation-network/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinical-study-info-extractor	repos/medical-research-skills/scientific-skills/Evidence Insight/clinical-study-info-extractor/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinical-trial-finder	repos/medical-research-skills/scientific-skills/Evidence Insight/clinical-trial-finder/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinicaltrials-database	repos/medical-research-skills/scientific-skills/Evidence Insight/clinicaltrials-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinicaltrials-db	repos/medical-research-skills/scientific-skills/Evidence Insight/clinicaltrials-db/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinicaltrials-gov-parser	repos/medical-research-skills/scientific-skills/Evidence Insight/clinicaltrials-gov-parser/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinpgx-database	repos/medical-research-skills/scientific-skills/Evidence Insight/clinpgx-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	clinvar-database	repos/medical-research-skills/scientific-skills/Evidence Insight/clinvar-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	comparison-table-gen	repos/medical-research-skills/scientific-skills/Evidence Insight/comparison-table-gen/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	competitor-trial-monitor	repos/medical-research-skills/scientific-skills/Evidence Insight/competitor-trial-monitor/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	concept-explainer	repos/medical-research-skills/scientific-skills/Evidence Insight/concept-explainer/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	cosmic-database	repos/medical-research-skills/scientific-skills/Evidence Insight/cosmic-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	cross-disciplinary-bridge-finder	repos/medical-research-skills/scientific-skills/Evidence Insight/cross-disciplinary-bridge-finder/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	crossref-database	repos/medical-research-skills/scientific-skills/Evidence Insight/crossref-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	ctd-api	repos/medical-research-skills/scientific-skills/Evidence Insight/ctd-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	diagnostic-study-quality-assessment-quadas-2	repos/medical-research-skills/scientific-skills/Evidence Insight/diagnostic-study-quality-assessment-quadas-2/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	diffdock-molecular-docking	repos/medical-research-skills/scientific-skills/Evidence Insight/diffdock-molecular-docking/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	drugbank-database	repos/medical-research-skills/scientific-skills/Evidence Insight/drugbank-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	drug-interaction-checker	repos/medical-research-skills/scientific-skills/Evidence Insight/drug-interaction-checker/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	emerging-topic-scout	repos/medical-research-skills/scientific-skills/Evidence Insight/emerging-topic-scout/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	ena-database	repos/medical-research-skills/scientific-skills/Evidence Insight/ena-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	encode-api	repos/medical-research-skills/scientific-skills/Evidence Insight/encode-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	encori-api	repos/medical-research-skills/scientific-skills/Evidence Insight/encori-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	ensembl-database	repos/medical-research-skills/scientific-skills/Evidence Insight/ensembl-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	fda-database	repos/medical-research-skills/scientific-skills/Evidence Insight/fda-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	fda-guideline-search	repos/medical-research-skills/scientific-skills/Evidence Insight/fda-guideline-search/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	funding-trend-forecaster	repos/medical-research-skills/scientific-skills/Evidence Insight/funding-trend-forecaster/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	gene-database	repos/medical-research-skills/scientific-skills/Evidence Insight/gene-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	gene-info	repos/medical-research-skills/scientific-skills/Evidence Insight/gene-info/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	geo-search-api	repos/medical-research-skills/scientific-skills/Evidence Insight/geo-search-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	gget	repos/medical-research-skills/scientific-skills/Evidence Insight/gget/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	grant-funding-scout	repos/medical-research-skills/scientific-skills/Evidence Insight/grant-funding-scout/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	grant-gantt-chart-gen	repos/medical-research-skills/scientific-skills/Evidence Insight/grant-gantt-chart-gen/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	gwas-database	repos/medical-research-skills/scientific-skills/Evidence Insight/gwas-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	hgnc-api	repos/medical-research-skills/scientific-skills/Evidence Insight/hgnc-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	hmdb-database	repos/medical-research-skills/scientific-skills/Evidence Insight/hmdb-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	ib-summarizer	repos/medical-research-skills/scientific-skills/Evidence Insight/ib-summarizer/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	jaspar-api	repos/medical-research-skills/scientific-skills/Evidence Insight/jaspar-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	journal-impact-factor-trend	repos/medical-research-skills/scientific-skills/Evidence Insight/journal-impact-factor-trend/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	journal-latest-issue	repos/medical-research-skills/scientific-skills/Evidence Insight/journal-latest-issue/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	journal-matchmaker	repos/medical-research-skills/scientific-skills/Evidence Insight/journal-matchmaker/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	journal-skills	repos/medical-research-skills/scientific-skills/Evidence Insight/journal-skills/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	kegg-api	repos/medical-research-skills/scientific-skills/Evidence Insight/kegg-api/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	kegg-database	repos/medical-research-skills/scientific-skills/Evidence Insight/kegg-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	key-takeaways	repos/medical-research-skills/scientific-skills/Evidence Insight/key-takeaways/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	keyword-velocity-tracker	repos/medical-research-skills/scientific-skills/Evidence Insight/keyword-velocity-tracker/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	literature-close-read	repos/medical-research-skills/scientific-skills/Evidence Insight/literature-close-read/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	literature-experiment-extract	repos/medical-research-skills/scientific-skills/Evidence Insight/literature-experiment-extract/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	literature-extensive-read	repos/medical-research-skills/scientific-skills/Evidence Insight/literature-extensive-read/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	literature-filtering	repos/medical-research-skills/scientific-skills/Evidence Insight/literature-filtering/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	medchem	repos/medical-research-skills/scientific-skills/Evidence Insight/medchem/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	methodology-extractor	repos/medical-research-skills/scientific-skills/Evidence Insight/methodology-extractor/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	open-access-scout	repos/medical-research-skills/scientific-skills/Evidence Insight/open-access-scout/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	openalex-db	repos/medical-research-skills/scientific-skills/Evidence Insight/openalex-db/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	open-source-license-check	repos/medical-research-skills/scientific-skills/Evidence Insight/open-source-license-check/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	open-targets-db	repos/medical-research-skills/scientific-skills/Evidence Insight/open-targets-db/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	paper-lookup	repos/medical-research-skills/scientific-skills/Evidence Insight/paper-lookup/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	patent-claim-mapper	repos/medical-research-skills/scientific-skills/Evidence Insight/patent-claim-mapper/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	patent-landscape	repos/medical-research-skills/scientific-skills/Evidence Insight/patent-landscape/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pathway-introduction-expert	repos/medical-research-skills/scientific-skills/Evidence Insight/pathway-introduction-expert/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pdb-database	repos/medical-research-skills/scientific-skills/Evidence Insight/pdb-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pdf-extract-experimental-materials	repos/medical-research-skills/scientific-skills/Evidence Insight/pdf-extract-experimental-materials/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	phenotype-introduction	repos/medical-research-skills/scientific-skills/Evidence Insight/phenotype-introduction/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pmc-official-download	repos/medical-research-skills/scientific-skills/Evidence Insight/pmc-official-download/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pubchem-database-skill	repos/medical-research-skills/scientific-skills/Evidence Insight/pubchem-database-skill/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pubmed-database	repos/medical-research-skills/scientific-skills/Evidence Insight/pubmed-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pubmed-search-specialist	repos/medical-research-skills/scientific-skills/Evidence Insight/pubmed-search-specialist/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pubmed-topic-recommend	repos/medical-research-skills/scientific-skills/Evidence Insight/pubmed-topic-recommend/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	pytdc	repos/medical-research-skills/scientific-skills/Evidence Insight/pytdc/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	rare-disease-hpo-mapper	repos/medical-research-skills/scientific-skills/Evidence Insight/rare-disease-hpo-mapper/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	rct-bias-assessment-rob2	repos/medical-research-skills/scientific-skills/Evidence Insight/rct-bias-assessment-rob2/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	reactome-skill	repos/medical-research-skills/scientific-skills/Evidence Insight/reactome-skill/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	reagent-substitute-scout	repos/medical-research-skills/scientific-skills/Evidence Insight/reagent-substitute-scout/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	reference-finder	repos/medical-research-skills/scientific-skills/Evidence Insight/reference-finder/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	reference-retrieval-skill	repos/medical-research-skills/scientific-skills/Evidence Insight/reference-retrieval-skill/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	reference-search	repos/medical-research-skills/scientific-skills/Evidence Insight/reference-search/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	research-article-weekly	repos/medical-research-skills/scientific-skills/Evidence Insight/research-article-weekly/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	research-hotspot-analysis	repos/medical-research-skills/scientific-skills/Evidence Insight/research-hotspot-analysis/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	research-paper-downloader	repos/medical-research-skills/scientific-skills/Evidence Insight/research-paper-downloader/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	retraction-watcher	repos/medical-research-skills/scientific-skills/Evidence Insight/retraction-watcher/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	scholar-evaluation	repos/medical-research-skills/scientific-skills/Evidence Insight/scholar-evaluation/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	scientific-critical-thinking	repos/medical-research-skills/scientific-skills/Evidence Insight/scientific-critical-thinking/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	scientific-podcast-summary	repos/medical-research-skills/scientific-skills/Evidence Insight/scientific-podcast-summary/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	scite-database	repos/medical-research-skills/scientific-skills/Evidence Insight/scite-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	sds-msds-risk-scanner	repos/medical-research-skills/scientific-skills/Evidence Insight/sds-msds-risk-scanner/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	semantic-scholar-database	repos/medical-research-skills/scientific-skills/Evidence Insight/semantic-scholar-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	smart-journal-monitor	repos/medical-research-skills/scientific-skills/Evidence Insight/smart-journal-monitor/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	string-database	repos/medical-research-skills/scientific-skills/Evidence Insight/string-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	systematic-review-screener	repos/medical-research-skills/scientific-skills/Evidence Insight/systematic-review-screener/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	target-novelty-scorer	repos/medical-research-skills/scientific-skills/Evidence Insight/target-novelty-scorer/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	tooluniverse-clinical-trial-matching	repos/medical-research-skills/scientific-skills/Evidence Insight/tooluniverse-clinical-trial-matching/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	tooluniverse-literature-deep-research	repos/medical-research-skills/scientific-skills/Evidence Insight/tooluniverse-literature-deep-research/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	translational-gap-analyzer	repos/medical-research-skills/scientific-skills/Evidence Insight/translational-gap-analyzer/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	uniprot-database	repos/medical-research-skills/scientific-skills/Evidence Insight/uniprot-database/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	unstructured-medical-text-miner	repos/medical-research-skills/scientific-skills/Evidence Insight/unstructured-medical-text-miner/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	variant-annotation	repos/medical-research-skills/scientific-skills/Evidence Insight/variant-annotation/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	venue-templates	repos/medical-research-skills/scientific-skills/Evidence Insight/venue-templates/SKILL.md
+medical-research-skills	scientific-skills/Evidence Insight	zinc-database	repos/medical-research-skills/scientific-skills/Evidence Insight/zinc-database/SKILL.md
+medical-research-skills	scientific-skills/Other	academic-cv-generator	repos/medical-research-skills/scientific-skills/Other/academic-cv-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	academic-norm-review	repos/medical-research-skills/scientific-skills/Other/academic-norm-review/SKILL.md
+medical-research-skills	scientific-skills/Other	academic-poster-generator	repos/medical-research-skills/scientific-skills/Other/academic-poster-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	adaptyv	repos/medical-research-skills/scientific-skills/Other/adaptyv/SKILL.md
+medical-research-skills	scientific-skills/Other	api-design-principles	repos/medical-research-skills/scientific-skills/Other/api-design-principles/SKILL.md
+medical-research-skills	scientific-skills/Other	article-format-adjustment	repos/medical-research-skills/scientific-skills/Other/article-format-adjustment/SKILL.md
+medical-research-skills	scientific-skills/Other	benchling-integration	repos/medical-research-skills/scientific-skills/Other/benchling-integration/SKILL.md
+medical-research-skills	scientific-skills/Other	bib-formatter	repos/medical-research-skills/scientific-skills/Other/bib-formatter/SKILL.md
+medical-research-skills	scientific-skills/Other	bibliography	repos/medical-research-skills/scientific-skills/Other/bibliography/SKILL.md
+medical-research-skills	scientific-skills/Other	biodbnet-api	repos/medical-research-skills/scientific-skills/Other/biodbnet-api/SKILL.md
+medical-research-skills	scientific-skills/Other	bmi-bsa-calculator	repos/medical-research-skills/scientific-skills/Other/bmi-bsa-calculator/SKILL.md
+medical-research-skills	scientific-skills/Other	brainstorming	repos/medical-research-skills/scientific-skills/Other/brainstorming/SKILL.md
+medical-research-skills	scientific-skills/Other	buffer-calculator	repos/medical-research-skills/scientific-skills/Other/buffer-calculator/SKILL.md
+medical-research-skills	scientific-skills/Other	chart-style-unifier	repos/medical-research-skills/scientific-skills/Other/chart-style-unifier/SKILL.md
+medical-research-skills	scientific-skills/Other	chemical-storage-sorter	repos/medical-research-skills/scientific-skills/Other/chemical-storage-sorter/SKILL.md
+medical-research-skills	scientific-skills/Other	chemical-structure-converter	repos/medical-research-skills/scientific-skills/Other/chemical-structure-converter/SKILL.md
+medical-research-skills	scientific-skills/Other	clinical-diagnostic-reasoning	repos/medical-research-skills/scientific-skills/Other/clinical-diagnostic-reasoning/SKILL.md
+medical-research-skills	scientific-skills/Other	clinical-reports	repos/medical-research-skills/scientific-skills/Other/clinical-reports/SKILL.md
+medical-research-skills	scientific-skills/Other	clinic-sample-size	repos/medical-research-skills/scientific-skills/Other/clinic-sample-size/SKILL.md
+medical-research-skills	scientific-skills/Other	cold-chain-risk-calculator	repos/medical-research-skills/scientific-skills/Other/cold-chain-risk-calculator/SKILL.md
+medical-research-skills	scientific-skills/Other	conference-tweet-generator	repos/medical-research-skills/scientific-skills/Other/conference-tweet-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	conflict-of-interest-checker	repos/medical-research-skills/scientific-skills/Other/conflict-of-interest-checker/SKILL.md
+medical-research-skills	scientific-skills/Other	content-proofreading	repos/medical-research-skills/scientific-skills/Other/content-proofreading/SKILL.md
+medical-research-skills	scientific-skills/Other	co-tank-monitor	repos/medical-research-skills/scientific-skills/Other/co2-tank-monitor/SKILL.md
+medical-research-skills	scientific-skills/Other	datamol	repos/medical-research-skills/scientific-skills/Other/datamol/SKILL.md
+medical-research-skills	scientific-skills/Other	date-calculator	repos/medical-research-skills/scientific-skills/Other/date-calculator/SKILL.md
+medical-research-skills	scientific-skills/Other	dicom-anonymizer	repos/medical-research-skills/scientific-skills/Other/dicom-anonymizer/SKILL.md
+medical-research-skills	scientific-skills/Other	docx-feedback-tracker	repos/medical-research-skills/scientific-skills/Other/docx-feedback-tracker/SKILL.md
+medical-research-skills	scientific-skills/Other	dpi-upscaler-checker	repos/medical-research-skills/scientific-skills/Other/dpi-upscaler-checker/SKILL.md
+medical-research-skills	scientific-skills/Other	ebm-calculator	repos/medical-research-skills/scientific-skills/Other/ebm-calculator/SKILL.md
+medical-research-skills	scientific-skills/Other	equipment-maintenance-log	repos/medical-research-skills/scientific-skills/Other/equipment-maintenance-log/SKILL.md
+medical-research-skills	scientific-skills/Other	experiment-detail-comparator	repos/medical-research-skills/scientific-skills/Other/experiment-detail-comparator/SKILL.md
+medical-research-skills	scientific-skills/Other	expert-interview-generator	repos/medical-research-skills/scientific-skills/Other/expert-interview-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	expert-interview-topics	repos/medical-research-skills/scientific-skills/Other/expert-interview-topics/SKILL.md
+medical-research-skills	scientific-skills/Other	file-management	repos/medical-research-skills/scientific-skills/Other/file-management/SKILL.md
+medical-research-skills	scientific-skills/Other	file-search	repos/medical-research-skills/scientific-skills/Other/file-search/SKILL.md
+medical-research-skills	scientific-skills/Other	file-security-toolkit	repos/medical-research-skills/scientific-skills/Other/file-security-toolkit/SKILL.md
+medical-research-skills	scientific-skills/Other	fulltext-fetcher	repos/medical-research-skills/scientific-skills/Other/fulltext-fetcher/SKILL.md
+medical-research-skills	scientific-skills/Other	hippocrates	repos/medical-research-skills/scientific-skills/Other/hippocrates/SKILL.md
+medical-research-skills	scientific-skills/Other	icd10-cpt-coding-assistant	repos/medical-research-skills/scientific-skills/Other/icd10-cpt-coding-assistant/SKILL.md
+medical-research-skills	scientific-skills/Other	id-photo-tool	repos/medical-research-skills/scientific-skills/Other/id-photo-tool/SKILL.md
+medical-research-skills	scientific-skills/Other	imagegenskill	repos/medical-research-skills/scientific-skills/Other/imagegenskill/SKILL.md
+medical-research-skills	scientific-skills/Other	image-ocr	repos/medical-research-skills/scientific-skills/Other/image-ocr/SKILL.md
+medical-research-skills	scientific-skills/Other	image-processing	repos/medical-research-skills/scientific-skills/Other/image-processing/SKILL.md
+medical-research-skills	scientific-skills/Other	iso-certification	repos/medical-research-skills/scientific-skills/Other/iso-13485-certification/SKILL.md
+medical-research-skills	scientific-skills/Other	journal-recommender	repos/medical-research-skills/scientific-skills/Other/journal-recommender/SKILL.md
+medical-research-skills	scientific-skills/Other	knowledge-base-search	repos/medical-research-skills/scientific-skills/Other/knowledge-base-search/SKILL.md
+medical-research-skills	scientific-skills/Other	kv-design	repos/medical-research-skills/scientific-skills/Other/kv-design/SKILL.md
+medical-research-skills	scientific-skills/Other	lab-inventory-predictor	repos/medical-research-skills/scientific-skills/Other/lab-inventory-predictor/SKILL.md
+medical-research-skills	scientific-skills/Other	lab-prep-calculations	repos/medical-research-skills/scientific-skills/Other/Lab-Prep-Calculations/SKILL.md
+medical-research-skills	scientific-skills/Other	lab-result-interpretation	repos/medical-research-skills/scientific-skills/Other/lab-result-interpretation/SKILL.md
+medical-research-skills	scientific-skills/Other	learning-tutoring	repos/medical-research-skills/scientific-skills/Other/learning-tutoring/SKILL.md
+medical-research-skills	scientific-skills/Other	literatureimages-interpretation	repos/medical-research-skills/scientific-skills/Other/literatureimages-interpretation/SKILL.md
+medical-research-skills	scientific-skills/Other	literature-management	repos/medical-research-skills/scientific-skills/Other/literature-management/SKILL.md
+medical-research-skills	scientific-skills/Other	literature-statistics	repos/medical-research-skills/scientific-skills/Other/literature-statistics/SKILL.md
+medical-research-skills	scientific-skills/Other	market-research-report-generator	repos/medical-research-skills/scientific-skills/Other/market-research-report-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	markitdown	repos/medical-research-skills/scientific-skills/Other/markitdown/SKILL.md
+medical-research-skills	scientific-skills/Other	medical-case-interpreter	repos/medical-research-skills/scientific-skills/Other/medical-case-interpreter/SKILL.md
+medical-research-skills	scientific-skills/Other	medical-case-report-generator	repos/medical-research-skills/scientific-skills/Other/medical-case-report-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	medical-unit-converter	repos/medical-research-skills/scientific-skills/Other/medical-unit-converter/SKILL.md
+medical-research-skills	scientific-skills/Other	medication-reconciliation	repos/medical-research-skills/scientific-skills/Other/medication-reconciliation/SKILL.md
+medical-research-skills	scientific-skills/Other	meeting-assistant	repos/medical-research-skills/scientific-skills/Other/meeting-assistant/SKILL.md
+medical-research-skills	scientific-skills/Other	meeting-minutes-generator	repos/medical-research-skills/scientific-skills/Other/meeting-minutes-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	meta-search-builder	repos/medical-research-skills/scientific-skills/Other/meta-search-builder/SKILL.md
+medical-research-skills	scientific-skills/Other	microscopy-scale-bar-adder	repos/medical-research-skills/scientific-skills/Other/microscopy-scale-bar-adder/SKILL.md
+medical-research-skills	scientific-skills/Other	mindmap	repos/medical-research-skills/scientific-skills/Other/mindmap/SKILL.md
+medical-research-skills	scientific-skills/Other	mindmap-helper	repos/medical-research-skills/scientific-skills/Other/mindmap-helper/SKILL.md
+medical-research-skills	scientific-skills/Other	mindmap-html-generator	repos/medical-research-skills/scientific-skills/Other/mindmap-html-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	multi-panel-figure-assembler	repos/medical-research-skills/scientific-skills/Other/multi-panel-figure-assembler/SKILL.md
+medical-research-skills	scientific-skills/Other	multi-source-news-writer	repos/medical-research-skills/scientific-skills/Other/multi-source-news-writer/SKILL.md
+medical-research-skills	scientific-skills/Other	note-summarizer	repos/medical-research-skills/scientific-skills/Other/note-summarizer/SKILL.md
+medical-research-skills	scientific-skills/Other	paper-tweet-generator	repos/medical-research-skills/scientific-skills/Other/paper-tweet-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	patient-consent-simplifier	repos/medical-research-skills/scientific-skills/Other/patient-consent-simplifier/SKILL.md
+medical-research-skills	scientific-skills/Other	pdf-extract	repos/medical-research-skills/scientific-skills/Other/pdf-extract/SKILL.md
+medical-research-skills	scientific-skills/Other	pdf-ppt	repos/medical-research-skills/scientific-skills/Other/pdf-ppt/SKILL.md
+medical-research-skills	scientific-skills/Other	pdf-processor	repos/medical-research-skills/scientific-skills/Other/pdf-processor/SKILL.md
+medical-research-skills	scientific-skills/Other	pdf-to-ppt-pack	repos/medical-research-skills/scientific-skills/Other/pdf-to-ppt-pack/SKILL.md
+medical-research-skills	scientific-skills/Other	phi-prompt-guard	repos/medical-research-skills/scientific-skills/Other/phi-prompt-guard/SKILL.md
+medical-research-skills	scientific-skills/Other	plan-generator	repos/medical-research-skills/scientific-skills/Other/plan-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	plotly	repos/medical-research-skills/scientific-skills/Other/plotly/SKILL.md
+medical-research-skills	scientific-skills/Other	postdoc-fellowship-matcher	repos/medical-research-skills/scientific-skills/Other/postdoc-fellowship-matcher/SKILL.md
+medical-research-skills	scientific-skills/Other	poster-designer	repos/medical-research-skills/scientific-skills/Other/poster-designer/SKILL.md
+medical-research-skills	scientific-skills/Other	ppt	repos/medical-research-skills/scientific-skills/Other/ppt/SKILL.md
+medical-research-skills	scientific-skills/Other	ppt-master	repos/medical-research-skills/scientific-skills/Other/ppt-master/SKILL.md
+medical-research-skills	scientific-skills/Other	pptx-posters	repos/medical-research-skills/scientific-skills/Other/pptx-posters/SKILL.md
+medical-research-skills	scientific-skills/Other	pptx-skill	repos/medical-research-skills/scientific-skills/Other/PPTX-Skill/SKILL.md
+medical-research-skills	scientific-skills/Other	reagent-expiry-alert	repos/medical-research-skills/scientific-skills/Other/reagent-expiry-alert/SKILL.md
+medical-research-skills	scientific-skills/Other	reproducibility-check	repos/medical-research-skills/scientific-skills/Other/reproducibility-check/SKILL.md
+medical-research-skills	scientific-skills/Other	resubmission-deadline-tracker	repos/medical-research-skills/scientific-skills/Other/resubmission-deadline-tracker/SKILL.md
+medical-research-skills	scientific-skills/Other	result-figure-consistencycheck	repos/medical-research-skills/scientific-skills/Other/result-figure-consistencycheck/SKILL.md
+medical-research-skills	scientific-skills/Other	schedule-management	repos/medical-research-skills/scientific-skills/Other/schedule-management/SKILL.md
+medical-research-skills	scientific-skills/Other	science-popularization-article	repos/medical-research-skills/scientific-skills/Other/science-popularization-article/SKILL.md
+medical-research-skills	scientific-skills/Other	scientific-schematics	repos/medical-research-skills/scientific-skills/Other/scientific-schematics/SKILL.md
+medical-research-skills	scientific-skills/Other	sci-paper-reviewer	repos/medical-research-skills/scientific-skills/Other/sci-paper-reviewer/SKILL.md
+medical-research-skills	scientific-skills/Other	search-pubmed	repos/medical-research-skills/scientific-skills/Other/search-pubmed/SKILL.md
+medical-research-skills	scientific-skills/Other	shift-handover-summarizer	repos/medical-research-skills/scientific-skills/Other/shift-handover-summarizer/SKILL.md
+medical-research-skills	scientific-skills/Other	short-video-script-generator	repos/medical-research-skills/scientific-skills/Other/short-video-script-generator/SKILL.md
+medical-research-skills	scientific-skills/Other	slide-deck-images	repos/medical-research-skills/scientific-skills/Other/slide-deck-images/SKILL.md
+medical-research-skills	scientific-skills/Other	soft-article-writer	repos/medical-research-skills/scientific-skills/Other/soft-article-writer/SKILL.md
+medical-research-skills	scientific-skills/Other	spreadsheet-ops	repos/medical-research-skills/scientific-skills/Other/spreadsheet-ops/SKILL.md
+medical-research-skills	scientific-skills/Other	symptom-checker-triage	repos/medical-research-skills/scientific-skills/Other/symptom-checker-triage/SKILL.md
+medical-research-skills	scientific-skills/Other	task-reminder	repos/medical-research-skills/scientific-skills/Other/task-reminder/SKILL.md
+medical-research-skills	scientific-skills/Other	text-format-organizer	repos/medical-research-skills/scientific-skills/Other/text-format-organizer/SKILL.md
+medical-research-skills	scientific-skills/Other	text-to-technical-roadmap	repos/medical-research-skills/scientific-skills/Other/text-to-technical-roadmap/SKILL.md
+medical-research-skills	scientific-skills/Other	time-zone-planner	repos/medical-research-skills/scientific-skills/Other/time-zone-planner/SKILL.md
+medical-research-skills	scientific-skills/Other	treatment-plans	repos/medical-research-skills/scientific-skills/Other/treatment-plans/SKILL.md
+medical-research-skills	scientific-skills/Other	uspto-database	repos/medical-research-skills/scientific-skills/Other/uspto-database/SKILL.md
+medical-research-skills	scientific-skills/Other	vector-text-fixer	repos/medical-research-skills/scientific-skills/Other/vector-text-fixer/SKILL.md
+medical-research-skills	scientific-skills/Other	virtual-patient-roleplay	repos/medical-research-skills/scientific-skills/Other/virtual-patient-roleplay/SKILL.md
+medical-research-skills	scientific-skills/Other	waste-disposal-guide	repos/medical-research-skills/scientific-skills/Other/waste-disposal-guide/SKILL.md
+medical-research-skills	scientific-skills/Other	word-read-write	repos/medical-research-skills/scientific-skills/Other/word-read-write/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	adaptive-trial-simulator	repos/medical-research-skills/scientific-skills/Protocol Design/adaptive-trial-simulator/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	basic-research-design	repos/medical-research-skills/scientific-skills/Protocol Design/basic-research-design/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	bioinfo-analysis-plan	repos/medical-research-skills/scientific-skills/Protocol Design/bioinfo-analysis-plan/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	clinical-trial-protocol-skill	repos/medical-research-skills/scientific-skills/Protocol Design/clinical-trial-protocol-skill/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	clinic-research-design	repos/medical-research-skills/scientific-skills/Protocol Design/clinic-research-design/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	dual-disease-transcriptomic-ml-planner	repos/medical-research-skills/scientific-skills/Protocol Design/dual-disease-transcriptomic-ml-planner/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	esm	repos/medical-research-skills/scientific-skills/Protocol Design/esm/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	experiment-design	repos/medical-research-skills/scientific-skills/Protocol Design/experiment-design/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	faers-multi-drug-soc-planner	repos/medical-research-skills/scientific-skills/Protocol Design/faers-multi-drug-soc-planner/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	hypogenic	repos/medical-research-skills/scientific-skills/Protocol Design/hypogenic/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	hypothesis-generation	repos/medical-research-skills/scientific-skills/Protocol Design/hypothesis-generation/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	inclusion-criteria-gen	repos/medical-research-skills/scientific-skills/Protocol Design/inclusion-criteria-gen/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	inplasy-registration-helper	repos/medical-research-skills/scientific-skills/Protocol Design/INPLASY-registration-helper/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	meta-protocol-writer	repos/medical-research-skills/scientific-skills/Protocol Design/meta-protocol-writer/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	network-tox-docking-research-planner	repos/medical-research-skills/scientific-skills/Protocol Design/network-tox-docking-research-planner/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	non-tumor-ml-research-planner	repos/medical-research-skills/scientific-skills/Protocol Design/non-tumor-ml-research-planner/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	prospero-registration-helper	repos/medical-research-skills/scientific-skills/Protocol Design/prospero-registration-helper/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	protocol-standardization	repos/medical-research-skills/scientific-skills/Protocol Design/protocol-standardization/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	randomization-gen	repos/medical-research-skills/scientific-skills/Protocol Design/randomization-gen/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	research-grants	repos/medical-research-skills/scientific-skills/Protocol Design/research-grants/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	research-proposal-generator	repos/medical-research-skills/scientific-skills/Protocol Design/research-proposal-generator/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	sample-size-basic	repos/medical-research-skills/scientific-skills/Protocol Design/sample-size-basic/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	sop-writer	repos/medical-research-skills/scientific-skills/Protocol Design/sop-writer/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	tooluniverse-clinical-trial-design	repos/medical-research-skills/scientific-skills/Protocol Design/tooluniverse-clinical-trial-design/SKILL.md
+medical-research-skills	scientific-skills/Protocol Design	two-sample-mr-research-planner	repos/medical-research-skills/scientific-skills/Protocol Design/two-sample-mr-research-planner/SKILL.md
+medsci-skills	skills	academic-aio	repos/medsci-skills/skills/academic-aio/SKILL.md
+medsci-skills	skills	add-journal	repos/medsci-skills/skills/add-journal/SKILL.md
+medsci-skills	skills	analyze-stats	repos/medsci-skills/skills/analyze-stats/SKILL.md
+medsci-skills	skills	architecture-zoo	repos/medsci-skills/skills/architecture-zoo/SKILL.md
+medsci-skills	skills	author-strategy	repos/medsci-skills/skills/author-strategy/SKILL.md
+medsci-skills	skills	batch-cohort	repos/medsci-skills/skills/batch-cohort/SKILL.md
+medsci-skills	skills	calc-sample-size	repos/medsci-skills/skills/calc-sample-size/SKILL.md
+medsci-skills	skills	check-reporting	repos/medsci-skills/skills/check-reporting/SKILL.md
+medsci-skills	skills	clean-data	repos/medsci-skills/skills/clean-data/SKILL.md
+medsci-skills	skills	cross-national	repos/medsci-skills/skills/cross-national/SKILL.md
+medsci-skills	skills	define-variables	repos/medsci-skills/skills/define-variables/SKILL.md
+medsci-skills	skills	deidentify	repos/medsci-skills/skills/deidentify/SKILL.md
+medsci-skills	skills	design-ai-benchmarking	repos/medsci-skills/skills/design-ai-benchmarking/SKILL.md
+medsci-skills	skills	design-study	repos/medsci-skills/skills/design-study/SKILL.md
+medsci-skills	skills	explainability	repos/medsci-skills/skills/explainability/SKILL.md
+medsci-skills	skills	fill-icmje-coi	repos/medsci-skills/skills/fill-icmje-coi/SKILL.md
+medsci-skills	skills	fill-protocol	repos/medsci-skills/skills/fill-protocol/SKILL.md
+medsci-skills	skills	find-cohort-gap	repos/medsci-skills/skills/find-cohort-gap/SKILL.md
+medsci-skills	skills	find-journal	repos/medsci-skills/skills/find-journal/SKILL.md
+medsci-skills	skills	fulltext-retrieval	repos/medsci-skills/skills/fulltext-retrieval/SKILL.md
+medsci-skills	skills	generate-codebook	repos/medsci-skills/skills/generate-codebook/SKILL.md
+medsci-skills	skills	grant-builder	repos/medsci-skills/skills/grant-builder/SKILL.md
+medsci-skills	skills	humanize	repos/medsci-skills/skills/humanize/SKILL.md
+medsci-skills	skills	intake-project	repos/medsci-skills/skills/intake-project/SKILL.md
+medsci-skills	skills	lit-sync	repos/medsci-skills/skills/lit-sync/SKILL.md
+medsci-skills	skills	make-figures	repos/medsci-skills/skills/make-figures/SKILL.md
+medsci-skills	skills	manage-project	repos/medsci-skills/skills/manage-project/SKILL.md
+medsci-skills	skills	manage-refs	repos/medsci-skills/skills/manage-refs/SKILL.md
+medsci-skills	skills	ma-scout	repos/medsci-skills/skills/ma-scout/SKILL.md
+medsci-skills	skills	meta-analysis	repos/medsci-skills/skills/meta-analysis/SKILL.md
+medsci-skills	skills	mllm-eval	repos/medsci-skills/skills/mllm-eval/SKILL.md
+medsci-skills	skills	model-card	repos/medsci-skills/skills/model-card/SKILL.md
+medsci-skills	skills	model-evaluation	repos/medsci-skills/skills/model-evaluation/SKILL.md
+medsci-skills	skills	model-scaffold	repos/medsci-skills/skills/model-scaffold/SKILL.md
+medsci-skills	skills	model-sourcing	repos/medsci-skills/skills/model-sourcing/SKILL.md
+medsci-skills	skills	model-validation	repos/medsci-skills/skills/model-validation/SKILL.md
+medsci-skills	skills	orchestrate	repos/medsci-skills/skills/orchestrate/SKILL.md
+medsci-skills	skills	peer-review	repos/medsci-skills/skills/peer-review/SKILL.md
+medsci-skills	skills	polish-language	repos/medsci-skills/skills/polish-language/SKILL.md
+medsci-skills	skills	preprocess-imaging	repos/medsci-skills/skills/preprocess-imaging/SKILL.md
+medsci-skills	skills	present-paper	repos/medsci-skills/skills/present-paper/SKILL.md
+medsci-skills	skills	profile-imaging	repos/medsci-skills/skills/profile-imaging/SKILL.md
+medsci-skills	skills	publish-skill	repos/medsci-skills/skills/publish-skill/SKILL.md
+medsci-skills	skills	radiomics-ml	repos/medsci-skills/skills/radiomics-ml/SKILL.md
+medsci-skills	skills	render-pdf-doc	repos/medsci-skills/skills/render-pdf-doc/SKILL.md
+medsci-skills	skills	replicate-study	repos/medsci-skills/skills/replicate-study/SKILL.md
+medsci-skills	skills	review-paper	repos/medsci-skills/skills/review-paper/SKILL.md
+medsci-skills	skills	revise	repos/medsci-skills/skills/revise/SKILL.md
+medsci-skills	skills	search-lit	repos/medsci-skills/skills/search-lit/SKILL.md
+medsci-skills	skills	self-review	repos/medsci-skills/skills/self-review/SKILL.md
+medsci-skills	skills	setup-medsci	repos/medsci-skills/skills/setup-medsci/SKILL.md
+medsci-skills	skills	sync-submission	repos/medsci-skills/skills/sync-submission/SKILL.md
+medsci-skills	skills	uncertainty-imaging	repos/medsci-skills/skills/uncertainty-imaging/SKILL.md
+medsci-skills	skills	verify-refs	repos/medsci-skills/skills/verify-refs/SKILL.md
+medsci-skills	skills	version-dataset	repos/medsci-skills/skills/version-dataset/SKILL.md
+medsci-skills	skills	write-paper	repos/medsci-skills/skills/write-paper/SKILL.md
+medsci-skills	skills	write-protocol	repos/medsci-skills/skills/write-protocol/SKILL.md
+scientific-agent-skills	skills	adaptyv	repos/scientific-agent-skills/skills/adaptyv/SKILL.md
+scientific-agent-skills	skills	aeon	repos/scientific-agent-skills/skills/aeon/SKILL.md
+scientific-agent-skills	skills	analytical-method-validation	repos/scientific-agent-skills/skills/analytical-method-validation/SKILL.md
+scientific-agent-skills	skills	anndata	repos/scientific-agent-skills/skills/anndata/SKILL.md
+scientific-agent-skills	skills	arbor	repos/scientific-agent-skills/skills/arbor/SKILL.md
+scientific-agent-skills	skills	arboreto	repos/scientific-agent-skills/skills/arboreto/SKILL.md
+scientific-agent-skills	skills	astropy	repos/scientific-agent-skills/skills/astropy/SKILL.md
+scientific-agent-skills	skills	benchling-integration	repos/scientific-agent-skills/skills/benchling-integration/SKILL.md
+scientific-agent-skills	skills	bids	repos/scientific-agent-skills/skills/bids/SKILL.md
+scientific-agent-skills	skills	biopython	repos/scientific-agent-skills/skills/biopython/SKILL.md
+scientific-agent-skills	skills	bioservices	repos/scientific-agent-skills/skills/bioservices/SKILL.md
+scientific-agent-skills	skills	bulk-rnaseq	repos/scientific-agent-skills/skills/bulk-rnaseq/SKILL.md
+scientific-agent-skills	skills	cellxgene-census	repos/scientific-agent-skills/skills/cellxgene-census/SKILL.md
+scientific-agent-skills	skills	cirq	repos/scientific-agent-skills/skills/cirq/SKILL.md
+scientific-agent-skills	skills	citation-management	repos/scientific-agent-skills/skills/citation-management/SKILL.md
+scientific-agent-skills	skills	clinical-decision-support	repos/scientific-agent-skills/skills/clinical-decision-support/SKILL.md
+scientific-agent-skills	skills	clinical-reports	repos/scientific-agent-skills/skills/clinical-reports/SKILL.md
+scientific-agent-skills	skills	cobrapy	repos/scientific-agent-skills/skills/cobrapy/SKILL.md
+scientific-agent-skills	skills	consciousness-council	repos/scientific-agent-skills/skills/consciousness-council/SKILL.md
+scientific-agent-skills	skills	dask	repos/scientific-agent-skills/skills/dask/SKILL.md
+scientific-agent-skills	skills	database-lookup	repos/scientific-agent-skills/skills/database-lookup/SKILL.md
+scientific-agent-skills	skills	datamol	repos/scientific-agent-skills/skills/datamol/SKILL.md
+scientific-agent-skills	skills	deepchem	repos/scientific-agent-skills/skills/deepchem/SKILL.md
+scientific-agent-skills	skills	deeptools	repos/scientific-agent-skills/skills/deeptools/SKILL.md
+scientific-agent-skills	skills	depmap	repos/scientific-agent-skills/skills/depmap/SKILL.md
+scientific-agent-skills	skills	dhdna-profiler	repos/scientific-agent-skills/skills/dhdna-profiler/SKILL.md
+scientific-agent-skills	skills	diffdock	repos/scientific-agent-skills/skills/diffdock/SKILL.md
+scientific-agent-skills	skills	dnanexus-integration	repos/scientific-agent-skills/skills/dnanexus-integration/SKILL.md
+scientific-agent-skills	skills	docx	repos/scientific-agent-skills/skills/docx/SKILL.md
+scientific-agent-skills	skills	esm	repos/scientific-agent-skills/skills/esm/SKILL.md
+scientific-agent-skills	skills	etetoolkit	repos/scientific-agent-skills/skills/etetoolkit/SKILL.md
+scientific-agent-skills	skills	exa-search	repos/scientific-agent-skills/skills/exa-search/SKILL.md
+scientific-agent-skills	skills	experimental-design	repos/scientific-agent-skills/skills/experimental-design/SKILL.md
+scientific-agent-skills	skills	exploratory-data-analysis	repos/scientific-agent-skills/skills/exploratory-data-analysis/SKILL.md
+scientific-agent-skills	skills	flowio	repos/scientific-agent-skills/skills/flowio/SKILL.md
+scientific-agent-skills	skills	fluidsim	repos/scientific-agent-skills/skills/fluidsim/SKILL.md
+scientific-agent-skills	skills	generate-image	repos/scientific-agent-skills/skills/generate-image/SKILL.md
+scientific-agent-skills	skills	geniml	repos/scientific-agent-skills/skills/geniml/SKILL.md
+scientific-agent-skills	skills	genomic-coordinates	repos/scientific-agent-skills/skills/genomic-coordinates/SKILL.md
+scientific-agent-skills	skills	genomic-intelligence	repos/scientific-agent-skills/skills/genomic-intelligence/SKILL.md
+scientific-agent-skills	skills	geomaster	repos/scientific-agent-skills/skills/geomaster/SKILL.md
+scientific-agent-skills	skills	geopandas	repos/scientific-agent-skills/skills/geopandas/SKILL.md
+scientific-agent-skills	skills	get-available-resources	repos/scientific-agent-skills/skills/get-available-resources/SKILL.md
+scientific-agent-skills	skills	gget	repos/scientific-agent-skills/skills/gget/SKILL.md
+scientific-agent-skills	skills	ginkgo-cloud-lab	repos/scientific-agent-skills/skills/ginkgo-cloud-lab/SKILL.md
+scientific-agent-skills	skills	glycoengineering	repos/scientific-agent-skills/skills/glycoengineering/SKILL.md
+scientific-agent-skills	skills	gtars	repos/scientific-agent-skills/skills/gtars/SKILL.md
+scientific-agent-skills	skills	histolab	repos/scientific-agent-skills/skills/histolab/SKILL.md
+scientific-agent-skills	skills	hugging-science	repos/scientific-agent-skills/skills/hugging-science/SKILL.md
+scientific-agent-skills	skills	hypogenic	repos/scientific-agent-skills/skills/hypogenic/SKILL.md
+scientific-agent-skills	skills	hypothesis-generation	repos/scientific-agent-skills/skills/hypothesis-generation/SKILL.md
+scientific-agent-skills	skills	imaging-data-commons	repos/scientific-agent-skills/skills/imaging-data-commons/SKILL.md
+scientific-agent-skills	skills	infographics	repos/scientific-agent-skills/skills/infographics/SKILL.md
+scientific-agent-skills	skills	iso-standards-readiness	repos/scientific-agent-skills/skills/iso-standards-readiness/SKILL.md
+scientific-agent-skills	skills	labarchive-integration	repos/scientific-agent-skills/skills/labarchive-integration/SKILL.md
+scientific-agent-skills	skills	lamindb	repos/scientific-agent-skills/skills/lamindb/SKILL.md
+scientific-agent-skills	skills	latchbio-integration	repos/scientific-agent-skills/skills/latchbio-integration/SKILL.md
+scientific-agent-skills	skills	latex-posters	repos/scientific-agent-skills/skills/latex-posters/SKILL.md
+scientific-agent-skills	skills	liteparse	repos/scientific-agent-skills/skills/liteparse/SKILL.md
+scientific-agent-skills	skills	literature-review	repos/scientific-agent-skills/skills/literature-review/SKILL.md
+scientific-agent-skills	skills	markdown-mermaid-writing	repos/scientific-agent-skills/skills/markdown-mermaid-writing/SKILL.md
+scientific-agent-skills	skills	market-research-reports	repos/scientific-agent-skills/skills/market-research-reports/SKILL.md
+scientific-agent-skills	skills	markitdown	repos/scientific-agent-skills/skills/markitdown/SKILL.md
+scientific-agent-skills	skills	matchms	repos/scientific-agent-skills/skills/matchms/SKILL.md
+scientific-agent-skills	skills	matlab	repos/scientific-agent-skills/skills/matlab/SKILL.md
+scientific-agent-skills	skills	matplotlib	repos/scientific-agent-skills/skills/matplotlib/SKILL.md
+scientific-agent-skills	skills	medchem	repos/scientific-agent-skills/skills/medchem/SKILL.md
+scientific-agent-skills	skills	modal	repos/scientific-agent-skills/skills/modal/SKILL.md
+scientific-agent-skills	skills	molecular-dynamics	repos/scientific-agent-skills/skills/molecular-dynamics/SKILL.md
+scientific-agent-skills	skills	molfeat	repos/scientific-agent-skills/skills/molfeat/SKILL.md
+scientific-agent-skills	skills	networkx	repos/scientific-agent-skills/skills/networkx/SKILL.md
+scientific-agent-skills	skills	neurokit2	repos/scientific-agent-skills/skills/neurokit2/SKILL.md
+scientific-agent-skills	skills	neuropixels-analysis	repos/scientific-agent-skills/skills/neuropixels-analysis/SKILL.md
+scientific-agent-skills	skills	nextflow	repos/scientific-agent-skills/skills/nextflow/SKILL.md
+scientific-agent-skills	skills	omero-integration	repos/scientific-agent-skills/skills/omero-integration/SKILL.md
+scientific-agent-skills	skills	onekgpd	repos/scientific-agent-skills/skills/onekgpd/SKILL.md
+scientific-agent-skills	skills	ontology-term-resolution	repos/scientific-agent-skills/skills/ontology-term-resolution/SKILL.md
+scientific-agent-skills	skills	open-notebook	repos/scientific-agent-skills/skills/open-notebook/SKILL.md
+scientific-agent-skills	skills	openpiv	repos/scientific-agent-skills/skills/openpiv/SKILL.md
+scientific-agent-skills	skills	opentrons-integration	repos/scientific-agent-skills/skills/opentrons-integration/SKILL.md
+scientific-agent-skills	skills	optimize-for-gpu	repos/scientific-agent-skills/skills/optimize-for-gpu/SKILL.md
+scientific-agent-skills	skills	pacsomatic	repos/scientific-agent-skills/skills/pacsomatic/SKILL.md
+scientific-agent-skills	skills	paper-lookup	repos/scientific-agent-skills/skills/paper-lookup/SKILL.md
+scientific-agent-skills	skills	paperzilla	repos/scientific-agent-skills/skills/paperzilla/SKILL.md
+scientific-agent-skills	skills	parallel-web	repos/scientific-agent-skills/skills/parallel-web/SKILL.md
+scientific-agent-skills	skills	pathml	repos/scientific-agent-skills/skills/pathml/SKILL.md
+scientific-agent-skills	skills	pathogen-variant-surveillance	repos/scientific-agent-skills/skills/pathogen-variant-surveillance/SKILL.md
+scientific-agent-skills	skills	pathway-enrichment	repos/scientific-agent-skills/skills/pathway-enrichment/SKILL.md
+scientific-agent-skills	skills	pdf	repos/scientific-agent-skills/skills/pdf/SKILL.md
+scientific-agent-skills	skills	peer-review	repos/scientific-agent-skills/skills/peer-review/SKILL.md
+scientific-agent-skills	skills	pennylane	repos/scientific-agent-skills/skills/pennylane/SKILL.md
+scientific-agent-skills	skills	phylogenetics	repos/scientific-agent-skills/skills/phylogenetics/SKILL.md
+scientific-agent-skills	skills	pkpd-modeling	repos/scientific-agent-skills/skills/pkpd-modeling/SKILL.md
+scientific-agent-skills	skills	polars	repos/scientific-agent-skills/skills/polars/SKILL.md
+scientific-agent-skills	skills	polars-bio	repos/scientific-agent-skills/skills/polars-bio/SKILL.md
+scientific-agent-skills	skills	pptx	repos/scientific-agent-skills/skills/pptx/SKILL.md
+scientific-agent-skills	skills	pptx-posters	repos/scientific-agent-skills/skills/pptx-posters/SKILL.md
+scientific-agent-skills	skills	primekg	repos/scientific-agent-skills/skills/primekg/SKILL.md
+scientific-agent-skills	skills	protocolsio-integration	repos/scientific-agent-skills/skills/protocolsio-integration/SKILL.md
+scientific-agent-skills	skills	pufferlib	repos/scientific-agent-skills/skills/pufferlib/SKILL.md
+scientific-agent-skills	skills	pydeseq2	repos/scientific-agent-skills/skills/pydeseq2/SKILL.md
+scientific-agent-skills	skills	pydicom	repos/scientific-agent-skills/skills/pydicom/SKILL.md
+scientific-agent-skills	skills	pyhealth	repos/scientific-agent-skills/skills/pyhealth/SKILL.md
+scientific-agent-skills	skills	pylabrobot	repos/scientific-agent-skills/skills/pylabrobot/SKILL.md
+scientific-agent-skills	skills	pymatgen	repos/scientific-agent-skills/skills/pymatgen/SKILL.md
+scientific-agent-skills	skills	pymc	repos/scientific-agent-skills/skills/pymc/SKILL.md
+scientific-agent-skills	skills	pymoo	repos/scientific-agent-skills/skills/pymoo/SKILL.md
+scientific-agent-skills	skills	pyopenms	repos/scientific-agent-skills/skills/pyopenms/SKILL.md
+scientific-agent-skills	skills	pysam	repos/scientific-agent-skills/skills/pysam/SKILL.md
+scientific-agent-skills	skills	pytdc	repos/scientific-agent-skills/skills/pytdc/SKILL.md
+scientific-agent-skills	skills	pytorch-lightning	repos/scientific-agent-skills/skills/pytorch-lightning/SKILL.md
+scientific-agent-skills	skills	pyzotero	repos/scientific-agent-skills/skills/pyzotero/SKILL.md
+scientific-agent-skills	skills	qiskit	repos/scientific-agent-skills/skills/qiskit/SKILL.md
+scientific-agent-skills	skills	qutip	repos/scientific-agent-skills/skills/qutip/SKILL.md
+scientific-agent-skills	skills	rdkit	repos/scientific-agent-skills/skills/rdkit/SKILL.md
+scientific-agent-skills	skills	research-grants	repos/scientific-agent-skills/skills/research-grants/SKILL.md
+scientific-agent-skills	skills	research-lookup	repos/scientific-agent-skills/skills/research-lookup/SKILL.md
+scientific-agent-skills	skills	rowan	repos/scientific-agent-skills/skills/rowan/SKILL.md
+scientific-agent-skills	skills	scanpy	repos/scientific-agent-skills/skills/scanpy/SKILL.md
+scientific-agent-skills	skills	scholar-evaluation	repos/scientific-agent-skills/skills/scholar-evaluation/SKILL.md
+scientific-agent-skills	skills	scientific-brainstorming	repos/scientific-agent-skills/skills/scientific-brainstorming/SKILL.md
+scientific-agent-skills	skills	scientific-critical-thinking	repos/scientific-agent-skills/skills/scientific-critical-thinking/SKILL.md
+scientific-agent-skills	skills	scientific-schematics	repos/scientific-agent-skills/skills/scientific-schematics/SKILL.md
+scientific-agent-skills	skills	scientific-slides	repos/scientific-agent-skills/skills/scientific-slides/SKILL.md
+scientific-agent-skills	skills	scientific-visualization	repos/scientific-agent-skills/skills/scientific-visualization/SKILL.md
+scientific-agent-skills	skills	scientific-writing	repos/scientific-agent-skills/skills/scientific-writing/SKILL.md
+scientific-agent-skills	skills	scikit-bio	repos/scientific-agent-skills/skills/scikit-bio/SKILL.md
+scientific-agent-skills	skills	scikit-learn	repos/scientific-agent-skills/skills/scikit-learn/SKILL.md
+scientific-agent-skills	skills	scikit-survival	repos/scientific-agent-skills/skills/scikit-survival/SKILL.md
+scientific-agent-skills	skills	scvelo	repos/scientific-agent-skills/skills/scvelo/SKILL.md
+scientific-agent-skills	skills	scvi-tools	repos/scientific-agent-skills/skills/scvi-tools/SKILL.md
+scientific-agent-skills	skills	seaborn	repos/scientific-agent-skills/skills/seaborn/SKILL.md
+scientific-agent-skills	skills	shap	repos/scientific-agent-skills/skills/shap/SKILL.md
+scientific-agent-skills	skills	simpy	repos/scientific-agent-skills/skills/simpy/SKILL.md
+scientific-agent-skills	skills	stable-baselines3	repos/scientific-agent-skills/skills/stable-baselines3/SKILL.md
+scientific-agent-skills	skills	statistical-analysis	repos/scientific-agent-skills/skills/statistical-analysis/SKILL.md
+scientific-agent-skills	skills	statistical-power	repos/scientific-agent-skills/skills/statistical-power/SKILL.md
+scientific-agent-skills	skills	statsmodels	repos/scientific-agent-skills/skills/statsmodels/SKILL.md
+scientific-agent-skills	skills	sympy	repos/scientific-agent-skills/skills/sympy/SKILL.md
+scientific-agent-skills	skills	tamarind	repos/scientific-agent-skills/skills/tamarind/SKILL.md
+scientific-agent-skills	skills	tiledbvcf	repos/scientific-agent-skills/skills/tiledbvcf/SKILL.md
+scientific-agent-skills	skills	timesfm-forecasting	repos/scientific-agent-skills/skills/timesfm-forecasting/SKILL.md
+scientific-agent-skills	skills	torchdrug	repos/scientific-agent-skills/skills/torchdrug/SKILL.md
+scientific-agent-skills	skills	torch-geometric	repos/scientific-agent-skills/skills/torch-geometric/SKILL.md
+scientific-agent-skills	skills	transformers	repos/scientific-agent-skills/skills/transformers/SKILL.md
+scientific-agent-skills	skills	treatment-plans	repos/scientific-agent-skills/skills/treatment-plans/SKILL.md
+scientific-agent-skills	skills	umap-learn	repos/scientific-agent-skills/skills/umap-learn/SKILL.md
+scientific-agent-skills	skills	uncertainty-and-units	repos/scientific-agent-skills/skills/uncertainty-and-units/SKILL.md
+scientific-agent-skills	skills	usfiscaldata	repos/scientific-agent-skills/skills/usfiscaldata/SKILL.md
+scientific-agent-skills	skills	vaex	repos/scientific-agent-skills/skills/vaex/SKILL.md
+scientific-agent-skills	skills	venue-templates	repos/scientific-agent-skills/skills/venue-templates/SKILL.md
+scientific-agent-skills	skills	xlsx	repos/scientific-agent-skills/skills/xlsx/SKILL.md
+scientific-agent-skills	skills	zarr-python	repos/scientific-agent-skills/skills/zarr-python/SKILL.md

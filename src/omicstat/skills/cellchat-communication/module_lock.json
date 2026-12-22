@@ -1,0 +1,36 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "cellchat-communication",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/cellchat-communication/scripts/cellchat_communication_core.R": "0f56b32f2440ab538ed5fd001bbe4f3ad47261c6221aececf238dbfb965e9909",
+    "skills/cellchat-communication/scripts/run_cellchat_communication.R": "86f983ce99a13254ef332aac4746fa13fdc73997d3f979fa722f0790a3d853e0",
+    "skills/cellchat-communication/scripts/calls_registry.json": "edfcbce6fe3d80e947651f46222651478cca21f33b4fef1fc6e574df5aefcf5a",
+    "skills/cellchat-communication/tests/golden_manifest.csv": "c659722e98e1a815af0333a9e91eb8feda0823a02efe6c307098dc4d2527cb89"
+  },
+  "doc_hashes": {
+    "skills/cellchat-communication/SKILL.md": "ce1e4efb0cadc2b6909a03e03bb1f7f39affea2580f8605164a1b7068600bd95",
+    "skills/cellchat-communication/references/methods-template.md": "ecc5f39c8574f2605918531faec4ca57556d8ccfa6463258c10fd6a560799954",
+    "skills/cellchat-communication/references/options.md": "a032e027d9956f5943d0f3100576c973d14528f92f38881f16efd0fb10ead1ec",
+    "skills/cellchat-communication/tests/fixtures/make_skin.R": "4d1b9eacd38651a5c7d9eb8b552d52680d9a35bee6d328d1ebcd658774cadf57",
+    "skills/cellchat-communication/tests/run_smoke_test.R": "b46687f92d2f60eb161b9f2f41ddbc0b52da722888f60d917943cd9c91ef7e1e",
+    "acceptance/exemplars/cellchat-communication/PACK.md": "72eb4eea3340ad01a452e047c88e9aa443fba832a7ad9f539ec471b6cd62b18d"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "CellChat": "2.2.0.9001"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plot-specific unweighted mark support",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "figures"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "medstat.figure-metadata.v1"
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "figure_type",
+          "min_mark_n",
+          "evidence"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+          },
+          "figure_type": {
+            "enum": [
+              "rcs_curve_ci",
+              "gam_curve_ci",
+              "km_curve",
+              "cumulative_incidence",
+              "forest",
+              "calibration_binned",
+              "grouped_bar",
+              "trend",
+              "histogram",
+              "meta",
+              "quantile_grid_curve",
+              "roc_curve",
+              "dca_curve",
+              "scatter",
+              "rug",
+              "individual_trajectory",
+              "box_outliers",
+              "heatmap",
+              "network",
+              "flow_diagram",
+              "density",
+              "diagnostic",
+              "model_selection",
+              "curve_without_ci",
+              "curve_with_histogram",
+              "unsupported",
+              "nomogram",
+              "distribution",
+              "box",
+              "balance",
+              "funnel",
+              "composite"
+            ]
+          },
+          "min_mark_n": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+case,argv,expected_code,stage
+missing-genome,"[""--peaks"", ""{fixtures}/peaks_hg38.bed"", ""--development-mode"", ""--outdir"", ""{outdir}""]",OS_MISSING_PARAMETER,input
+unknown-genome,"[""--peaks"", ""{fixtures}/peaks_hg38.bed"", ""--genome"", ""hg19"", ""--development-mode"", ""--outdir"", ""{outdir}""]",OS_INVALID_PARAMETER,input
+window-too-large,"[""--peaks"", ""{fixtures}/peaks_hg38.bed"", ""--genome"", ""hg38"", ""--tss-upstream"", ""2000000"", ""--development-mode"", ""--outdir"", ""{outdir}""]",OS_INVALID_PARAMETER,input
+bad-coordinates,"[""--peaks"", ""{fixtures}/bad-coords.bed"", ""--genome"", ""hg38"", ""--development-mode"", ""--outdir"", ""{outdir}""]",OS_INVALID_INPUT,input
+chromosome-naming,"[""--peaks"", ""{fixtures}/ensembl-style.bed"", ""--genome"", ""hg38"", ""--development-mode"", ""--outdir"", ""{outdir}""]",OS_REFDATA_MISMATCH,input

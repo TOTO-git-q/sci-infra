@@ -1,0 +1,36 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "slingshot-trajectory",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/slingshot-trajectory/scripts/run_slingshot_trajectory.R": "a583ef55af4e2eeb8b9c53073944081a219694181a9822f8b6203a44e5bc4971",
+    "skills/slingshot-trajectory/scripts/slingshot_trajectory_core.R": "4ea583660753fdff4b5c4af7826be674999f73a359d6b12e66dd1a17e90e2932",
+    "skills/slingshot-trajectory/scripts/calls_registry.json": "952672cceb6d059dcf85941527c90e4ca40b38ffb4b611fe3cd5c74ba1c8699c",
+    "skills/slingshot-trajectory/tests/golden_manifest.csv": "8d32f9886ac8e9c665488e9db6f5f72c98a84ffc03d2b4fdd3bd9cf3228a4f08"
+  },
+  "doc_hashes": {
+    "skills/slingshot-trajectory/SKILL.md": "0787b1004bcb702bca0c96b47d6c5731b9b09d3a310f37ee7b54122ffe79a9ed",
+    "skills/slingshot-trajectory/references/methods-template.md": "6583dcc038fd0b8e06f708453afdf3488009a2e153fdbb6088eec172beeea0f9",
+    "skills/slingshot-trajectory/references/options.md": "f673d3985a522db6ebcbd53ce277a6db03210ae58a2d8ac3c82662cd1da307d2",
+    "skills/slingshot-trajectory/tests/run_smoke_test.R": "13932821c0244555a54a5934a0e5f62d5d0b1e6b083fa48cf78e24d239a49ec4",
+    "acceptance/exemplars/slingshot-trajectory/PACK.md": "f5ae0e12b791657aca38059ac6ba7a90a2e5b0d28f1649d0d8a2cf3278118627"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "slingshot": "2.20.0",
+    "tradeSeq": "1.26.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

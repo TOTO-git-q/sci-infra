@@ -1,0 +1,68 @@
+{
+  "scope": "Display-only assoc optional-table integration following full original P0/P1, M09 and PR1 stack synchronization",
+  "expected_remote_parent": "724c5440f98e3423de483467a697c0ffae642cc4",
+  "source_sha256": {
+    "mcp/content_producer.py": "0deb59c8db70bb4115c1fa0dd236e47fd6ac6deea31baef464f6c431c6ee4c6b",
+    "skills/_shared/scripts/content_gate.R": "9d92e8be7d882563c26686364beb6bc3eee5955a62e98004f0d2a85f6748f05c",
+    "skills/_shared/tests/test_content_gate.R": "f3221e28a03bc95b31b7d15ae72f7a9bf63762b4ed26af4ab5340b6fe065cbef",
+    "skills/assoc-workflow/scripts/run_assoc.R": "b123700be0120a42691cb19bc57bb3adeb3127c5d0c57430ae97d5fc7659514c",
+    "skills/assoc-workflow/tests/run_smoke_test.R": "447348af70409f17348a8e1a50b61c1233306e8c1ae3fe13a12a576a6b684069",
+    "mcp/test_assoc_content_integration.py": "49fd413a11144af015b92469695ef5ca0e6e409d510106180b1fa952afcd0928",
+    "skills/assoc-workflow/tests/test_content_optional_tables.R": "6722880799c20a83dce7388dea302c3efba274e2f442aa563f9379e20b294bbf"
+  },
+  "runtime": "Isolated native Linux R 4.5.0; not Windows/R4.6 certification",
+  "tests": {
+    "full_assoc_smoke": {
+      "passed": 472,
+      "failed": 0
+    },
+    "full_mcp": {
+      "passed": 304,
+      "subtests_passed": 257,
+      "skipped": 12,
+      "failed": 0
+    },
+    "focused_python": {
+      "passed": 20,
+      "failed": 0
+    },
+    "shared_r": "passed including label-switch precedence and unchanged RNG advancement",
+    "fully_labeled_optional_tables": {
+      "real_cli_runs": 2,
+      "checks_passed": 15,
+      "failed": 0,
+      "expected_only_blocking_rule": "FT-T05",
+      "layout_warning": "FT-T08 warning retained, not counted as a blocking rule"
+    },
+    "current_pr4_patch_combination": {
+      "checks_passed": 21,
+      "failed": 0,
+      "real_cli_runs": 2,
+      "applies_cleanly": true,
+      "pr4_code_included_in_this_commit": false
+    }
+  },
+  "scientific_invariance": {
+    "old_non_display_table_csv_pairs_byte_identical": 412,
+    "numeric_cells_exact": 14791,
+    "scope": "Every non-display tables/*.csv in the saved pre-fix full-smoke capture; generated display CSVs excluded because they are the intended repaired artifact. Source captures from the public nafld smoke/synthetic fixtures only.",
+    "independent_lm_validation": "Fully labeled NI and equivalence estimates and 90% t intervals exactly match independently fitted lm after canonical CSV serialization; framing leaves main model CSV bytes identical."
+  },
+  "decisions": [
+    "Preserve all original decision-interval confidence levels; do not recalculate intervals or relax FT-T05.",
+    "Preserve source-bound rate/cluster headers, original binary quantile suppression note, margins, one-sided/TOST P and verdict.",
+    "Reject mutually exclusive label switches before reading either input path.",
+    "Copy renderer column specifications before optional extensions to prevent repeated renders from mutating shared definitions.",
+    "The smoke header locator accepts the existing reader label Quantile; rate/cluster content assertions and 10000 linear-predictor cap rejection tests remain intact."
+  ],
+  "limits": [
+    "NI/equivalence original 90% decision-interval tables remain submission-blocked by FT-T05 pending a formal rule decision.",
+    "Twelve platform/native-R4.6 tests remain explicitly skipped.",
+    "The current PR4 patch combination passed in an independent temporary source; PR4 remains separately owned and unmerged."
+  ],
+  "harness_history": [
+    "Initial combined smoke correctly exposed six display/parameter-order regressions: 466 pass/6 fail.",
+    "A source-identical git archive without .git failed five repository-trust tests; an independent initialized snapshot passed the complete suite without changing source or assertions.",
+    "The new labeled-route test initially conflated ft_rules warnings with blocking checks; it now explicitly selects status=blocked per the formal width-warning decision. No production gate was changed."
+  ]
+}

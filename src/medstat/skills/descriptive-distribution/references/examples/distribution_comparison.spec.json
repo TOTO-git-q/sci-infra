@@ -1,0 +1,25 @@
+{
+  "spec_version": "descdist.v1",
+  "analysis": "distribution_comparison",
+  "id": "row_key",
+  "outcome": "score",
+  "group": "group",
+  "group_levels": [
+    "reference",
+    "comparison"
+  ],
+  "reference_group": "reference",
+  "quantile_grid": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "inference": {
+    "method": "iid_stratified_bootstrap",
+    "replicates": 2000,
+    "seed": 20261010
+  },
+  "unit": "native score points"
+}

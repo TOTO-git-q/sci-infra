@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "seurat-markers",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/seurat-markers/scripts/run_seurat_markers.R": "3b9be93c628a15e3eaa73b34657f8c8f0b4c80ce348ca3181d96aa79bbb04945",
+    "skills/seurat-markers/scripts/seurat_markers_core.R": "4c4d068d1b514aa3e1539b60a8075df07e666fe3fed3e8bac86997182be2bef8",
+    "skills/seurat-markers/scripts/seurat_markers_qc.R": "b7b4968e03c7acaf598a3ff3c8cb879bbefb0c07bee0a4c2d3a0e50cef960eda",
+    "skills/seurat-markers/scripts/seurat_markers_report.R": "b1bb83e8bc8160bdf694ea48a4a71fc5a09a052ac1b6b53d35f56662ec6fb559",
+    "skills/seurat-markers/scripts/calls_registry.json": "eb860753cfe55536e32e03dd140332585b41d497df51c22c14a10099e4b2beff",
+    "skills/seurat-markers/tests/golden_manifest.csv": "97af28f6073039ad01b45827df1a4275fa890ac6067bdcee50659d011d673848"
+  },
+  "doc_hashes": {
+    "skills/seurat-markers/SKILL.md": "bb27c255098921f567d4f8da2ae4584271c77f346a8fe11200b1905bc7c7ecc6",
+    "skills/seurat-markers/references/method-basis.md": "c8ecb50104f0d4b3e9d502ee75c3fe6c6e4a66f02a09c89a4886f55d454a7f6d",
+    "skills/seurat-markers/references/options.md": "516bda6e7cf613281677205af23ad534afc8fa858785a630c580faf33d7bf5c0",
+    "skills/seurat-markers/references/parameters.md": "58fe83f914fb5a7e2b75c2146451d1094e13191be97f72540ec259be6be3aadb",
+    "skills/seurat-markers/references/qc-rules.md": "c57fa5b19407252a06407f0bbe26df4fd5c47f7288f60944f3dba32bdef3a59f",
+    "skills/seurat-markers/references/reporting-templates.md": "3b22906a0d6ceb9e71e0606073cb33b4d452abfef1ea9ff6fe2414785cc19be1",
+    "skills/seurat-markers/references/troubleshooting.md": "8d7fb549e8a5fcfcaaa58d815e82b107d56c9d7d3cf65a77d17d28fdbac6ba06",
+    "skills/seurat-markers/tests/run_smoke_test.R": "316b4a438508462d8b9cab8a95b36576f34a324a2296d7fb1258500ee4885726",
+    "acceptance/exemplars/seurat-markers/PACK.md": "e363ea8a036246e9a5bba8168b25db728ad0cfe838748eff5b28162f8cf13213"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "Seurat": "5.5.1",
+    "SeuratObject": "5.4.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

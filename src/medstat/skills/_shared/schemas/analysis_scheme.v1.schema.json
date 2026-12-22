@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medstat.local/schemas/analysis_scheme.v1.schema.json",
+  "title": "AnalysisScheme v1",
+  "description": "A declarative, frozen analysis scheme handed to MedStat by an upstream planner. MedStat runs the steps through the same validated path as medstat_run; the scheme carries no estimator of its own. frozen_hash is the SHA-256 (lowercase hex) of the UTF-8 canonical JSON of the scheme with the frozen_hash member removed (keys sorted at every level, separators ',' and ':', non-ASCII characters not escaped, NaN/Infinity not allowed).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "scheme_id", "frozen_hash", "study_contract", "data", "steps"],
+  "properties": {
+    "schema_version": {"const": "medstat.analysis-scheme.v1"},
+    "scheme_id": {"type": "string", "minLength": 1, "maxLength": 200},
+    "frozen_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "study_contract": {
+      "description": "StudyContract v1 object; validated with the study_contract schema and semantic checks before any step runs.",
+      "type": "object"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"}
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step_id", "module", "args", "required"],
+        "properties": {
+          "step_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"},
+          "module": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "args": {"type": "object"},
+          "required": {"type": "boolean"},
+          "purpose": {"type": "string", "maxLength": 2000}
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": {"type": "string", "maxLength": 1000},
+        "plan_ref": {"type": "string", "maxLength": 1000},
+        "notes": {"type": "string", "maxLength": 10000}
+      }
+    }
+  }
+}

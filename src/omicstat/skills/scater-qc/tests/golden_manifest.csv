@@ -1,0 +1,8 @@
+# env: container|R 4.6.1|Bioc 3.23|x86_64-pc-linux-gnu
+path,sha256,tier,exempt_fields
+tables/metrics.csv,aadd99142f52f8e09cee1c190f431966107da30076a2fe48fbafb8dacf6c116f,container,
+tables/thresholds.csv,8ac69ef8e41b1b0b52f87834a67e9d2fc2267f5e81fb294503164967df733862,container,
+tables/flow.csv,27669bb12d928d43bd7b22c8bb4d9937f5b16e289f0f680827af591dc7d974cb,container,
+figures/detected.png,f2b0ea7d05f4258c677d98f1522ebb9c3101c44a0df09a1146227c35bdb95c97,container,
+figures/subsets_Mito_percent.png,2a2ac2a564ca1a4ff7df6a855e2276587abb692dffab4e95f75d36c22707a3b9,container,
+figures/qc_violin.png,8eacba6a551859aa865bfc537fd6096400e3ced83f49a46e3a736316da20f7c3,container,

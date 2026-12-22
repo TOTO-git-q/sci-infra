@@ -1,0 +1,16 @@
+{
+  "work_package": "M-02",
+  "module_headline_rules": 34,
+  "python": {
+    "passed": 81,
+    "skipped": 6,
+    "subtests_passed": 93
+  },
+  "published_numeric_comparisons": 10,
+  "additional_boundary_fixtures": 2,
+  "source_ref": "831f1ef61faf85c2cd5005e4c9ef4ce5196542e4",
+  "engine_R_sources_modified": 0,
+  "real_smoke_gate": "pending full isolated 34-module inventory",
+  "publish_status": "build branch / draft PR review; full runtime acceptance remains pending",
+  "fixture_policy": "private aggregate regression data remains in its source repository and authorized local cache; only synthetic tests are published"
+}

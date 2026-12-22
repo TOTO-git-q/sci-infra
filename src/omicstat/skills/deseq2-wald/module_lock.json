@@ -1,0 +1,46 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "deseq2-wald",
+  "module_version": "1.2.0",
+  "code_hashes": {
+    "skills/deseq2-wald/scripts/deseq2_wald_core.R": "8f30c6a4f4c84e0c020dce606d73b9dbd553a9ec07abe9c422e4308d58701356",
+    "skills/deseq2-wald/scripts/deseq2_wald_qc.R": "5354bc49307856e27a6115341f2214cf1d18401e38efb5df2b64c94be703840c",
+    "skills/deseq2-wald/scripts/deseq2_wald_report.R": "1efe863b53b26b904e7aa25100e1d87106405cff162248b678ff2435690c94f9",
+    "skills/deseq2-wald/scripts/run_deseq2_wald.R": "6f837b76de7f900c1385ad609296047e039e2f6c28da4d78ceedc6e05137f6d1",
+    "skills/deseq2-wald/scripts/calls_registry.json": "371fc45e7c945a2bacb402509e2cda5b11cfb5fefd6d91cc4e669d524f3176a3",
+    "skills/deseq2-wald/tests/golden_manifest.csv": "3726fe7d6bc9bc188a89a25060cbb096023d0699d87956d5d0dd426fd9f9f3b4"
+  },
+  "doc_hashes": {
+    "skills/deseq2-wald/SKILL.md": "4e13696ee32e22c1efd445bfd770eab76f08d90f5fbb40057b2a8abcd70c066c",
+    "skills/deseq2-wald/references/method-basis.md": "372c000476f7bbb36915de41188ddd3dbd450761ff337fb605920837f8cbe91e",
+    "skills/deseq2-wald/references/options.md": "f935fe8bb8912a95c8edd6a4dc2fe98db560e9a992d929d6e302489348b7ceb5",
+    "skills/deseq2-wald/references/parameters.md": "b11d7ceee4067964c3ef6376a2fa32e93ce2b5a396c7cdc081a534978d9f0d25",
+    "skills/deseq2-wald/references/qc-rules.md": "1b8fc097c38405f9cbc135a41105711620817c08b3bc0d461516375e14cb85f3",
+    "skills/deseq2-wald/references/reporting-templates.md": "e62e0b4e46a96a1f81db60a2062cd45e760274269c0732ffa02b9848eb28dc50",
+    "skills/deseq2-wald/references/troubleshooting.md": "67c0ea300eea2038cc9ab0f17b4a17386fa75ab72cded7c47d604ca110ca7a89",
+    "skills/deseq2-wald/tests/anchors.R": "58eb7b21e07669d047a05816d4aa92e114e9ac4e0f86dcaebeb818600ef1f70b",
+    "skills/deseq2-wald/tests/fixtures/make_pasilla.R": "1c24cbb0dbb58276ed1e2a8e2660137601f5f41e221e893c940012733d00eb3e",
+    "skills/deseq2-wald/tests/prepare_acceptance.R": "c87f0ee367ba4d21791ae82557dd503574984546b069c82c7b68c9efe7f6c5a3",
+    "skills/deseq2-wald/tests/run_smoke_test.R": "dfba7c5b0e38bd93d00e82d8d7cae615375cdca4abf0b61ea3ca7a15066d5644",
+    "acceptance/exemplars/deseq2-wald/PACK.md": "c2e2afc16b5e45beff76d67d8408b8781ed74934e81f50d7b49ba41774927174"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "DESeq2": "1.52.0",
+    "apeglm": "1.34.0",
+    "ashr": "2.2.63"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

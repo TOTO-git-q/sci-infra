@@ -1,0 +1,65 @@
+{
+  "module": "spatial-deconv",
+  "module_version": "0.1.0",
+  "package_versions": {
+    "spacexr": "1.4.0"
+  },
+  "calls": [
+    {
+      "fn": "spacexr::createRctd",
+      "args": {
+        "spatial_experiment": {"value": "validated SpatialExperiment from --spatial", "source": "user_required", "pack": "D", "function_default": ""},
+        "reference_experiment": {"value": "validated SummarizedExperiment from --reference", "source": "user_required", "pack": "D", "function_default": ""},
+        "cell_type_col": {"value": "--cell-type-col", "source": "user_required", "pack": "D", "function_default": "\"cell_type\""},
+        "require_int": {"value": true, "source": "engine default stated explicitly", "pack": "D", "function_default": "TRUE"},
+        "UMI_min": {"value": "--umi-min", "source": "flag default equals engine default", "pack": "D", "function_default": "100"},
+        "ref_n_cells_min": {"value": "--ref-n-cells-min", "source": "flag default equals engine default", "pack": "D", "function_default": "25"}
+      }
+    },
+    {
+      "fn": "spacexr::runRctd",
+      "args": {
+        "rctd_data": {"value": "createRctd result", "source": "user_required", "pack": "D", "function_default": ""},
+        "rctd_mode": {"value": "--mode", "source": "user_required", "pack": "D", "function_default": "c(\"doublet\", \"multi\", \"full\")"},
+        "max_cores": {"value": "--max-cores", "source": "module default 1 for determinism", "pack": "D", "function_default": "4"},
+        "max_multi_types": {"value": "--max-multi-types", "source": "flag default equals engine default", "pack": "D", "function_default": "4"},
+        "confidence_threshold": {"value": "--confidence-threshold", "source": "flag default equals engine default", "pack": "D", "function_default": "5"},
+        "doublet_threshold": {"value": "--doublet-threshold", "source": "flag default equals engine default", "pack": "D", "function_default": "20"}
+      }
+    }
+  ],
+  "accessors": [],
+  "flag_defaults": {
+    "--umi-min": 100,
+    "--ref-n-cells-min": 25,
+    "--max-cores": 1,
+    "--max-multi-types": 4,
+    "--confidence-threshold": 5,
+    "--doublet-threshold": 20,
+    "--journal": "nature"
+  },
+  "captured_signatures": {
+    "status": "source_formals_not_native_capture",
+    "source": {
+      "package": "spacexr",
+      "version": "1.4.0",
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/spacexr_1.4.0.tar.gz",
+      "sha256": "52a60eafd73e1c9180b4afb1097ad85f0cb3e6a151bf7f190f383b277baa8f33",
+      "bytes": 440771
+    },
+    "functions": {
+      "spacexr::createRctd": {
+        "spatial_experiment": "", "reference_experiment": "", "cell_type_col": "\"cell_type\"", "require_int": "TRUE",
+        "gene_cutoff": "0.000125", "fc_cutoff": "0.5", "gene_cutoff_reg": "0.0002", "fc_cutoff_reg": "0.75",
+        "gene_obs_min": "3", "pixel_count_min": "10", "UMI_min": "100", "UMI_max": "20000000",
+        "UMI_min_sigma": "300", "ref_UMI_min": "100", "ref_n_cells_min": "25", "ref_n_cells_max": "10000",
+        "cell_type_profiles": "NULL", "class_df": "NULL", "cell_type_names": "NULL"
+      },
+      "spacexr::runRctd": {
+        "rctd_data": "", "rctd_mode": "c(\"doublet\", \"multi\", \"full\")", "max_cores": "4",
+        "max_multi_types": "4", "confidence_threshold": "5", "doublet_threshold": "20"
+      }
+    }
+  },
+  "status": "candidate_spacexr_source_formals_not_native_capture"
+}

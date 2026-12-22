@@ -1,0 +1,60 @@
+{
+  "module": "chipseeker-chromatin",
+  "module_version": "0.1.0",
+  "package_versions": {
+    "ChIPseeker": "1.48.1",
+    "TxDb.Hsapiens.UCSC.hg38.knownGene": "3.22.0",
+    "TxDb.Mmusculus.UCSC.mm10.knownGene": "3.10.0"
+  },
+  "calls": [
+    {
+      "fn": "ChIPseeker::annotatePeak",
+      "args": {
+        "peak": {"value": "GRanges of validated BED peaks (1-based)", "source": "user_required", "pack": "D", "function_default": ""},
+        "tssRegion": {"value": "c(-(--tss-upstream), --tss-downstream)", "source": "flag default equals engine default", "pack": "D", "function_default": "c(-3000, 3000)"},
+        "TxDb": {"value": "installed TxDb selected by --genome", "source": "user_required", "pack": "D", "function_default": "NULL"},
+        "level": {"value": "--level", "source": "flag default equals engine default", "pack": "D", "function_default": "\"transcript\""},
+        "assignGenomicAnnotation": {"value": true, "source": "engine default stated explicitly", "pack": "D", "function_default": "TRUE"},
+        "annoDb": {"value": "org.Hs.eg.db or org.Mm.eg.db when --annotate-symbols is true, else NULL", "source": "user_optional", "pack": "D", "function_default": "NULL"},
+        "addFlankGeneInfo": {"value": false, "source": "engine default stated explicitly", "pack": "D", "function_default": "FALSE"},
+        "sameStrand": {"value": false, "source": "engine default stated explicitly", "pack": "D", "function_default": "FALSE"},
+        "ignoreOverlap": {"value": false, "source": "engine default stated explicitly", "pack": "D", "function_default": "FALSE"},
+        "ignoreUpstream": {"value": false, "source": "engine default stated explicitly", "pack": "D", "function_default": "FALSE"},
+        "ignoreDownstream": {"value": false, "source": "engine default stated explicitly", "pack": "D", "function_default": "FALSE"},
+        "overlap": {"value": "--overlap", "source": "flag default equals engine default", "pack": "D", "function_default": "\"TSS\""},
+        "verbose": {"value": false, "source": "engine messages are captured by the module log", "pack": "D", "function_default": "TRUE"}
+      }
+    }
+  ],
+  "accessors": [],
+  "flag_defaults": {
+    "--tss-upstream": 3000,
+    "--tss-downstream": 3000,
+    "--level": "transcript",
+    "--overlap": "TSS",
+    "--annotate-symbols": "true",
+    "--journal": "nature",
+    "--seed": 20261207
+  },
+  "captured_signatures": {
+    "status": "source_formals_not_native_capture",
+    "source": {
+      "package": "ChIPseeker",
+      "version": "1.48.1",
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/ChIPseeker_1.48.1.tar.gz",
+      "sha256": "3d59c0912551274d032b640fa44437ac0c3ec4bc032cceebfc5ed2842fcbd32f",
+      "bytes": 7864395
+    },
+    "functions": {
+      "ChIPseeker::annotatePeak": {
+        "peak": "", "tssRegion": "c(-3000, 3000)", "TxDb": "NULL", "level": "\"transcript\"",
+        "assignGenomicAnnotation": "TRUE",
+        "genomicAnnotationPriority": "c(\"Promoter\", \"5UTR\", \"3UTR\", \"Exon\", \"Intron\", \"Downstream\", \"Intergenic\")",
+        "annoDb": "NULL", "addFlankGeneInfo": "FALSE", "flankDistance": "5000", "sameStrand": "FALSE",
+        "ignoreOverlap": "FALSE", "ignoreUpstream": "FALSE", "ignoreDownstream": "FALSE", "overlap": "\"TSS\"",
+        "verbose": "TRUE", "columns": "c(\"ENTREZID\", \"ENSEMBL\", \"SYMBOL\", \"GENENAME\")"
+      }
+    }
+  },
+  "status": "candidate_ChIPseeker_source_formals_not_native_capture"
+}

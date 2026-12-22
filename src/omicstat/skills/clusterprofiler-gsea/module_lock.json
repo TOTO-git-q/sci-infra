@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "clusterprofiler-gsea",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/clusterprofiler-gsea/scripts/clusterprofiler_gsea_core.R": "12939597453e9ca2e91e2eeb3fdff7c38ece9bc90df3f01fac4523fa893eba5c",
+    "skills/clusterprofiler-gsea/scripts/clusterprofiler_gsea_qc.R": "f064d0f15c3b9472441c3d4b4373b71d6238a753f7cd061e8092ea4cfa7ae1e2",
+    "skills/clusterprofiler-gsea/scripts/clusterprofiler_gsea_report.R": "2595428c23e604f74fc1aa854d0582fc08af39190b9709cf0b2b876112959b7c",
+    "skills/clusterprofiler-gsea/scripts/run_clusterprofiler_gsea.R": "3e862f7122b2c95007bae6bbd7ccae354ea9506661f20e5726042e9cfe05299c",
+    "skills/clusterprofiler-gsea/scripts/calls_registry.json": "1506ec0ae216320f2fe20e9fb873d3dd01491087dd465464431ec2cb392bde1c",
+    "skills/clusterprofiler-gsea/tests/golden_manifest.csv": "8d90ad76fce37f69e4b78140da584cab06c8f0d0c0123971730d7eca906d6f95"
+  },
+  "doc_hashes": {
+    "skills/clusterprofiler-gsea/SKILL.md": "332076345e4ecc3e9bcde866c82369a9ec5ceb66bc068ba17b5ea00edfeb2a95",
+    "skills/clusterprofiler-gsea/references/method-basis.md": "903db537b2b3f8a082a3123e09c8ad4c5ad94431401f7e78b12806c3f21ca4cf",
+    "skills/clusterprofiler-gsea/references/options.md": "d7fa2339c0f8be668db4feabb74a2c1518cde440916f9ed15982893a6625d823",
+    "skills/clusterprofiler-gsea/references/parameters.md": "3cafc87cc5816f466c7fea94e6eb8723f1c61a8b8a2bc1ecc1d71929272deabe",
+    "skills/clusterprofiler-gsea/references/qc-rules.md": "c685f138c9bcee1c764787e0cf50c07a73184e7bdf82038b6d905656723e1ad2",
+    "skills/clusterprofiler-gsea/references/reporting-templates.md": "2d95daac84adc7f42d5a05f8155c970e4b278db3642cda0dd025fcf21536d686",
+    "skills/clusterprofiler-gsea/references/troubleshooting.md": "7856bc50c6e465bc53b53312aaa6879a59a0f8761632b677081287052f478c79",
+    "skills/clusterprofiler-gsea/tests/run_smoke_test.R": "22a4cd7ae5381d7fbe52aee7b42b37d5f5f6f59c5f01f339e0e13999cd5f6b4d",
+    "acceptance/exemplars/clusterprofiler-gsea/PACK.md": "0569b30c20697e3095f322ad1a1302a0fc22d0a2af978a4fb0ebc0dc22a818e4"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "clusterProfiler": "4.20.0",
+    "enrichit": "0.2.1"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

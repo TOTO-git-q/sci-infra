@@ -1,0 +1,22 @@
+[
+  {
+    "id": "idf-01",
+    "metric": "max |difference| of log2 fold change, P value and BH adjusted P between the module and a direct limma lmFit + eBayes(trend = TRUE) + topTable call",
+    "expected": 0,
+    "tolerance": 1e-09,
+    "source": "limma::lmFit, limma::eBayes, limma::topTable on the synthetic fixture of tests/run_smoke_test.R",
+    "scope": "limma route, log2 input, missing values kept",
+    "how": "replay",
+    "tolerance_kind": "absolute"
+  },
+  {
+    "id": "idf-02",
+    "metric": "max |difference| of log2 fold change, P value and BH adjusted P between the module and a direct stats::t.test (Welch) per feature",
+    "expected": 0,
+    "tolerance": 1e-09,
+    "source": "stats::t.test and stats::p.adjust on the synthetic fixture of tests/run_smoke_test.R",
+    "scope": "Welch route, log2 input, missing values kept",
+    "how": "replay",
+    "tolerance_kind": "absolute"
+  }
+]

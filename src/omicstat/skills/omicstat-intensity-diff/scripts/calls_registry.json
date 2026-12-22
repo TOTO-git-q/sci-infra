@@ -1,0 +1,200 @@
+{
+  "module": "omicstat-intensity-diff",
+  "module_version": "1.1.0",
+  "note": "limma formals copied from the limma-array registry read in omicstat-r:2026.10.4; the Welch route is base stats::t.test with every argument written out (not a registered package).",
+  "package_versions": {
+    "limma": "3.68.5"
+  },
+  "flag_defaults": {
+    "--test": "limma",
+    "--min-valid": 2,
+    "--alpha": 0.05,
+    "--top-n": 30,
+    "--pca-ntop": 500,
+    "--label-n": 5,
+    "--sample-col": "sample",
+    "--condition": "condition",
+    "--seed": 20260925,
+    "--journal": "nature"
+  },
+  "accessors": [],
+  "calls": [
+    {
+      "fn": "limma::lmFit",
+      "args": {
+        "object": {
+          "value": "m",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": ""
+        },
+        "design": {
+          "value": "design",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "ndups": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "spacing": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "block": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "correlation": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": ""
+        },
+        "weights": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "method": {
+          "value": "\"ls\"",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "\"ls\""
+        }
+      }
+    },
+    {
+      "fn": "limma::eBayes",
+      "args": {
+        "fit": {
+          "value": "fit",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": ""
+        },
+        "proportion": {
+          "value": "0.01",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "0.01"
+        },
+        "stdev.coef.lim": {
+          "value": "c(0.1, 4)",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "c(0.1, 4)"
+        },
+        "trend": {
+          "value": "TRUE",
+          "source": "limma-trend for intensity data (limma User's Guide); S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "FALSE"
+        },
+        "span": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "robust": {
+          "value": "FALSE",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "FALSE"
+        },
+        "winsor.tail.p": {
+          "value": "c(0.05, 0.1)",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "c(0.05, 0.1)"
+        },
+        "legacy": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        }
+      }
+    },
+    {
+      "fn": "limma::topTable",
+      "args": {
+        "fit": {
+          "value": "fit",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": ""
+        },
+        "coef": {
+          "value": "target",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "number": {
+          "value": "Inf",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "10"
+        },
+        "genelist": {
+          "value": "fit$genes",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "fit$genes"
+        },
+        "adjust.method": {
+          "value": "\"BH\"",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "\"BH\""
+        },
+        "sort.by": {
+          "value": "\"none\"",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "\"B\""
+        },
+        "resort.by": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "p.value": {
+          "value": "1",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "1"
+        },
+        "fc": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "lfc": {
+          "value": "NULL",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "NULL"
+        },
+        "confint": {
+          "value": "FALSE",
+          "source": "S2-new-module",
+          "pack": "omicstat-intensity-diff P-1",
+          "function_default": "FALSE"
+        }
+      }
+    }
+  ]
+}

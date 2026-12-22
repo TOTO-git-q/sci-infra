@@ -1,0 +1,43 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "deseq2-lrt",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/deseq2-lrt/scripts/deseq2_lrt_core.R": "24fe934246e9bba154bf4bc1bd2c5d661ffe8d79f79970dd4b00ce1f15b52b35",
+    "skills/deseq2-lrt/scripts/deseq2_lrt_qc.R": "f223bc8a3502b0ee76c1ae4fa07e7acd27cdd25f3a734e74f645a66daefc48d1",
+    "skills/deseq2-lrt/scripts/deseq2_lrt_report.R": "756664110298ce6e497a7be1ca582521780c7aeccb6880a30842e70d2c817284",
+    "skills/deseq2-lrt/scripts/run_deseq2_lrt.R": "0f11a18f72dff5e0445863b2b0e9c797bc4d52e0fca6aea429c3c1d3f33e9c0a",
+    "skills/deseq2-lrt/scripts/calls_registry.json": "003636c6e18350615cdf181b749089802fa4873d85b088792f8c7bfd294b011a",
+    "skills/deseq2-lrt/tests/golden_manifest.csv": "1459d0fc24c9309d1699b6b2345106ee0f8377107c43f9f8676509e41eb55db8"
+  },
+  "doc_hashes": {
+    "skills/deseq2-lrt/SKILL.md": "3e886605f5357f74da9691d091cda04679ad13b253f0112bbc6420b6a67e5a01",
+    "skills/deseq2-lrt/references/method-basis.md": "1696198ece99a843551efa9005cd87df2918cae69e583736b00733b96d66804b",
+    "skills/deseq2-lrt/references/options.md": "a034dd1de13ebb05f01c20806d3e9818264da4e05f0371fb6add508fcb78a802",
+    "skills/deseq2-lrt/references/parameters.md": "b66c037ce271191c2c65a9593172e9984809b9c28062683eb9c7213403d9f69f",
+    "skills/deseq2-lrt/references/qc-rules.md": "0f5826716321c68ae9330575b356f1a4fa6aec686e91ed6c12aa6627dd9eea4a",
+    "skills/deseq2-lrt/references/reporting-templates.md": "1a01c76d35966dfcb7e3836514002423f440c393f1d906e9a20ab35529474106",
+    "skills/deseq2-lrt/references/troubleshooting.md": "e1a442fee46695460b2ea99e84ff95ee26b1eab60de795152dfc796dbb74c616",
+    "skills/deseq2-lrt/tests/fixtures/make_fission.R": "c44e67f243ea48c984c8de3b8ba535eaf60199a32ad94bde38b4185fb7bf6588",
+    "skills/deseq2-lrt/tests/run_smoke_test.R": "d2f595826ebc69d3ff8b36167fb5c7c13be1f11f0b2636079bdd3c8d162bfe11",
+    "acceptance/exemplars/deseq2-lrt/PACK.md": "2e990894d0aeab3e170c53a26a4a0651ab595030d81d1bcf560212f9e68b423b"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "DESeq2": "1.52.0",
+    "DEGreport": "1.48.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

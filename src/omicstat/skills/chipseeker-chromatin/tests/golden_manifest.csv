@@ -1,0 +1,4 @@
+# env: container|R 4.6.1|Bioc 3.23|x86_64-pc-linux-gnu
+path,sha256,tier,exempt_fields
+tables/annotation_summary.csv,dda4cbf0de6278599360463a9651b0121ab52bb4a3d69e5d40112af08bfb017a,container,
+tables/peak_annotation.csv,ae6ada2edfd655b9fd9e87ce863b6d91556f45d1110a75d3c4046f026715e4db,container,

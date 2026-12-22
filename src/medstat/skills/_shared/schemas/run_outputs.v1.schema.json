@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MedStat per-run content outputs",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "module",
+    "publication_status",
+    "artifacts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "medstat.run-outputs.v1"
+    },
+    "module": {
+      "type": "string"
+    },
+    "publication_status": {
+      "enum": [
+        "pass",
+        "warning",
+        "blocked",
+        "not_applicable"
+      ]
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "publication_status",
+          "ft_rules"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publication_status": {
+            "enum": [
+              "pass",
+              "warning",
+              "blocked",
+              "not_applicable"
+            ]
+          },
+          "ft_rules": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^FT-[TF][0-9]{2}$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "edger-qlf",
+  "lane": "R",
+  "domain": "bulk-de",
+  "entry": "scripts/run_edger_qlf.R",
+  "version": "1.1.0",
+  "qc_prefix": "EQ",
+  "primary_package": "edgeR",
+  "engine_packages": [
+    "edgeR",
+    "limma"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [
+      "count_matrix",
+      "sample_table"
+    ],
+    "outputs": [
+      "DGEList",
+      "colour_registry",
+      "count_matrix",
+      "expression_matrix",
+      "feature_table",
+      "sample_table"
+    ]
+  },
+  "figure_builders": [
+    "os_volcano"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "question": "Bulk count differential expression with edgeR quasi-likelihood",
+    "order": 5
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "legacy_override": {
+      "module": "edger-qlf",
+      "rule_id": "PUB-M-EDGER_QLF-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Bulk count differential expression with edgeR quasi-likelihood",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "legacy_slim",
+    "preserve_sealed_documentation",
+    "legacy_acceptance_retained_not_newly_signed"
+  ],
+  "inputs": [
+    {
+      "flag": "--alpha",
+      "default": 0.05,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--treat-fc",
+      "default": 0,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--display-lfc-filter",
+      "default": 0,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--seed",
+      "default": 20260925,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--top-n",
+      "default": 50,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--label-n",
+      "default": 10,
+      "source": "legacy calls_registry.flag_defaults"
+    },
+    {
+      "flag": "--outdir",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "path",
+      "role": "execution"
+    },
+    {
+      "flag": "--reference",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--target",
+      "default": "required",
+      "source": "explicit required CLI declaration",
+      "required": true,
+      "type_label": "string",
+      "role": "scientific"
+    },
+    {
+      "flag": "--study-contract",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "--study-contract-sha256 is supplied; a hash never replaces the actual validated contract bytes."
+      ]
+    },
+    {
+      "flag": "--counts",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "No --from-run is supplied."
+      ]
+    },
+    {
+      "flag": "--from-run",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "No direct --counts is supplied."
+      ]
+    },
+    {
+      "flag": "--samples",
+      "default": "none",
+      "source": "actual CLI declaration; conditional guard reviewed",
+      "required": false,
+      "conditional_required": true,
+      "type_label": "path",
+      "role": "input",
+      "required_when": [
+        "Direct --counts is supplied."
+      ]
+    }
+  ],
+  "reference": {
+    "enabled": true,
+    "order": 3,
+    "added_at": "2026-10-04",
+    "legacy_entry": {
+      "module": "edger-qlf",
+      "entry_script": "scripts/run_edger_qlf.R",
+      "entry_status": "implemented_routed"
+    }
+  },
+  "migration": {
+    "baseline": "7164ee1ed8514f158e0b15c89ba24aaa1043b43c",
+    "calls_registry_sha256": "f2f2ab7ea705c182123e4c1e6edc770989297aba70738f42a7a378646d474143",
+    "pack_present": true,
+    "implemented_new": false
+  }
+}

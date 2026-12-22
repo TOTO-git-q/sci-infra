@@ -1,0 +1,35 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "chipseeker-chromatin",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/chipseeker-chromatin/scripts/run_chipseeker_chromatin.R": "f229f2e152129008cb5b9176a6eae3f2cfefd06bd50133986664edf29efcb3b8",
+    "skills/chipseeker-chromatin/scripts/calls_registry.json": "ce11212a45ff2944a4218abfc3fc8112114f0d46e1e0dcd2b50f54878635067d",
+    "skills/chipseeker-chromatin/tests/golden_manifest.csv": "38f462aa7d64d1599d2c48f654d9eee2cec6eb708f26193a1c29e422f4ecc5b0"
+  },
+  "doc_hashes": {
+    "skills/chipseeker-chromatin/SKILL.md": "eb0a6e3ce41a0eb9873da196ee029d9fa21615128eb82d6b515a518e1a740057",
+    "skills/chipseeker-chromatin/references/parameters.md": "35115a4be92a7be6f6b52e60cf3968c1ed13d75fdea3b443bc320c9e2763bd3c",
+    "skills/chipseeker-chromatin/tests/make_inputs.R": "99675b27583dc82562ef54c1b5c0a34930527ac436eb6fe9f6898114116ec0bc",
+    "skills/chipseeker-chromatin/tests/run_smoke_test.R": "bd452a6a2546debf43b27719a19fc6233ef992b0d6de635357345324a86f5706"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "ChIPseeker": "1.48.1",
+    "TxDb.Hsapiens.UCSC.hg38.knownGene": "3.22.0",
+    "TxDb.Mmusculus.UCSC.mm10.knownGene": "3.10.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

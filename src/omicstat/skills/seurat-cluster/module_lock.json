@@ -1,0 +1,43 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "seurat-cluster",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/seurat-cluster/scripts/run_seurat_cluster.R": "acb6f68ea188067959fd61dd4b720d685ced435d7ec10d7fb6d821d4e88fc1e9",
+    "skills/seurat-cluster/scripts/seurat_cluster_core.R": "ee573de9b188875d4e610a24e258a1f278c6e45afc034aa41a26774cf08ef713",
+    "skills/seurat-cluster/scripts/seurat_cluster_qc.R": "91db24f20a9d563d98b003ecfa0ea38080f6e38f23a373d1f1e0e357785e7a95",
+    "skills/seurat-cluster/scripts/seurat_cluster_report.R": "ad44e223b09c86f956a718edd2f7e922b2f918647bd52b8986c49ff1a8106b57",
+    "skills/seurat-cluster/scripts/calls_registry.json": "1210461eb0687d6f5f8eecc2901c5de1dc410ba23269f3189101bd67b3afd436",
+    "skills/seurat-cluster/tests/golden_manifest.csv": "e864583741e2dec5fd0de59d1e8f85750b1461f2a11b2814f932790ebb5a12d6"
+  },
+  "doc_hashes": {
+    "skills/seurat-cluster/SKILL.md": "8c25f3c91f1c03a1ae4d1ced1f51e1332eeaf907c735a69b3f24206ade19b26e",
+    "skills/seurat-cluster/references/method-basis.md": "1da4278b94d19cc0bead94e29f649b72c743b01dc62cd4a16a8fbebd1d33fa38",
+    "skills/seurat-cluster/references/options.md": "5422489d9b06b10fab5f36697c39d0bcf4b2b806e7866cb7483257e9511a361e",
+    "skills/seurat-cluster/references/parameters.md": "0b7322644b314969788c63df7368bed12d6976b8a07fa3619ea67b5c5f2b2361",
+    "skills/seurat-cluster/references/qc-rules.md": "eecb2efccbb1772e9bb7dfb0ea0857cd6f08d16a676dc9e3c55a3d756de8c879",
+    "skills/seurat-cluster/references/reporting-templates.md": "d6494f4a046e694b0525dd50126d35788f4389a502d4a4dd03dbf9b886243d01",
+    "skills/seurat-cluster/references/troubleshooting.md": "8d7fb549e8a5fcfcaaa58d815e82b107d56c9d7d3cf65a77d17d28fdbac6ba06",
+    "skills/seurat-cluster/tests/run_binding_test.R": "cc98a80aeb77614cd1c37334e7ba067087b0d9ea4b0f2c73fac03f452044f38f",
+    "skills/seurat-cluster/tests/run_smoke_test.R": "aa68a6cfbf99d3b420b2de2233a548917bf858bc8066f66c8704e14661760de6",
+    "acceptance/exemplars/seurat-cluster/PACK.md": "95d0bac272cddcbfbd6f697b236cd7daa1c79c225a451e88975afbf39c476c79"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "Seurat": "5.5.1",
+    "SeuratObject": "5.4.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

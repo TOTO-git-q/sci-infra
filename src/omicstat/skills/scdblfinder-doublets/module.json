@@ -1,0 +1,99 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "scdblfinder-doublets",
+  "lane": "R",
+  "domain": "sc-qc",
+  "entry": "scripts/run_scdblfinder_doublets.R",
+  "version": "0.1.0",
+  "qc_prefix": "SDF",
+  "primary_package": "scDblFinder",
+  "engine_packages": [
+    "scDblFinder",
+    "SingleCellExperiment",
+    "BiocParallel"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "SingleCellExperiment"
+    ]
+  },
+  "figure_builders": [
+    "os_diag_xy"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 90,
+    "question": "Score and call heterotypic doublets in one droplet library with scDblFinder from raw UMI counts and an explicit expected doublet rate"
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "reporting_guidelines": [
+      "Report scDblFinder version, library, expected doublet rate and seed"
+    ],
+    "effect_table_policy": {},
+    "artifact_aliases": {
+      "tables/barcodes.csv": "primary_table"
+    },
+    "artifact_expectations": [
+      "barcode classification table",
+      "doublet score plot"
+    ],
+    "required_diagnostics": [
+      "Check for absent calls and missing expected rate (SDF-02, SDF-03)",
+      "Verify retention of all cells (SDF-04)"
+    ],
+    "narrative_points": [
+      "Report doublet counts and the engine score threshold",
+      "Explain that calls annotate cells and retain raw counts"
+    ],
+    "causal_language": {
+      "forbidden": [
+        "confirmed doublet identity or automatic cell removal"
+      ],
+      "restricted_to": [
+        "scDblFinder scores and predicted classes in one library"
+      ]
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "owner_accepted_2026_12_20"
+  ],
+  "reference": {
+    "enabled": true,
+    "added_at": "2026-12-07",
+    "order": 57,
+    "discovery_profile": {
+      "module": "scdblfinder-doublets",
+      "epmc_query": "METHODS:\"scDblFinder\"",
+      "meta": false,
+      "signal_regex": "(?:scDblFinder)",
+      "profile_status": "weak",
+      "validation_rounds": 0,
+      "note": "Owner accepted execution on 2026-12-20. Search terms have no screened corpus or curated evidence yet; no scientific default is inferred."
+    }
+  },
+  "inputs": [
+    {"flag": "--input", "default": "required", "required": true, "source": "Explicit doublet-calling contract", "description": "Raw UMI count matrix of called cells from one library", "type_label": "path", "role": "input"},
+    {"flag": "--format", "default": "required", "required": true, "source": "Explicit doublet-calling contract", "description": "rds matrix, sparse matrix or SingleCellExperiment; csv feature-by-cell matrix", "type_label": "rds|csv", "role": "scientific"},
+    {"flag": "--dbr", "default": "required", "required": true, "source": "Explicit doublet-calling contract", "description": "Expected doublet rate in (0, 0.5) or auto for the per-1000-cell engine default", "type_label": "string", "role": "scientific"},
+    {"flag": "--nfeatures", "default": 1352, "required": false, "source": "scDblFinder 1.26.9 formals", "description": "Top features used to build the classifier", "type_label": "int in [10, 100000]", "role": "scientific"},
+    {"flag": "--dims", "default": 20, "required": false, "source": "scDblFinder 1.26.9 formals", "description": "Principal components of the classifier space", "type_label": "int in [2, 200]", "role": "scientific"},
+    {"flag": "--include-pcs", "default": 19, "required": false, "source": "scDblFinder 1.26.9 formals", "description": "Leading components added as classifier features", "type_label": "int in [0, 200]", "role": "scientific"},
+    {"flag": "--score", "default": "xgb", "required": false, "source": "scDblFinder 1.26.9 formals", "description": "Doublet score definition", "type_label": "xgb|weighted|ratio", "role": "scientific"},
+    {"flag": "--journal", "default": "nature", "required": false, "source": "Figure preset", "description": "Figure preset", "type_label": "nature|cell|science|generic", "role": "presentation"},
+    {"flag": "--study-contract", "default": "none", "required": false, "source": "Explicit doublet-calling contract", "description": "Validated study contract", "type_label": "path", "role": "input"},
+    {"flag": "--development-mode", "default": false, "required": false, "source": "Explicit doublet-calling contract", "description": "Explicit candidate run", "conditional_required": true, "type_label": "switch", "role": "execution", "required_when": ["Optional and without effect: the module runs without it; older calls that still pass it work unchanged."]},
+    {"flag": "--seed", "default": "required", "required": true, "source": "Explicit doublet-calling contract", "description": "Reproducible seed", "type_label": "int in [0, 2147483646]", "role": "execution"},
+    {"flag": "--outdir", "default": "required", "required": true, "source": "Explicit doublet-calling contract", "description": "Empty output directory", "type_label": "path", "role": "execution"},
+    {"flag": "--spec", "default": null, "required": false, "source": "Explicit doublet-calling contract", "description": "Resolved replay spec"}
+  ],
+  "limits": {
+    "max_features": 60000,
+    "max_cells": 200000,
+    "timeout_seconds": 1800
+  }
+}

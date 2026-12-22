@@ -1,0 +1,47 @@
+# omicstat-py 2026.12-gaps: 84 Python packages added on top of the sealed omicstat-py:2026.09.1 image
+# (scrublet 0.2.3, macs3 3.0.4, deeptools 4.0.0, squidpy 1.8.3, celltypist 1.7.1, decoupler 2.2.0, liana 1.8.0).
+# Multi-stage: five packages ship only as source (annoy, cykhash, deeptoolsintervals, macs3, pims). They are built
+# into wheels in the first stage, which carries the compiler; the final image never contains a compiler.
+# Every downloaded file is checked against env/candidates/2026.12-gaps/py_addons_lock.txt (--require-hashes);
+# the locally built wheels are installed from the stage-1 wheelhouse, whose sources were hash-checked.
+# Build ONLY through env/candidates/2026.12-gaps/build_2026_12.sh. Build context = repository root.
+ARG BASE_IMAGE
+
+# ---- stage 1: compiler, hash-checked source builds ------------------------------------------------------------
+FROM ${BASE_IMAGE} AS wheelbuild
+ARG PYPI_INDEX
+ARG COMPILE_PKGS="annoy,cykhash,deeptoolsintervals,macs3,pims"
+ARG BUILDREQ_PKGS="cython"
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      build-essential zlib1g-dev libbz2-dev liblzma-dev libcurl4-openssl-dev \
+    && rm -rf /var/lib/apt/lists/*
+COPY env/candidates/2026.12-gaps/py_addons_lock.txt /tmp/py_addons_lock.txt
+COPY env/candidates/2026.12-gaps/py_split_new.py /tmp/py_split_new.py
+RUN python /tmp/py_split_new.py /opt/omicstat/env/py_lock.txt /tmp/py_addons_lock.txt \
+      /tmp/new_wheels.txt /tmp/new_sdists.txt /tmp/new_buildreq.txt "${COMPILE_PKGS}" "${BUILDREQ_PKGS}" \
+    && pip install --no-cache-dir --disable-pip-version-check --require-hashes --no-deps --only-binary=:all: \
+         --index-url "${PYPI_INDEX}" -r /tmp/new_buildreq.txt \
+    && pip wheel --no-cache-dir --disable-pip-version-check --require-hashes --no-deps --no-build-isolation \
+         --index-url "${PYPI_INDEX}" -r /tmp/new_sdists.txt -w /wheelhouse \
+    && ls /wheelhouse
+
+# ---- stage 2: final image, no compiler ------------------------------------------------------------------------
+FROM ${BASE_IMAGE}
+ARG PYPI_INDEX
+LABEL org.omicstat.candidate="2026.12-gaps" \
+      org.omicstat.candidate_lane="py"
+COPY --from=wheelbuild /tmp/new_wheels.txt /tmp/new_wheels.txt
+COPY --from=wheelbuild /tmp/new_sdists.txt /tmp/new_sdists.txt
+COPY --from=wheelbuild /wheelhouse /tmp/wheelhouse
+COPY env/candidates/2026.12-gaps/py_addons_lock.txt /opt/omicstat/env/candidates/2026.12-gaps/py_addons_lock.txt
+RUN pip install --no-cache-dir --disable-pip-version-check --require-hashes --no-deps --only-binary=:all: \
+      --index-url "${PYPI_INDEX}" -r /tmp/new_wheels.txt \
+    && pip install --no-cache-dir --disable-pip-version-check --no-deps --no-index --find-links /tmp/wheelhouse \
+      $(grep -oE '^[A-Za-z0-9_.-]+==[^ ]+' /tmp/new_sdists.txt) \
+    && pip check \
+    && python /opt/omicstat/env/py/write_py_installed.py /opt/omicstat/py_installed.csv \
+    && python -m compileall -q /opt/omicstat/venv-py/lib >/dev/null \
+    && rm -rf /tmp/new_wheels.txt /tmp/new_sdists.txt /tmp/wheelhouse /tmp/omicstat-py
+
+WORKDIR /omicstat
+CMD ["python"]

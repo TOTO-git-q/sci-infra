@@ -1,0 +1,83 @@
+{
+  "schema_version": "medstat.m09-acceptance.v1",
+  "date_utc": "2026-10-16",
+  "scope": "M09 addendum first six adapters; remaining 28 analysis engines are pending P1",
+  "registered_analysis_engines": 34,
+  "adapter_engines": 6,
+  "local_parent": "a1f8a68c1826b992b1c53b338c8f9ead37816b1b",
+  "publication_parent_confirmed_by_root": "1f9df525d3ec41afbe1fd4837515571c4212c5a5",
+  "runtime": {
+    "R": "4.5.0 isolated Linux prefix/library",
+    "Python": "3.12",
+    "PyMuPDF": "1.26.6"
+  },
+  "tests": {
+    "shared_R_scripts_passed": 14,
+    "python_passed": 247,
+    "python_subtests_passed": 257,
+    "python_skipped_platform_or_R46": 12,
+    "python_failed": 0,
+    "M09_fixtures_passed": 48,
+    "synthetic_scenarios": [
+      {
+        "scenario": "standard",
+        "real_cli_runs": 18,
+        "real_cli_exit_zero": 18,
+        "original_csv_compared": 28,
+        "numeric_cells_exact": 5989,
+        "labeled_module_status": {
+          "baseline-table": "pass",
+          "assoc-workflow": "pass",
+          "rcs-analysis": "pass",
+          "cpm-pipeline": "blocked",
+          "descriptive-distribution": "pass",
+          "diagnostic-accuracy": "blocked"
+        },
+        "all_unlabeled_blocked": true
+      },
+      {
+        "scenario": "scaled",
+        "real_cli_runs": 12,
+        "real_cli_exit_zero": 12,
+        "original_csv_compared": 15,
+        "numeric_cells_exact": 3578,
+        "labeled_module_status": {
+          "baseline-table": "pass",
+          "assoc-workflow": "pass",
+          "rcs-analysis": "pass",
+          "descriptive-distribution": "pass"
+        },
+        "all_unlabeled_blocked": true
+      },
+      {
+        "scenario": "categorical",
+        "real_cli_runs": 3,
+        "real_cli_exit_zero": 3,
+        "original_csv_compared": 6,
+        "numeric_cells_exact": 2248,
+        "labeled_module_status": {
+          "cpm-pipeline": "blocked"
+        },
+        "all_unlabeled_blocked": true
+      }
+    ],
+    "native_scheme_subgroup_FDR_passed": true
+  },
+  "full_M09_acceptance": false,
+  "deployed": false,
+  "scientific_numeric_cells_changed": 0,
+  "known_blocks": [
+    "CPM DCA lacks CI (FT-F04)",
+    "CPM nomogram is unsupported (FT-F06), with missing producer evidence",
+    "Legacy CPM calibration rug is unsupported when produced (FT-F06)",
+    "Diagnostic score-density figure is unsupported and lacks CI (FT-F04/FT-F06)",
+    "Diagnostic participant-flow diagram is unsupported (FT-F06), with incomplete applicable producer evidence"
+  ],
+  "limits": [
+    "R 4.6 / Windows / Docker not certified by the Linux native regression",
+    "Unimplemented optional-mode reader adapters remain blocked, never implicitly passed",
+    "Remaining 28-engine P1 adaptation is separate work",
+    "Formal boundary decision is pending; no invented CI, changed estimates, or publication waiver"
+  ],
+  "privacy": "Only synthetic generators, code, schema and count-only acceptance are committed; no real-data fixture, index or result value is included."
+}

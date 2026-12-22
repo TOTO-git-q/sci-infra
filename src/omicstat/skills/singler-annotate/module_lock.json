@@ -1,0 +1,43 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "singler-annotate",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/singler-annotate/scripts/run_singler_annotate.R": "a2fdc0f4a33ef60bed75af70e9ffb9f71db54a25a047bd7b10b3d22846ff0971",
+    "skills/singler-annotate/scripts/singler_annotate_core.R": "d453f527c9946258a4fdca4c2acc490f2c1df195b8bafdfe350a311d1da11eee",
+    "skills/singler-annotate/scripts/singler_annotate_qc.R": "2102c4513e23ac9854512b052e7c61a79079e6f2dfcb5a518f4d69d7eeb287ae",
+    "skills/singler-annotate/scripts/singler_annotate_report.R": "258d543c4ac7eb3010113001ad0df2801df4564710a3972bd07fcde199c54a7e",
+    "skills/singler-annotate/scripts/calls_registry.json": "8ec28559ebf56c577ef806a29e692ee30a4db5fa1bdc6f79339707b70b22ca06",
+    "skills/singler-annotate/tests/golden_manifest.csv": "b7de633a09166524e0e1762f42c7ffc44e40b6bc2b2b527cb706bb81b4550987"
+  },
+  "doc_hashes": {
+    "skills/singler-annotate/SKILL.md": "3db89c66f1464ddceea420c2ffc725f9b3c0b7d363b2656c1dbd1fe9695faca5",
+    "skills/singler-annotate/references/method-basis.md": "2f0ade10bb5663f0cad3b36663487753cc6adf7c4a0a243a1f8074a410c760e2",
+    "skills/singler-annotate/references/options.md": "10b3538209b12c5574bf6f799ef8a5e8829bdbf497cd41cdb0d6259a1ca0943a",
+    "skills/singler-annotate/references/parameters.md": "317d90ff6eeb2bd5c8d73c70fc5b1baaa5ef48729b26790b1f9f7baa86bdde64",
+    "skills/singler-annotate/references/qc-rules.md": "9dfe39dba73c87b0819c051f1df40bdba020ee18391bec71fe744cc2792f0a32",
+    "skills/singler-annotate/references/reporting-templates.md": "755ae639f6db50ab745add32f7bab54a2ee97bdb62b395a19ab039a8cbb730de",
+    "skills/singler-annotate/references/troubleshooting.md": "f971124cdade538dac0c9c16d10a15e86c994a10555a610c8343dc9023bdf367",
+    "skills/singler-annotate/tests/fixtures/make_pancreas.R": "179c7dad4835cafa0e66cd41b956dc6481099634ddcac20dd98083082bfc65ff",
+    "skills/singler-annotate/tests/run_smoke_test.R": "f9527523ee35e2b6eca3b0f39287a60cebe0b3f879b9ff9c944e000c920cc30e",
+    "acceptance/exemplars/singler-annotate/PACK.md": "88264724f18a65feeb24bd48de65745b471fea5df47dbf4d14913691aba4466e"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "SingleR": "2.14.2",
+    "BiocParallel": "1.46.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

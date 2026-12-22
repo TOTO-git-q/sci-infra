@@ -1,0 +1,246 @@
+{
+  "schema_version": "medstat.m09-display-repairs.v1",
+  "date_utc": "2026-10-16",
+  "local_parent": "d342733c30d3f9b364fee88b2e2d8ea0d86f9ca6",
+  "expected_remote_pr3_parent": "926d03bf931768ae99f720650cb1c968161fd04b",
+  "scope": "Eight-engine display-only follow-through; original estimators, fitted objects and machine aggregate values unchanged.",
+  "runtime": "Isolated Linux R4.5.0; Python3.12; PyMuPDF1.26.6",
+  "tests": {
+    "python_passed": 282,
+    "subtests_passed": 257,
+    "platform_or_R46_skips": 12,
+    "failures": 0,
+    "native_R_rng_and_identical_preview_coordinates": true,
+    "synthetic_replay_unit_tests_passed": 3,
+    "synthetic_native_weight_unit_cases_passed": 2,
+    "positive_modules_rerun": 8,
+    "negative_modules_rerun": 8,
+    "repaired_module_old_csv": 64,
+    "repaired_module_exact_numeric_cells": 2637,
+    "all_repaired_module_csv_byte_identical": true,
+    "whole_P1_modules_reaudited": 28,
+    "whole_P1_old_csv": 176,
+    "whole_P1_exact_numeric_cells": 24747,
+    "whole_P1_unlabeled_fail_closed": 28,
+    "targeted_reader_artifacts_checked": 28,
+    "targeted_reader_engineering_checks_passed": true,
+    "outstanding_rules_remain_blocked": true,
+    "mi_convergence_pdf_single_page": true
+  },
+  "artifact_status_counts": {
+    "blocked": 50,
+    "pass": 178,
+    "warning": 122
+  },
+  "blocked_artifact_rule_inventory": [
+    {
+      "module": "agreement",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "competing-risks",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "corr-structure",
+      "ft_rules": [
+        "FT-F02",
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "corr-structure",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 4
+    },
+    {
+      "module": "did-analysis",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "interval-censored-survival",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "its-analysis",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "latent-class",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "mendelian-randomization",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "mendelian-randomization",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "meta-engine",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 6
+    },
+    {
+      "module": "missing-data",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "network-meta",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 8
+    },
+    {
+      "module": "propensity-score",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "recurrent-events",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "recurrent-events",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "target-trial",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "target-trial",
+      "ft_rules": [
+        "FT-F04",
+        "FT-F06"
+      ],
+      "artifact_count": 2
+    },
+    {
+      "module": "time-dependent-exposure",
+      "ft_rules": [
+        "FT-F04"
+      ],
+      "artifact_count": 2
+    }
+  ],
+  "all_reader_artifacts_approved": false,
+  "source_bound_module_versions": {
+    "agreement": "v10",
+    "causal-mediation": "v10",
+    "competing-risks": "v10",
+    "corr-structure": "v10",
+    "did-analysis": "v10",
+    "dose-response-meta": "v18",
+    "dta-meta": "v10",
+    "hierarchical-endpoints": "v10",
+    "interaction-analysis": "v10",
+    "interval-censored-survival": "v10",
+    "its-analysis": "v13",
+    "latent-class": "v10",
+    "longitudinal-change": "v18",
+    "mendelian-randomization": "v10",
+    "meta-engine": "v14",
+    "missing-data": "v17",
+    "network-meta": "v17",
+    "ordinal-regression": "v10",
+    "propensity-score": "v10",
+    "quantile-regression": "v10",
+    "recurrent-events": "v13",
+    "sample-size": "v10",
+    "self-controlled": "v10",
+    "survey-design": "v10",
+    "survival-nonph": "v11",
+    "target-trial": "v19",
+    "time-dependent-exposure": "v11",
+    "trend-analysis": "v10"
+  },
+  "source_binding": "Each replay uses an immutable snapshot; its module runtime files, shared scripts and MCP production files match final source byte-for-byte. Unchanged first-six and shared-R tests from the prior receipt remain valid. Full MCP suite was rerun on v16; its MCP production bytes remain identical in final source. Later module-only display edits have their own positive/negative CLI and reader replays.",
+  "decisions": [
+    "Use existing EMM lower/upper limits and existing dose-sensitivity ci_low/ci_high only; no new confidence method or fitted estimate.",
+    "Existing network model-comparison forest uses the shared CI-aware saver and gains a vector twin.",
+    "Native PNG/PDF reuse identical jitter and leave RNG at exactly the original one-PNG advancement.",
+    "Netheat axis punctuation is sanitized in local display-function copies; no package namespace, matrix or fitted object is mutated.",
+    "Native producer labels bind variables actually drawn; real PDF text/geometry validation remains mandatory. MI convergence preserves all finite imputation chains on one page.",
+    "Meta source-study N comes from fit$k, not participant denominators accumulated in case-flow rows.",
+    "The network graph is declared network, rather than accidentally matching a broad meta/forest filename glob. Its unresolved family remains blocked.",
+    "No new formal family, interval waiver, privacy exception, scientific estimator or execution-end change is introduced."
+  ],
+  "remaining": [
+    "Unsupported legacy families and genuine missing CI/panel CI remain visibly blocked; width-only table warnings remain.",
+    "Scree component/eigenvalue axes are dimensionless derived quantities. Its current FT-F02 requires original-variable inventory; resolve the family/derived-axis contract rather than adding fake axis labels.",
+    "Three new database bindings still await formal manifests and mapping-check; no row-level data or guessed variable mapping.",
+    "Draft PR review, local production-R review, merge and deployment remain external."
+  ],
+  "privacy": "Only code, synthetic audit tests and counts are included; no patient rows, real topic IDs, cross-repository fixtures or real result values.",
+  "repaired_code_sha256": {
+    "skills/dose-response-meta/scripts/run_drmeta.R": "6f282d039b8c24cb9711afe8ce8ebbfce55f7d7c37c09eae5fbed906bca7bec5",
+    "skills/its-analysis/scripts/run_its.R": "b4e3caa3864eb5a1ffd654e13470c09841c6db1654947edbaf834e2606a161f4",
+    "skills/longitudinal-change/scripts/run_longitudinal.R": "5ae216aac1410215c01287a2ab8db20dbdf0e43da708ee4c1de76e22b7ccc875",
+    "skills/meta-engine/scripts/run_meta.R": "3a0d15ee63bf23af4389bd118f0b609b0ddf655d736d9ef76c27a4343eb998ab",
+    "skills/missing-data/scripts/run_mi.R": "c3834b6e1bbf237b3d3eb835d1b90a4892f5e5ea151052a45009b4239620929d",
+    "skills/network-meta/outputs.json": "0a9ccc4304ce60d641e9cb9353dfbb5d7b0a24423096201ff325e56bf3fc4e8b",
+    "skills/network-meta/scripts/nma_core.R": "a60fb9a24010792f1594fa9886f069fbd82f9091085d2ba57b909820611fa74f",
+    "skills/network-meta/scripts/run_nma.R": "2533e841e8c56c60ffed603df75ffe1bb8d8dd4e3bdff98a39a127d952503065",
+    "skills/recurrent-events/scripts/recur_report.R": "f843a132df9a77a2ade3ec2347d1d3d5f04866e5353f4c40e1d9a41caa2dc22e",
+    "skills/target-trial/scripts/run_tte.R": "e10e4f5be5d0b6171b316d61673cf5dea2bcffd5c222a8b4c277fbd6414cd30e",
+    "skills/target-trial/scripts/tte_report.R": "c4c0e8018a8dda95ccd1124f4049e2a69ababcb5e0b82f635452eaee2c5808be",
+    "skills/network-meta/tests/test_content_native.R": "89f8032cb6df3f82940b4ebd554566779936a7877e4387058bf7f2956512c8d7",
+    "skills/_shared/tests/replay_m09_display_repairs.py": "83f2fddc3d74aa8db3edf23c7043c5caf1939df50ea41866ac7005400cfc211a",
+    "skills/_shared/tests/test_m09_display_repairs.py": "0c991023c7e7de3c5d8242a10f14aea31c6bfc5cd02e8a6b4eceaa50c4e41a80",
+    "skills/target-trial/tests/test_content_weights.R": "27d37490d92947478181727f1dd5c7f221e2015e5694c2f1ab8b128e7b4c3906"
+  }
+}

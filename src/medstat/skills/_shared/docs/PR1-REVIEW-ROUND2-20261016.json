@@ -1,0 +1,40 @@
+{
+  "schema_version": "medstat.review-round2-pr1.v1",
+  "date": "2026-10-16",
+  "scope": "Scheme sample-size routing, safe failure diagnostics, short collision-safe directories; synchronize actual merged main PR4.",
+  "tests": {
+    "passed": 72,
+    "subtests_passed": 47,
+    "failed": 0,
+    "skipped": 0
+  },
+  "runtime": "isolated native Linux R4.5.0; test-only server.NATIVE_RSCRIPT override",
+  "code": [
+    {
+      "path": "mcp/server.py",
+      "sha256": "3a2b8124f82fc00ddea3f088adc283cbc0f986a9f5c61cf1288cfd5eb3656e89",
+      "git_blob_sha": "e151a866dddaadcc34d97fdac10181d0fa2710bc"
+    },
+    {
+      "path": "mcp/test_review.py",
+      "sha256": "ddef74a3d1e6e046d8548985c65afd224e5e07658e69c4f7ba4e2d8cf7541f65",
+      "git_blob_sha": "897a79b1acdf328295aa71e3189f500414cef17f"
+    },
+    {
+      "path": "mcp/test_scheme.py",
+      "sha256": "c19c872e299f60a290f269f3e5c0b3704a4a090a493eafa6ea95c2248e2c3761",
+      "git_blob_sha": "dc330acfa2ca30096bae6cf00638751e9ddbb807"
+    },
+    {
+      "path": "mcp/test_review_round2_scheme.py",
+      "sha256": "a2c6ec0a21b3b9c36374c31d3f33ea4bca0ba9a7a3e92d86ed9f60cae30428b5",
+      "git_blob_sha": "fe94bf7c85c2a0533ab84fff6dee23ce171fb81c"
+    }
+  ],
+  "decisions": [
+    "No automatic data injection for design-only sample-size; explicit unsupported data still fails.",
+    "Full64 identity checked under lock before reuse, force or execution; new path uses16 characters.",
+    "Only bounded public-code/severity stderr survives into scheme records.",
+    "Actual main Methods/quantile files preserved; final combined quantile39 and assoc472 checks passed."
+  ]
+}

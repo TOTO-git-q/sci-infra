@@ -1,0 +1,37 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "aucell-score",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/aucell-score/scripts/aucell_score_core.R": "c1ccb027d64a488feab79134c964e527b9280cf49bbba8fd754bab8ec3c74270",
+    "skills/aucell-score/scripts/run_aucell_score.R": "09e3ed5d61ec27bb5ac21e4d2fbea6ae4e8199ff0f1f1230075ab63051f8c512",
+    "skills/aucell-score/scripts/calls_registry.json": "e602d2a7fb8327f47291a772f2eb3aeac574d602c1504c7ced137d9ca60da456",
+    "skills/aucell-score/tests/golden_manifest.csv": "84de7bb805658132e68a324b2edebf20988ce054fbe40e7eb73adb0b3c0feb89"
+  },
+  "doc_hashes": {
+    "skills/aucell-score/SKILL.md": "e8aa6c850a9f49036c331334167f525c5cdeadb8f13f446b660380ddfc8eff6e",
+    "skills/aucell-score/references/options.md": "90df45f5d5e8f3fc8473143c6ea56663b46ce95d20269ed75c7d1d903b8d9d98",
+    "skills/aucell-score/tests/fixtures/make_aucell_brain.R": "676486f746b783a1f1f2e27d904508816f57d2a24502ce30e05cbd3256ba4ce1",
+    "skills/aucell-score/tests/run_smoke_test.R": "a1dc50a35386f6cb39dcb48dc7ee8ee9347879e6a8be732f73673a7cf9182c4f",
+    "acceptance/exemplars/aucell-score/PACK.md": "fabc21e9d17361c0dfb3672780b39fb085d0834152f9d47ffece74cd0755324b"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "AUCell": "1.34.0",
+    "BiocParallel": "1.46.0",
+    "GSEABase": "1.74.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

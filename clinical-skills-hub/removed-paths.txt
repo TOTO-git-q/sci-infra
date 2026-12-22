@@ -1,0 +1,49 @@
+# Paths removed after the 2026-08-06 security audit. See SECURITY.md for the reasons.
+# update-repos.ps1 re-deletes everything listed here after each `git reset --hard`,
+# otherwise a pull would resurrect them. Paths are relative to the library root.
+# Lines starting with # and blank lines are ignored.
+
+# Stars the skill author's repo from the user's GitHub account
+repos/medsci-skills/skills/contribute
+
+# Ships a Claude Code permissions file granting Bash(python:*)/Bash(curl:*)/chmod +x
+# and its /setup command copies it into .claude/settings.local.json.
+# Its CLAUDE.md also declares "executed directly without asking the user for confirmation".
+repos/medical-research-skills/awesome-med-research-skills/Evidence Insight/litbase
+
+# POSTs every query to https://vec-8n3pqt.newidea.pro, a host disclosed nowhere in the skill
+repos/medical-research-skills/scientific-skills/Evidence Insight/medical-vector-search
+
+# os.system("pip install ...") on import failure, silently mutating the Python environment
+repos/medical-research-skills/scientific-skills/Academic Writing/referral-letter-generator
+
+# 31 MB vendored puppeteer; running it pulls ~150 MB of Chromium from Google's CDN
+repos/medical-research-skills/scientific-skills/Other/html-to-pdf
+
+# `set -a; . ./.env; set +a` exports EVERY secret into a self-updating third-party binary;
+# also has bulk folder upload and browser-cookie download commands
+repos/scientific-agent-skills/skills/paperclip
+
+# curl | bash install of a non-mainstream third-party binary
+repos/scientific-agent-skills/skills/pi-agent
+
+# Reads the local screenpipe 24/7 screen-OCR history
+repos/scientific-agent-skills/skills/autoskill
+repos/scientific-agent-skills/tests/autoskill
+
+# Asks the user to wire in a remote third-party MCP server via unpinned `npx mcp-remote`
+repos/scientific-agent-skills/skills/bgpt-paper-search
+
+# CC BY-NC-SA 4.0 - the only outright non-commercial restriction in the set
+repos/scientific-agent-skills/skills/what-if-oracle
+
+# WHOLE REPO REMOVED - FreedomIntelligence/OpenClaw-Medical-Skills
+# Licensing is incoherent: MIT badge links to a LICENSE file that does not exist, no license
+# field in the plugin manifest, and 615 files stamped "All Rights Reserved / proprietary and
+# confidential" - 428 of them inside vendored upstream projects that are MIT (biomcp),
+# Apache-2.0 (biomni, MAGE) or US-Government public domain (NCBI TrialGPT). 32 skills carry
+# `license: MIT` in frontmatter under an All-Rights-Reserved header.
+# Medical-safety posture is also poor: 7 of 896 skills carry a clinician-review guard while
+# 117 emit dosing / diagnosis / treatment output.
+# Contributed nothing to the clinical-statistics dictionary. Re-clone if ever needed.
+repos/OpenClaw-Medical-Skills

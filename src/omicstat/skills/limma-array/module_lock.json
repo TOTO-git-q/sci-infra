@@ -1,0 +1,43 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "limma-array",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/limma-array/scripts/limma_array_core.R": "0be18976247f1e74a09043aade044a6ce0805f53599ed307ec556ba9d51bbfe8",
+    "skills/limma-array/scripts/limma_array_qc.R": "2ef18574851c41fe43ffe47983b1904913d5395efeeda3b6cad266fa8a1f3d6a",
+    "skills/limma-array/scripts/limma_array_report.R": "ea1beb50213becdc81a23314870cb720fd846a2e9f68081074574ec49e951b8c",
+    "skills/limma-array/scripts/run_limma_array.R": "4b9ee864cb13f252a4852bf71832171a0d51f38c69a3c74604b86804ed59190e",
+    "skills/limma-array/scripts/calls_registry.json": "ebf6bf5979a5a52d9a2c748f7fbb4cc2eb587249833b546c22dba694ad13683c",
+    "skills/limma-array/tests/golden_manifest.csv": "6feb8d0e32adf4b5164e3ad34824040ca546a86cfe214affc11bdc537a4caff7"
+  },
+  "doc_hashes": {
+    "skills/limma-array/SKILL.md": "486ef1740ffffa39ecff7f44fc62c88fa4060d117a53e011e6178ea5df8a089e",
+    "skills/limma-array/references/method-basis.md": "088aba6612b75698c664cac7b7a5d5df0b50481adcec8884af9c493c76ce0696",
+    "skills/limma-array/references/options.md": "0a59fa81c9dfe2db6400037bcccbf94a2210ba973d43b4d9a41a5273a3d8be95",
+    "skills/limma-array/references/parameters.md": "d4afd27d4223abdac138c3ce2b83ab8b8ff14f41380fda119610cf216e097dd5",
+    "skills/limma-array/references/qc-rules.md": "9dd61e10f9a7c56c17b48811ee4d0ba2185d98731f5b2d26e94606c7d893f14c",
+    "skills/limma-array/references/reporting-templates.md": "71b5c4c1741aa2e95ef6a1fde349e3dd1a33c922aa99e8b2456eb18efecac9fa",
+    "skills/limma-array/references/troubleshooting.md": "62fdae6f7dee911ea442d8e812a8d8b634d0254918227e0ac522d2f1ce39b92a",
+    "skills/limma-array/tests/guide_17_4.R": "22b088b74265f7b59ee6bbd519ba26cfe547bc53dd02c97d20a80611560970bd",
+    "skills/limma-array/tests/run_smoke_test.R": "8d265d961dabc8c2087a8c92ecc6de4b98ed69dda5ededbde3672eee3fdaeb5e",
+    "acceptance/exemplars/limma-array/PACK.md": "1b40d532f9d7404f396c0cc097f513226cdcc9fd74925be6053a044842883d96"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "edgeR": "4.10.5",
+    "limma": "3.68.5"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

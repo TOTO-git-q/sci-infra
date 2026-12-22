@@ -1,0 +1,13 @@
+This is the vaccine library. Four kinds of items matter here:
+- Targets: "found" atoms about a target, with subject = the target, and hooks for the target (type
+  target, role subject), its class (type category) and the species (type organism) when stated.
+- Formulations: "did" atoms with subject = the target antigen, relation = "formulated with", object =
+  the carrier or platform, value = dose and schedule as written; hooks for the target (type target),
+  the platform (type platform) and the adjuvant (type adjuvant) when stated.
+- Effects of adjuvants or other interventions: "found" atoms with subject = the antigen or vaccine,
+  relation = the effect, object = the readout that was measured, evidence.direction set; hooks for the
+  antigen (type target), the adjuvant or intervention (type adjuvant) and the animal species, strain and
+  sex (type organism, role context) when stated.
+- Computational methods: "did" atoms with subject = the method or platform name, relation = "used for",
+  object = the task, and context.validation_level when the text says how it was validated; hooks for
+  the method (type method) and the task category (type category).

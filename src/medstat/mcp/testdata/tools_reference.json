@@ -1,0 +1,327 @@
+{
+ "tools": [
+  {
+   "name": "medstat_list_modules",
+   "description": "List every medstat statistics module (name, one-line summary, entry script).\n\n    Start here when you do not yet know which module covers a question. The\n    routing knowledge itself lives in the medstat://router resource; this tool\n    only enumerates what is installed.\n    ",
+   "inputSchema": {
+    "properties": {},
+    "title": "medstat_list_modulesArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_list_modulesOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_describe",
+   "description": "Full documentation for one module: its SKILL.md, its `--help` (the\n    authoritative flag contract for medstat_run), and its references/ files.\n\n    Read this before calling medstat_run with flags you have not used before --\n    medstat_run rejects any flag that does not appear in this `--help` text.\n    ",
+   "inputSchema": {
+    "properties": {
+     "module": {
+      "title": "Module",
+      "type": "string"
+     }
+    },
+    "required": [
+     "module"
+    ],
+    "title": "medstat_describeArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_describeOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_run",
+   "description": "Run one medstat module and return a compact JSON manifest of what it produced.\n\n    args: {flag-name-without-dashes: value}. A bool True becomes a bare flag,\n    False is omitted, a list is joined with commas, numbers/strings pass\n    through. Flags are validated against the module's own `--help`; unknown\n    flags are refused with the closest matches. Path values must resolve under\n    the allowed roots. If `outdir` is not given, a fresh UUID directory is\n    allocated under D:\\research\\medstat-runs. If `outdir` is given,\n    it is treated as a parent: the actual UUID leaf is returned in `outdir`\n    and the requested parent is returned in `requested_outdir`.\n\n    engine: \"container\" (default; the medstat-r Docker image via the suite's\n    router, the reference environment) or \"native\" (the local Windows R).\n\n    Runs synchronously, hard-killed at 25 minutes. The manifest carries\n    exit_code, duration_s, outdir, artifacts grouped as tables/figures/draft/\n    qc/provenance/other, the triggered QC rules, `engine_warnings` (MS_* codes\n    and convergence/NaN warnings that exist only on the console -- ALWAYS read\n    these), `effect_table` (the shared-schema estimate rows, the primary\n    payload), `degenerate_estimates` (zero-width CIs or estimates outside their\n    own CI -- if this is non-empty the numbers are not fit to report), an\n    optional results-JSON summary, and stderr/stdout tails. Read individual\n    files afterwards with medstat_read.\n\n    study_contract: optional StudyContract v1 object. Omitting it preserves\n    legacy execution and yields publication status `needs_input`; supplying an\n    invalid contract is refused before R starts.\n    ",
+   "inputSchema": {
+    "properties": {
+     "module": {
+      "title": "Module",
+      "type": "string"
+     },
+     "args": {
+      "additionalProperties": true,
+      "title": "Args",
+      "type": "object"
+     },
+     "engine": {
+      "default": "native",
+      "title": "Engine",
+      "type": "string"
+     },
+     "study_contract": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Study Contract"
+     }
+    },
+    "required": [
+     "module",
+     "args"
+    ],
+    "title": "medstat_runArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_runOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_validate_publication",
+   "description": "Run publication validation for an existing medstat run.\n\n    Provide exactly one of run_id or outdir. A run_id is resolved through the\n    persistent UUID registry. An output directory without a prior publication\n    manifest is still reviewable, but its module may be reported as `unknown`.\n    The tool updates the five standard publication/provenance artifacts and\n    returns the same compact JSON manifest envelope as medstat_run.\n    ",
+   "inputSchema": {
+    "properties": {
+     "run_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Run Id"
+     },
+     "outdir": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Outdir"
+     },
+     "reviewer_decisions": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Reviewer Decisions"
+     }
+    },
+    "title": "medstat_validate_publicationArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_validate_publicationOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_run_scheme",
+   "description": "Run a frozen analysis scheme (analysis_scheme.v1) and return its scheme manifest.\n\n    The scheme declares a StudyContract v1, one dataset (path + sha256), and an\n    ordered list of module steps {step_id, module, args, required, purpose}.\n    Before anything runs, frozen_hash (SHA-256 of the canonical JSON of the\n    scheme without frozen_hash) and the data file's sha256 are verified; a\n    mismatch is a typed refusal (MS_SCHEME_HASH_MISMATCH / MS_SCHEME_DATA_MISMATCH).\n    Every step then goes through the same validation, guards, manifest and\n    publication review as medstat_run. Steps run sequentially; a failed required\n    step skips the rest. Aggregate status: completed, completed_with_failures\n    (only non-required steps failed), failed (a required step failed) or\n    non_estimable (passed through from a required step). The manifest is written\n    to <runs root>/schemes/<first 16 execution-identity hash characters>/scheme_manifest.json.\n    The complete frozen_hash remains in the identity/manifest and collisions refuse. A repeat call with\n    the same frozen_hash returns that manifest unchanged unless force=true.\n    No network access; no reviewer is invoked.\n    ",
+   "inputSchema": {
+    "properties": {
+     "scheme": {
+      "additionalProperties": true,
+      "title": "Scheme",
+      "type": "object"
+     },
+     "engine": {
+      "default": "native",
+      "title": "Engine",
+      "type": "string"
+     },
+     "force": {
+      "default": false,
+      "title": "Force",
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "scheme"
+    ],
+    "title": "medstat_run_schemeArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_run_schemeOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_review",
+   "description": "Advisory LLM review of a finished run or scheme: result logic and wording only.\n\n    Provide exactly one of run_id or scheme_id (a frozen_hash or a scheme_id).\n    The reviewer sees aggregates only (effect rows, QC and publication\n    findings, model diagnostics, the StudyContract and the drafted text; counts\n    1..9 are shown as \"<10\"; row-level keys are refused). It checks claim\n    strength against design and estimand, causal wording, that the text's\n    numbers equal the effect table, interval/P/direction consistency,\n    diagnostics adequacy and required limitations. It never edits estimates,\n    reviewer decisions or human statuses and is never called by medstat_run or\n    medstat_run_scheme.\n\n    backend: a name from the JSON file in MEDSTAT_REVIEW_BACKENDS (codex_exec,\n    command or none). With no backend configured, or dry_run=true, only the\n    packet and prompt are written. The answer must validate against\n    llm_review.v1; anything else is recorded as a failed review, never repaired.\n    Files: <outdir or scheme dir>/review/{review_packet.json, review_prompt.md,\n    llm_review.json, llm_review_receipt.json}; the manifest gains an\n    `llm_review` reference (reviewer_type automated_llm) unless dry_run.\n    ",
+   "inputSchema": {
+    "properties": {
+     "run_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Run Id"
+     },
+     "scheme_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Scheme Id"
+     },
+     "backend": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "title": "Backend"
+     },
+     "dry_run": {
+      "default": false,
+      "title": "Dry Run",
+      "type": "boolean"
+     }
+    },
+    "title": "medstat_reviewArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_reviewOutput",
+    "type": "object"
+   }
+  },
+  {
+   "name": "medstat_read",
+   "description": "Read one artifact produced by medstat_run.\n\n    Text artifacts (.md .csv .txt .json .yml .yaml .tsv) come back verbatim,\n    capped at 60,000 characters. Oversized JSON returns a small valid JSON\n    shape summary instead of a syntactically invalid raw slice. Figures and\n    other binaries return only their path and size -- image bytes are never\n    returned. The path must resolve under the allowed roots.\n    ",
+   "inputSchema": {
+    "properties": {
+     "path": {
+      "title": "Path",
+      "type": "string"
+     }
+    },
+    "required": [
+     "path"
+    ],
+    "title": "medstat_readArguments",
+    "type": "object"
+   },
+   "outputSchema": {
+    "properties": {
+     "result": {
+      "title": "Result",
+      "type": "string"
+     }
+    },
+    "required": [
+     "result"
+    ],
+    "title": "medstat_readOutput",
+    "type": "object"
+   }
+  }
+ ],
+ "resources": [
+  {
+   "name": "medstat router",
+   "uri": "medstat://router",
+   "description": "The medstat routing map: which of the 27 modules answers which kind of statistics question.",
+   "mimeType": "text/markdown"
+  }
+ ],
+ "resourceTemplates": [
+  {
+   "name": "medstat module SKILL.md",
+   "uriTemplate": "medstat://skill/{module}",
+   "description": "Full SKILL.md for one medstat module.",
+   "mimeType": "text/markdown"
+  },
+  {
+   "name": "medstat module --help",
+   "uriTemplate": "medstat://help/{module}",
+   "description": "Raw --help text for one medstat module: the authoritative flag contract for medstat_run.",
+   "mimeType": "text/plain"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "module": "scdblfinder-doublets",
+  "module_version": "0.1.0",
+  "package_versions": {
+    "scDblFinder": "1.26.9",
+    "BiocParallel": "1.46.0"
+  },
+  "calls": [
+    {
+      "fn": "scDblFinder::scDblFinder",
+      "args": {
+        "sce": {"value": "SingleCellExperiment built from the validated raw counts", "source": "user_required", "pack": "D", "function_default": ""},
+        "clusters": {"value": null, "source": "engine fast clustering; per-library run", "pack": "D", "function_default": "NULL"},
+        "samples": {"value": null, "source": "one library per run", "pack": "D", "function_default": "NULL"},
+        "dbr": {"value": "--dbr as a number, or NULL when --dbr is auto", "source": "user_required", "pack": "D", "function_default": "NULL"},
+        "nfeatures": {"value": "--nfeatures", "source": "flag default equals engine default", "pack": "D", "function_default": "1352"},
+        "dims": {"value": "--dims", "source": "flag default equals engine default", "pack": "D", "function_default": "20"},
+        "includePCs": {"value": "--include-pcs", "source": "flag default equals engine default", "pack": "D", "function_default": "19"},
+        "score": {"value": "--score", "source": "flag default equals engine default", "pack": "D", "function_default": "c(\"xgb\",\"weighted\",\"ratio\")"},
+        "returnType": {"value": "sce", "source": "module contract: annotated object is the handoff", "pack": "D", "function_default": "c(\"sce\",\"table\",\"full\",\"counts\",\"scores\")"},
+        "verbose": {"value": false, "source": "engine messages are captured by the module log", "pack": "D", "function_default": "TRUE"},
+        "BPPARAM": {"value": "BiocParallel::SerialParam(RNGseed=--seed, progressbar=FALSE, stop.on.error=TRUE)", "source": "determinism", "pack": "D", "function_default": "SerialParam(progressbar=verbose)"}
+      }
+    },
+    {
+      "fn": "BiocParallel::SerialParam",
+      "args": {
+        "RNGseed": {"value": "--seed", "source": "determinism", "pack": "D", "function_default": "NULL"},
+        "progressbar": {"value": false, "source": "determinism", "pack": "D", "function_default": "FALSE"},
+        "stop.on.error": {"value": true, "source": "fail fast", "pack": "D", "function_default": "TRUE"}
+      }
+    }
+  ],
+  "accessors": [],
+  "flag_defaults": {
+    "--nfeatures": 1352,
+    "--dims": 20,
+    "--include-pcs": 19,
+    "--score": "xgb",
+    "--journal": "nature"
+  },
+  "captured_signatures": {
+    "status": "source_formals_not_native_capture",
+    "source": {
+      "package": "scDblFinder",
+      "version": "1.26.9",
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/scDblFinder_1.26.9.tar.gz",
+      "sha256": "8d09ea9982f0785d7e05989e3767f6daf56b32df2c4ba1a02a6e2e23740385f0",
+      "bytes": 2285770
+    },
+    "functions": {
+      "scDblFinder::scDblFinder": {
+        "sce": "", "clusters": "NULL", "samples": "NULL", "clustCor": "NULL", "artificialDoublets": "NULL",
+        "knownDoublets": "NULL", "knownUse": "c(\"discard\",\"positive\")", "dbr": "NULL", "dbr.sd": "NULL",
+        "dbr.per1k": "0.008", "nfeatures": "1352", "dims": "20", "k": "NULL", "removeUnidentifiable": "TRUE",
+        "includePCs": "19", "propRandom": "0", "propMarkers": "0", "aggregateFeatures": "FALSE",
+        "returnType": "c(\"sce\",\"table\",\"full\",\"counts\",\"scores\")", "score": "c(\"xgb\",\"weighted\",\"ratio\")",
+        "processing": "\"default\"", "metric": "\"logloss\"", "nrounds": "0.25", "max_depth": "4", "iter": "3",
+        "trainingFeatures": "NULL", "unident.th": "NULL",
+        "multiSampleMode": "c(\"split\",\"singleModel\",\"singleModelSplitThres\",\"asOne\")", "threshold": "TRUE",
+        "verbose": "TRUE", "BPPARAM": "SerialParam(progressbar=verbose)", "...": ""
+      }
+    }
+  },
+  "status": "candidate_scDblFinder_source_formals_not_native_capture"
+}

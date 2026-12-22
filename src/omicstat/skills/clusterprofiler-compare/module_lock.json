@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "clusterprofiler-compare",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/clusterprofiler-compare/scripts/clusterprofiler_compare_core.R": "0624949a53088e1ffef5b69d410798b13e2d12d77d521b461a8fa8fdd900fa88",
+    "skills/clusterprofiler-compare/scripts/clusterprofiler_compare_qc.R": "347554c4e5da06440cbba7bc193f5ab250dccc1b6ed0ac97e3a591d10d5f882b",
+    "skills/clusterprofiler-compare/scripts/clusterprofiler_compare_report.R": "bf7fdadac72c1434bb90c894ec20f995d6edb7f0a22ba2dda54aac282dbe0321",
+    "skills/clusterprofiler-compare/scripts/run_clusterprofiler_compare.R": "57134248976ebc6d07c76c11dacbef575ea12fe338cdbb49d252c0c9d5164446",
+    "skills/clusterprofiler-compare/scripts/calls_registry.json": "c83d16c73808ad0200b8955ad1f5ab54e286922642aefe7e56d47b1f1fdae5aa",
+    "skills/clusterprofiler-compare/tests/golden_manifest.csv": "bef2490550ef49ce9332e48708dde3c96b7d49e9f31d17100448805ab29e6b74"
+  },
+  "doc_hashes": {
+    "skills/clusterprofiler-compare/SKILL.md": "0aefe3ca631f302d78e1f572e9046296e0f1e534ff16dcd380c8758542daca15",
+    "skills/clusterprofiler-compare/references/method-basis.md": "fdbb498040fda921ee1c7c2b1b6c8707b4c45bdff93508a2cb51ecdfb6acb63c",
+    "skills/clusterprofiler-compare/references/options.md": "105033ce004f762fd34335d2738148906d6e5f17525354dde6f84d2eae65b1c8",
+    "skills/clusterprofiler-compare/references/parameters.md": "ec9e8757054dae55d6af7f80b802a3437fde4198c1749793eba9f3128f466c30",
+    "skills/clusterprofiler-compare/references/qc-rules.md": "c765b61576834ba2225585786abc05b0e67fb08ce333aeaee3d8fa63ee888426",
+    "skills/clusterprofiler-compare/references/reporting-templates.md": "ff71142fd50d3659229d213e76d80b1d87565e3d967379c1b7c1cc445baeeee2",
+    "skills/clusterprofiler-compare/references/troubleshooting.md": "049601f888b4b91a493c7da823d6c350cfebaecdd0a01cffcbbc9e2e943eda4c",
+    "skills/clusterprofiler-compare/tests/fixtures/make_gcsample.R": "eb0c37fe021fe598841189cc5891968b2abad90a4f6988259c23675f8100d6d2",
+    "skills/clusterprofiler-compare/tests/run_smoke_test.R": "0c9611c7547e26183099b7303a9d681cfc8413cddf45c1b4c0dfb51b9694c24c",
+    "acceptance/exemplars/clusterprofiler-compare/PACK.md": "8b19d4efee09f8aec232fb91d86d7118515e775b88541a4906d3aaa34b1e17f8"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "clusterProfiler": "4.20.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ssh": {
+    "host": "user@research.invalid",
+    "remote_root": "/srv/workbench",
+    "remote_python": "python3",
+    "medstat_image": "medstat-r:20261017-m09",
+    "medstat_dir": "/srv/medstat"
+  },
+  "datasets": {
+    "example": {
+      "type": "parquet_lake_and_duckdb",
+      "lake_dir": "/srv/example",
+      "db": "/srv/example.duckdb"
+    }
+  }
+}

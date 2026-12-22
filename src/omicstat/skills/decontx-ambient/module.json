@@ -1,0 +1,104 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "decontx-ambient",
+  "lane": "R",
+  "domain": "sc-qc",
+  "entry": "scripts/run_decontx_ambient.R",
+  "version": "0.1.0",
+  "qc_prefix": "DCX",
+  "primary_package": "celda",
+  "engine_packages": [
+    "celda",
+    "SingleCellExperiment"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "SingleCellExperiment",
+      "ambient_corrected_counts"
+    ]
+  },
+  "figure_builders": [
+    "os_ambient_candidate_figures"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 91,
+    "question": "Estimate per-cell ambient RNA contamination and corrected counts for one droplet library with decontX from raw UMI counts bound by provenance"
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "reporting_guidelines": [
+      "Report celda decontX version, cluster source, convergence settings and seed"
+    ],
+    "effect_table_policy": {},
+    "artifact_aliases": {
+      "tables/contamination.csv": "primary_table"
+    },
+    "artifact_expectations": [
+      "per-cell contamination table",
+      "contamination plot"
+    ],
+    "required_diagnostics": [
+      "Review single-cluster fits and zero corrected totals (DCX-02, DCX-03)",
+      "Check preservation of floating-point corrected counts (DCX-04)"
+    ],
+    "narrative_points": [
+      "Summarize estimated contamination by cluster",
+      "Describe retained raw counts and unrounded corrected values"
+    ],
+    "causal_language": {
+      "forbidden": [
+        "complete removal of ambient RNA"
+      ],
+      "restricted_to": [
+        "model-estimated contamination per cell in one library"
+      ]
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "owner_accepted_2026_12_20"
+  ],
+  "reference": {
+    "enabled": true,
+    "added_at": "2026-12-07",
+    "order": 58,
+    "discovery_profile": {
+      "module": "decontx-ambient",
+      "epmc_query": "METHODS:\"decontX\" OR METHODS:\"celda\"",
+      "meta": false,
+      "signal_regex": "(?:decontX|celda)",
+      "profile_status": "weak",
+      "validation_rounds": 0,
+      "note": "Owner accepted execution on 2026-12-20. Search terms have no screened corpus or curated evidence yet; no scientific default is inferred."
+    }
+  },
+  "inputs": [
+    {"flag": "--input", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "Raw UMI count matrix of called cells from one library", "type_label": "path", "role": "input"},
+    {"flag": "--format", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "rds matrix, sparse matrix or SingleCellExperiment; csv feature-by-cell matrix", "type_label": "rds|csv", "role": "scientific"},
+    {"flag": "--input-provenance", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "Provenance JSON with source, version, licence, SHA256 and permitted use of the payload", "type_label": "path", "role": "input"},
+    {"flag": "--refdata-id", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "Identity the provenance JSON must carry", "type_label": "string", "role": "scientific"},
+    {"flag": "--clusters", "default": "none", "required": false, "source": "celda 1.28.0 formals (z)", "description": "Optional csv with barcode and cluster columns", "type_label": "path", "role": "scientific"},
+    {"flag": "--max-iter", "default": 500, "required": false, "source": "celda 1.28.0 formals", "description": "Maximum EM iterations", "type_label": "int in [1, 100000]", "role": "scientific"},
+    {"flag": "--convergence", "default": 0.001, "required": false, "source": "celda 1.28.0 formals", "description": "EM convergence threshold", "type_label": "num in [0.000000001, 1]", "role": "scientific"},
+    {"flag": "--delta-native", "default": 10, "required": false, "source": "celda 1.28.0 formals", "description": "Dirichlet prior for native counts", "type_label": "num in [0.000001, 1000000]", "role": "scientific"},
+    {"flag": "--delta-contamination", "default": 10, "required": false, "source": "celda 1.28.0 formals", "description": "Dirichlet prior for contamination counts", "type_label": "num in [0.000001, 1000000]", "role": "scientific"},
+    {"flag": "--estimate-delta", "default": "true", "required": false, "source": "celda 1.28.0 formals", "description": "Estimate the priors during fitting", "type_label": "true|false", "role": "scientific"},
+    {"flag": "--var-genes", "default": 5000, "required": false, "source": "celda 1.28.0 formals", "description": "Variable genes used when decontX estimates clusters", "type_label": "int in [10, 100000]", "role": "scientific"},
+    {"flag": "--dbscan-eps", "default": 1, "required": false, "source": "celda 1.28.0 formals", "description": "dbscan resolution when decontX estimates clusters", "type_label": "num in [0.01, 100]", "role": "scientific"},
+    {"flag": "--journal", "default": "nature", "required": false, "source": "Figure preset", "description": "Figure preset", "type_label": "nature|cell|science|generic", "role": "presentation"},
+    {"flag": "--study-contract", "default": "none", "required": false, "source": "Explicit ambient-correction contract", "description": "Validated study contract", "type_label": "path", "role": "input"},
+    {"flag": "--development-mode", "default": false, "required": false, "source": "Explicit ambient-correction contract", "description": "Explicit candidate run", "conditional_required": true, "type_label": "switch", "role": "execution", "required_when": ["Optional and without effect: the module runs without it; older calls that still pass it work unchanged."]},
+    {"flag": "--seed", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "Reproducible seed", "type_label": "int in [0, 2147483646]", "role": "execution"},
+    {"flag": "--outdir", "default": "required", "required": true, "source": "Explicit ambient-correction contract", "description": "Empty output directory", "type_label": "path", "role": "execution"},
+    {"flag": "--spec", "default": null, "required": false, "source": "Explicit ambient-correction contract", "description": "Resolved replay spec"}
+  ],
+  "limits": {
+    "max_features": 60000,
+    "max_cells": 200000,
+    "timeout_seconds": 1800
+  }
+}

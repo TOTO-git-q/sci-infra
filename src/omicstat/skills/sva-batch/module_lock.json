@@ -1,0 +1,45 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "sva-batch",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/sva-batch/scripts/run_sva_batch.R": "4ac4a6d61b1bd633dbe72a56b133884cd5753d1350b09634d40f35b939f2d989",
+    "skills/sva-batch/scripts/sva_batch_core.R": "9ba8bf9111e7a060faa0fb054abdf2ebe46b24b20c5c7e25b0b1f5b1a81f9e0e",
+    "skills/sva-batch/scripts/sva_batch_qc.R": "aed7609029f42fe7d3bedfc8b4f78e1a8da7cfb265c1a8df0be8da829d4d7e83",
+    "skills/sva-batch/scripts/sva_batch_report.R": "440beb628e8a22f5def95bb1387f57dab901cab28a0a79b73d65c0dac73913e9",
+    "skills/sva-batch/scripts/calls_registry.json": "e7647f9fe7c572b6c4ad55a1c4bfc509a485b85477d8d7b4791722135e259784",
+    "skills/sva-batch/tests/golden_manifest.csv": "af8629eb6b739860f508014fafa8c8475156fff1263dd852d9c920a36da1eca1"
+  },
+  "doc_hashes": {
+    "skills/sva-batch/SKILL.md": "adb0f011cc7e8c71ce9193816bb57eaec72b7c3f5791c66d5eafc505e207c487",
+    "skills/sva-batch/references/method-basis.md": "5320e2343f620f7bbd07607e49bc0c64c884c9ab1fa0ab58d87173fc3a43a2a4",
+    "skills/sva-batch/references/options.md": "7bf41c2cc79abcabb36ac58e06cafc3e68f08e938b886edba69ad6b7e07891e5",
+    "skills/sva-batch/references/parameters.md": "f69be1b479b1550dbf78a4dad1faa9f9c2419d6e3a34bd2c9b2ad2196c5df71b",
+    "skills/sva-batch/references/qc-rules.md": "13b90ea79334939bfc29c4b79a7f1244d7c3fed71627d6a014a6d52598655409",
+    "skills/sva-batch/references/reporting-templates.md": "241a0d711b110125fe5cc4d6077930a9aa5ad6dd609b578b40793d2f479d3fb6",
+    "skills/sva-batch/references/troubleshooting.md": "9635dff8d35b59f3f64dbfc5b9b0e786ce7e5c5caf6c5e4cf8e1443bc49dedee",
+    "skills/sva-batch/tests/fixtures/make_bladderbatch.R": "1e64424ba2fe15d35fecdf2f67eb93df3df130a4e3141542846f583ec5e4ad26",
+    "skills/sva-batch/tests/fixtures/make_combat_seq_sim.R": "69d639017c5a2d98bff270952dad198d07bcd231e1dbf46b551d85645abaf9b4",
+    "skills/sva-batch/tests/fixtures/make_zfgenes.R": "c7b0a170e64fb3189b1ac4894cac2676cb77bc6cfd75bbc0dd502dcd74554019",
+    "skills/sva-batch/tests/run_smoke_test.R": "68ea28e6a6425bbd16e273928faabc5aa4c256c48290878110f1dc4e2691d7b1",
+    "acceptance/exemplars/sva-batch/PACK.md": "b978577cc56f3936e95eacb3b0e5b73c3ad796f45688c38a97b7cadaf7b4f772"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "sva": "3.60.0",
+    "limma": "3.68.5"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

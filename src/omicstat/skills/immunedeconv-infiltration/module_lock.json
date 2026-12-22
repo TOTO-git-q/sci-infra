@@ -1,0 +1,40 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "immunedeconv-infiltration",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/immunedeconv-infiltration/scripts/immunedeconv_infiltration_core.R": "5f11182c97b2adc7388899a90288a0f982a3c051ba0387c2f93af490a537220b",
+    "skills/immunedeconv-infiltration/scripts/run_immunedeconv_infiltration.R": "4a0b8ada19a5309db505847d79e1e6be386358c3e9c0cce3c1e513ccce907af0",
+    "skills/immunedeconv-infiltration/scripts/calls_registry.json": "385f9ad144fc7304301d70bf7418045b9821d78359be0e8f7b1b756382714d86",
+    "skills/immunedeconv-infiltration/tests/golden_manifest.csv": "88be12994cac8133c57b91123dc532565cc073e79fdca52b52514da52c994471"
+  },
+  "doc_hashes": {
+    "skills/immunedeconv-infiltration/SKILL.md": "2c6fc6c07833bb75fd956e909fe2dd4cb4e1eb50aca6972d9fc7536292d4ceeb",
+    "skills/immunedeconv-infiltration/references/options.md": "5cda001a691136e615835663dd4cb988833a1d6ae1cd487e7df2426f2907c71d",
+    "skills/immunedeconv-infiltration/references/reporting-templates.md": "b2f21965323bb98bc67d21c7a1fb21e3e334bbabc4494d4047b7348f2edc6865",
+    "skills/immunedeconv-infiltration/tests/run_smoke_test.R": "5ff74ad66898dc28693e4ee31f94274670d8f89487f05996cb9b4e26bbdd47b2",
+    "acceptance/exemplars/immunedeconv-infiltration/PACK.md": "66f1d361650281515c52fe2139e22bd40a4d53c301597675398ea68914444cb0"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "immunedeconv": "2.1.4",
+    "quantiseqr": "1.20.0",
+    "EPIC": "1.1.7",
+    "MCPcounter": "1.2.0",
+    "xCell": "1.1.0",
+    "ConsensusTME": "0.0.1.9000"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

@@ -1,0 +1,28 @@
+# CS-01..CS-17: trigger, severity, action, source
+
+Every rule is evaluated on every run and written to `qc/<prefix>_qc.{csv,md}` with its status
+(`pass`, `warn`, `fail`, `info`), its severity and its source. A rule that needs a route that was
+not run (for example CS-01 in `--mode structure`) reports a pass with the words "not assessed".
+Only CS-03 can stop a run, and only when `--efa` was requested; `--force` overrides it. The
+argument layer refuses unusable inputs (fewer than three items, a constant item, a non-numeric
+item, an unknown column) with typed errors before any rule runs.
+
+| Rule | Trigger | Severity | Required action | Source |
+|---|---|---|---|---|
+| CS-01 | Any item with a corrected item-total correlation below 0.30 (reliability route) | warning | Inspect the wording or keying of the named items. The module never drops an item; the alpha-if-item-deleted column shows what dropping would do, and the Results state which deletions would raise alpha | WP-N11 spec; Nunnally and Bernstein, Psychometric Theory 3e (1994) |
+| CS-02 | Raw or standardised alpha above 0.95 | warning | Consider whether items repeat each other; a longer scale is not a better scale. Nothing is dropped | WP-N11 spec; Streiner 2003 J Pers Assess 80:99 |
+| CS-03 | Overall KMO below 0.50 (structure route). With `--efa` and no `--force`: blocking (`MS_QC_BLOCKED`, only the QC record is written). With `--efa --force`: warning, run forced. Without `--efa`: warning, results are descriptive only | blocking with `--efa` | Drop the items with the lowest per-item MSA (factorability table) or force and report the KMO next to the factors | WP-N11 spec; Kaiser 1974 Psychometrika 39:31; Kaiser and Rice 1974 |
+| CS-04 | Listwise deletion removes more than 10% of the rows. Under `--missing pairwise` the rule reports the range of pairwise N and passes | warning | Run `--missing pairwise` as a sensitivity analysis or build imputations with the `missing-data` module first | WP-N11 spec; Little and Rubin 2019 |
+| CS-05 | An item with a negative corrected item-total correlation that was not named in `--reverse-items` | warning | If the item is keyed in the opposite direction, re-run with `--reverse-items`. The module never reverses automatically | Streiner 2003; psych::alpha documentation; WP-N11 spec |
+| CS-06 | Bartlett's test of sphericity does not reject an identity matrix at `--alpha` | warning | The correlations are indistinguishable from zero as a set; no components or factors are warranted | Bartlett 1954 J R Stat Soc B 16:296; Tabachnick and Fidell 2019 |
+| CS-07 | Smallest eigenvalue of the correlation matrix below 1e-8: `psych::cor.smooth` was applied before the component, factor and partial-correlation steps | warning | Common with pairwise deletion or near-collinear items; compare with `--missing listwise` | Wothke 1993; psych::cor.smooth documentation |
+| CS-08 | Any item with five or fewer distinct values under Pearson correlations | warning | Report the result as Pearson-based; consider `--method spearman` for the structure route, and ordinal (polychoric-based) alpha and omega outside this module | Flora and Curran 2004 Psychol Methods 9:466; Zumbo et al. 2007 |
+| CS-09 | Effective sample size below 100 or below 5 per item | warning | Treat structure results as exploratory and report the sample size next to every coefficient | MacCallum et al. 1999 Psychol Methods 4:84; Comrey and Lee 1992 |
+| CS-10 | The reported EFA solution or the one-factor comparison model has a communality at or above 0.995 or a uniqueness below 0.005, or psych reports a Heywood case. A boundary solution in the over-factored comparison model is reported in the message without triggering | warning | Check for near-duplicate items or too many factors; try `--fa-method minres` or fewer factors | Bollen 1989; psych::fa |
+| CS-11 | A survey design was declared | warning | Report design-based point estimates; treat the Fisher and Feldt intervals (Kish effective sample size, no stratification or clustering) as indicative only. The row bootstrap is not run | WP-N11 spec; Lumley 2010 |
+| CS-12 | Parallel analysis retains two or more components while a single alpha is reported | warning | Run the reliability route separately on the items of each domain (see the component loadings), or report hierarchical omega with its group factors | Cortina 1993 J Appl Psychol 78:98; Sijtsma 2009 Psychometrika 74:107; McDonald 1999 |
+| CS-13 | One or more item pairs with abs(r) of at least 0.95 | warning | Drop or combine one item of each named pair; near-duplicates inflate alpha and destabilise the partial-correlation network | Tabachnick and Fidell 2019 ch. 4 |
+| CS-14 | `psych::alpha` and the covariance-formula engine differ by more than 1e-6 in alpha, item-total r or alpha-if-deleted. Under a design the rule says that no second engine exists | warning | Inspect the data for pairwise-deletion artefacts | suite two-engine convention |
+| CS-15 | An item without a label | warning | Pass `--labels 'column=Label;...'`; a tidied column name was used meanwhile | suite convention |
+| CS-16 | At least one item was reverse-scored (info). The message gives (max + min) per item and whether the range was declared or observed | info | Pass `--scale-range lo,hi` when the instrument range is known and the full range was not observed | WP-N11 spec |
+| CS-17 | A requested estimate could not be produced (omega, split-half, parallel analysis, a comparison model, the bootstrap under a design, an EFA fitted with fewer factors than requested) | warning | The drafted text says what is missing; nothing is imputed in its place | suite convention |

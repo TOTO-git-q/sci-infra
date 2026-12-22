@@ -1,0 +1,44 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "gsva-score",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/gsva-score/scripts/gsva_score_core.R": "e64e63cbe03992332d36ebd265199d783e56f0b2a4ab6a90e9c0db82fd8a103b",
+    "skills/gsva-score/scripts/gsva_score_qc.R": "1e919063a38f7e0139cc06cfaff663397d866c67f4577f737793672db8764456",
+    "skills/gsva-score/scripts/gsva_score_report.R": "08e66263242a5825af7447813924cd48addc2a37f1658c76bf116fce228abff1",
+    "skills/gsva-score/scripts/run_gsva_score.R": "a99630a48bc31921c8bf4889ee0d9f3ea59fbe82ee45c87e4684e6d35156a2cb",
+    "skills/gsva-score/scripts/calls_registry.json": "223273f40f23426501f78c61b1f4e1de17f58f00a7bfeab3a1eec9a9086a3a10",
+    "skills/gsva-score/tests/golden_manifest.csv": "dfa393fca3d86bdff7fb4f49f7776125211a9c467412ceb7d8e6c17e1649ec31"
+  },
+  "doc_hashes": {
+    "skills/gsva-score/SKILL.md": "feae69689dc0926b1b3a9b6930bf87ba431af7f470d9bfc652712e3e711032ef",
+    "skills/gsva-score/references/method-basis.md": "9cb44cd1cc4d2ced1345d7eff1c22adaaf3f65c30e4329a3680c796ceabab5d1",
+    "skills/gsva-score/references/options.md": "4d492cddbd09fb1373a734b6f03842321788f83fb8425d233a70d8681273c206",
+    "skills/gsva-score/references/parameters.md": "3e6a1a93bb3aa5b3365e34c97e83d45f345e4c6441240eb763765261af0a12a2",
+    "skills/gsva-score/references/qc-rules.md": "5e7f09929c0712536e2a672adf9b547329e0d3cffde627be6ba1a72c00f4f6fa",
+    "skills/gsva-score/references/reporting-templates.md": "151949906fbf75e0cdfb561ba764d6de2864cd860ca314f422123096e0bb21de",
+    "skills/gsva-score/references/troubleshooting.md": "0f64d50efa1a883dc60051145d2f57ba788d2eb667424f809f80d2c2af334dad",
+    "skills/gsva-score/tests/fixtures/make_gbm.R": "b36c4419e809fba0c7518845ec31dc9c7cd83fb6b97ae2558a956b50a8ce3fdb",
+    "skills/gsva-score/tests/fixtures/make_yoruba_counts.R": "07a33c435c548dfd0450211fc79af9e8669ba715894ba3113bc1fcc4560b13c5",
+    "skills/gsva-score/tests/run_smoke_test.R": "92e48cb8cd7361c9b453a528b34e32a079fc427ee3236e717d1f0077480eb2bb",
+    "acceptance/exemplars/gsva-score/PACK.md": "12e2c4242cb160adba3a1d00ed2cf553cc9a3b4d7c295731fac6c8e3d7dd6dd3"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "GSVA": "2.6.6",
+    "BiocParallel": "1.46.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

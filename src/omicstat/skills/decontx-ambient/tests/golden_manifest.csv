@@ -1,0 +1,4 @@
+# env: container|R 4.6.1|Bioc 3.23|x86_64-pc-linux-gnu
+path,sha256,tier,exempt_fields
+tables/cluster_summary.csv,cc8af50c1398c54c77e690da9d8cd99494666f1c132d8d88933349f2713977bd,container,
+tables/contamination.csv,f2d39badb75b3b2e0bd411cf8ec490e0e9e1860eebed4e460415357f2fad1dd3,container,

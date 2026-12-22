@@ -1,0 +1,9 @@
+# env: container|R 4.6.1|Bioc 3.23|x86_64-pc-linux-gnu
+path,sha256,tier,exempt_fields
+tables/feature_table.csv,2edaf1cc6b52dad334d13538dac23a81067a917c14c254343cb3aec2fd64ac59,container,
+tables/deseq2_results_full.csv,f1fb047e24e127f5fea0a7d420f3f11fd465fe13e5cc1c8ba569976a502d821e,container,
+results/deseq2_wald_results.json,b2d89ae402664eea9580ef3aaa317f1f17918618896a010d2b58f6cb38d8c499,container,
+objects/ranked_list.csv,439fd5fb2f2b117f9c9d8ee3046c2b74cd9cdc7251636a49c84401183e1d0cff,container,
+figures/volcano.figure_spec.json,31528fef3f92620bb03cd0c2ecba4d1dba688e209b12f1684ce9f2e8376775b1,container,
+figures/ma.figure_spec.json,f06e79a845c211cc483b3260606633dd331e99250bd50202d6e07e546b6dc91a,container,
+figures/top_heatmap.figure_spec.json,a33fb2f686a968149cfaf8567fb43778d920439b83b268fce6f2bc8ff3b716b4,container,

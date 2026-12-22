@@ -1,0 +1,181 @@
+{
+  "schema_version": "medstat.count-metadata-acceptance.v1",
+  "baseline_local_commit": "3043aa6e0804ca2930d74043c8d0d710e9c3a64a",
+  "r_runtime": "4.5.0 isolated cloud; not production 4.6",
+  "positive_pairs": 8,
+  "expected_refusal_pairs": 1,
+  "same_input_pairs": [
+    {
+      "case": "hce_counts",
+      "module": "hierarchical-endpoints",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 8,
+      "csv_byte_identical": 6,
+      "machine_numeric_leaves_compared": 25
+    },
+    {
+      "case": "hce_wins",
+      "module": "hierarchical-endpoints",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 11,
+      "csv_byte_identical": 8,
+      "machine_numeric_leaves_compared": 34
+    },
+    {
+      "case": "hce_door",
+      "module": "hierarchical-endpoints",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 6,
+      "csv_byte_identical": 3,
+      "machine_numeric_leaves_compared": 7
+    },
+    {
+      "case": "hce_days_free",
+      "module": "hierarchical-endpoints",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 6,
+      "csv_byte_identical": 5,
+      "machine_numeric_leaves_compared": 16
+    },
+    {
+      "case": "long_continuous",
+      "module": "longitudinal-change",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 8,
+      "csv_byte_identical": 6,
+      "machine_numeric_leaves_compared": 0
+    },
+    {
+      "case": "long_random_slope",
+      "module": "longitudinal-change",
+      "expected_returncode": 1,
+      "observed_returncodes": [
+        1,
+        1
+      ],
+      "csv_files_compared": 0,
+      "csv_byte_identical": 0,
+      "machine_numeric_leaves_compared": 0
+    },
+    {
+      "case": "long_default_seed103",
+      "module": "longitudinal-change",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 8,
+      "csv_byte_identical": 6,
+      "machine_numeric_leaves_compared": 0
+    },
+    {
+      "case": "long_missing_subject",
+      "module": "longitudinal-change",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 9,
+      "csv_byte_identical": 7,
+      "machine_numeric_leaves_compared": 0
+    },
+    {
+      "case": "long_random_slope_valid",
+      "module": "longitudinal-change",
+      "expected_returncode": 0,
+      "observed_returncodes": [
+        0,
+        0
+      ],
+      "csv_files_compared": 8,
+      "csv_byte_identical": 6,
+      "machine_numeric_leaves_compared": 0
+    }
+  ],
+  "csv_files_compared": 64,
+  "csv_byte_identical": 47,
+  "machine_numeric_leaves_compared": 82,
+  "full_smokes": {
+    "hierarchical-endpoints": {
+      "passed": 157,
+      "failed": 0,
+      "cwd_before_empty": true,
+      "cwd_after_empty": true,
+      "original_smoke_sha256": "64c724e9a32361aec3f582a14581e89370350ee6dea89c260c2fe7af3a03718a",
+      "test_modified": false
+    },
+    "longitudinal-change": {
+      "passed": 251,
+      "failed": 0,
+      "rerun_duplicated": false
+    }
+  },
+  "focused_final": {
+    "passed": 17,
+    "failed": 1,
+    "known_failure": "existing HCE outputs.json misclassifies formatted component_effects.csv as canonical effect_table",
+    "waived": false
+  },
+  "remote_publication": "not attempted; previous GitHub write cancellation remains in force",
+  "production_release": "Await remote upload, production-runtime certification and original broader release review",
+  "full_mcp_suite": {
+    "passed": 195,
+    "failed": 3,
+    "skipped": 12,
+    "subtests_passed": 257,
+    "failures": [
+      "expanded HCE reader component table is declared canonical",
+      "container-route scheme baseline/association run",
+      "container-route scheme association/FDR run"
+    ],
+    "environment_note": "12 skips are Windows or production R4.6; cloud runtime is isolated R4.5.0"
+  },
+  "native_scheme_rerun": {
+    "returncode": 0,
+    "seconds": 16.971980333328247,
+    "engine": "native",
+    "runtime": "isolated R4.5.0",
+    "scope": "same two scheme end-to-end tests, explicitly native R4.5; not container certification"
+  },
+  "m01_m07_representative_gate": {
+    "modules": 34,
+    "default_modules": 4,
+    "status": "pass",
+    "tests": 2,
+    "subtests": 38,
+    "note": "reuses earlier unaffected module outputs; freshly replaces repaired modules and longitudinal default seed103 outputs"
+  },
+  "hce_declaration_followup": {
+    "status": "fixed_locally",
+    "test_passed": 20,
+    "subtests_passed": 34,
+    "test_failed": 0,
+    "renderer_changed": false,
+    "scientific_output_changed": false,
+    "canonical_validator_changed": false,
+    "specific_glob": "*_component_effects.csv",
+    "specific_role": "formatted_effects"
+  }
+}

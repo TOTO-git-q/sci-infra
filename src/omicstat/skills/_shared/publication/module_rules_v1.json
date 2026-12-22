@@ -1,0 +1,2542 @@
+{
+  "schema": "omicstat.module_publication_rules",
+  "version": "1.0.0",
+  "rule_categories": [
+    "universal_hard",
+    "design_conditional",
+    "advisory",
+    "journal_specific"
+  ],
+  "severities": [
+    "hard_error",
+    "major",
+    "minor",
+    "info"
+  ],
+  "note": "One record per installed routed entry. Reporting obligations do not establish manuscript readiness; valid seals and publication validation remain required. Two self-tests are non-research utilities.",
+  "modules": [
+    {
+      "module": "omicstat-selftest",
+      "rule_id": "PUB-M-SELFTEST-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "none: an environment self-test is not reportable research output"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "the synthetic feature table is a wiring fixture and is never reported as a result"
+        ]
+      },
+      "artifact_aliases": {
+        "environment_report.md": "qc",
+        "results/*.json": "machine"
+      },
+      "artifact_expectations": [
+        "environment report (QC)",
+        "QC rule results",
+        "feature table",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "environment verdict from qc/qc_results.csv (rules ST-01..ST-08)",
+        "execution environment named by ST-07 (container, native or unmanaged)"
+      ],
+      "narrative_points": [
+        "state that the run is an environment self-test, not an analysis",
+        "never quote the synthetic fixture counts as findings"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "any biological interpretation of the synthetic fixture"
+        ],
+        "restricted_to": []
+      }
+    },
+    {
+      "module": "omicstat-selftest-py",
+      "rule_id": "PUB-M-SELFTESTPY-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "none: an environment self-test is not reportable research output"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "the synthetic feature table and AnnData object are wiring fixtures and are never reported as results"
+        ]
+      },
+      "artifact_aliases": {
+        "environment_report.md": "qc",
+        "results/*.json": "machine"
+      },
+      "artifact_expectations": [
+        "environment report (QC)",
+        "QC rule results",
+        "feature table",
+        "figure request and rendered figures",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "environment verdict from qc/qc_results.csv (rules PY-01..PY-10)",
+        "execution environment named by PY-06 (container, native or unmanaged)",
+        "render step status (provenance/figure_render.json)"
+      ],
+      "narrative_points": [
+        "state that the run is an environment self-test of the Python lane, not an analysis",
+        "never quote the synthetic fixture counts as findings"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "any biological interpretation of the synthetic fixtures"
+        ],
+        "restricted_to": []
+      }
+    },
+    {
+      "module": "deseq2-wald",
+      "rule_id": "PUB-M-DESEQ2WALD-001",
+      "category": "design_conditional",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "software, version, test and shrinkage method named in the Methods (PACK W)"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [
+          "log2fc",
+          "padj"
+        ],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "the feature table (tables/feature_table.csv) is the primary payload",
+          "the number tested after pre-filtering is the denominator, not the rows supplied"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/feature_table.csv": "primary_table",
+        "results/*.json": "machine"
+      },
+      "artifact_expectations": [
+        "feature table",
+        "volcano plot",
+        "MA plot",
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "QC rules DW-01..DW-12 from qc/qc_results.csv",
+        "replicates per compared group (DW-03/DW-04)",
+        "features with padj = NA and their filtered_reason (DW-07/DW-08)"
+      ],
+      "narrative_points": [
+        "name the reference and target levels and the replicate numbers",
+        "state that log2 fold changes are shrunken (apeglm) and P values come from the unshrunken Wald test",
+        "a fold-change criterion is stated as the lfcThreshold null, never as a post hoc filter"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "causal verbs for expression differences (e.g. 'X induces genes')"
+        ],
+        "restricted_to": [
+          "'higher/lower expression in <target> than in <reference>'"
+        ]
+      }
+    },
+    {
+      "module": "deseq2-qc",
+      "rule_id": "PUB-M-DESEQ2_QC-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Bulk RNA-seq sample QC, variance stabilization, PCA and distances",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "deseq2-lrt",
+      "rule_id": "PUB-M-DESEQ2_LRT-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Multi-group or time-course bulk expression likelihood-ratio test",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "edger-qlf",
+      "rule_id": "PUB-M-EDGER_QLF-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Bulk count differential expression with edgeR quasi-likelihood",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "limma-voom",
+      "rule_id": "PUB-M-LIMMA_VOOM-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "RNA-seq linear modelling with voom or explicit sample-quality weights",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "limma-array",
+      "rule_id": "PUB-M-LIMMA_ARRAY-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Already-normalized microarray expression differential analysis",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "limma-dupcor",
+      "rule_id": "PUB-M-LIMMA_DUPCOR-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Repeated-measure expression analysis with a prespecified subject block",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "sva-batch",
+      "rule_id": "PUB-M-SVA_BATCH-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Batch correction for visualization/scoring, or surrogate variables",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "clusterprofiler-ora",
+      "rule_id": "PUB-M-CLUSTERPROFILER_ORA-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Over-representation of a thresholded gene list against tested genes",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "clusterprofiler-gsea",
+      "rule_id": "PUB-M-CLUSTERPROFILER_GSEA-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Ranked gene-set enrichment using clusterProfiler",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "clusterprofiler-compare",
+      "rule_id": "PUB-M-CLUSTERPROFILER_COMPARE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Compare enrichment across prespecified gene lists",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "fgsea-prerank",
+      "rule_id": "PUB-M-FGSEA_PRERANK-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Fast enrichment of a full prespecified ranked gene list",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "gsva-score",
+      "rule_id": "PUB-M-GSVA_SCORE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "One pathway score per sample; not an automatic inference route",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "limma-camera",
+      "rule_id": "PUB-M-LIMMA_CAMERA-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Competitive or self-contained gene-set tests; single roast tests one set",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-qc",
+      "rule_id": "PUB-M-SCANPY_QC-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "AnnData raw-count QC with explicitly supplied cell/gene/doublet thresholds",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-cluster",
+      "rule_id": "PUB-M-SCANPY_CLUSTER-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "AnnData normalization, HVG, PCA, Leiden and UMAP",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-markers",
+      "rule_id": "PUB-M-SCANPY_MARKERS-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [
+          "log2fc",
+          "padj"
+        ],
+        "allow_no_effect_table": false,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "Descriptive cluster markers, never cell-wise condition inference",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build",
+        "Marker P values describe clusters; cells are not biological replicates for condition inference"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "scvi-integrate",
+      "rule_id": "PUB-M-SCVI_INTEGRATE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "CPU scVI latent-space batch integration, preserving original counts/clusters",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "scanvi-annotate",
+      "rule_id": "PUB-M-SCANVI_ANNOTATE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Use the module-specific full output table and identified analysis units; distinguish effect estimation from descriptive QC, embeddings and scores"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review"
+      ],
+      "narrative_points": [
+        "CPU scANVI label transfer from a verified local scVI run",
+        "Report exact user choices, locked package versions, seed and measured sample/cell/gene denominators",
+        "Do not claim numerical acceptance, literature majorities or external predictive accuracy from this source build"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "cell-level P values establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive or design-supported association, matching the declared estimand"
+        ]
+      }
+    },
+    {
+      "module": "seurat-qc",
+      "rule_id": "SEURAT-QC-SQ-QC",
+      "category": "design_conditional",
+      "severity": "major",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/seurat-qc/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Report explicit QC thresholds, retained cells, species and mitochondrial pattern; review QC warnings.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Report explicit QC thresholds, retained cells, species and mitochondrial pattern; review QC warnings.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "seurat-cluster",
+      "rule_id": "SEURAT-CLUSTER-OSC-CHOICES",
+      "category": "design_conditional",
+      "severity": "major",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/seurat-cluster/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Report normalization, HVG/PC/neighbor choices, resolution and seed; labels are descriptive clusters.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Report normalization, HVG/PC/neighbor choices, resolution and seed; labels are descriptive clusters.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "seurat-integrate",
+      "rule_id": "SEURAT-INTEGRATE-SI-CHOICES",
+      "category": "design_conditional",
+      "severity": "major",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/seurat-integrate/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Report integration route, covariates, dimensions, parameters and seed; raw counts remain uncorrected.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Report integration route, covariates, dimensions, parameters and seed; raw counts remain uncorrected.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "seurat-markers",
+      "rule_id": "SEURAT-MARKERS-SM-DESCRIPTIVE",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/seurat-markers/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Label cluster markers as descriptive; report assay, test, screening and display filters; do not treat cells as condition replicates.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Label cluster markers as descriptive; report assay, test, screening and display filters; do not treat cells as condition replicates.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "seurat-modulescore",
+      "rule_id": "SEURAT-MODULESCORE-OSS-SCORE",
+      "category": "design_conditional",
+      "severity": "major",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/seurat-modulescore/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Report gene-set source/membership/matching, assay/slot/pool/nbin/ctrl and seed; preserve raw relative scores without an inferred universal threshold.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Report gene-set source/membership/matching, assay/slot/pool/nbin/ctrl and seed; preserve raw relative scores without an inferred universal threshold.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "scater-qc",
+      "rule_id": "SCATER-QC-XQ-CHOICES",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/scater-qc/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Proposed publication rule: advisory `XQ-CHOICES`: declare mitochondrial IDs, mode, thresholds and batch column; do not imply doublets were removed.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Proposed publication rule: advisory `XQ-CHOICES`: declare mitochondrial IDs, mode, thresholds and batch column; do not imply doublets were removed.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "scran-cluster",
+      "rule_id": "SCRAN-CLUSTER-XC-CHOICES",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/scran-cluster/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Proposed publication rule: advisory `XC-CHOICES`, declare dimensions/neighbours/clustering algorithm, resolution where applicable, variance blocking, seed. Descriptive cell clusters do not establish condition effects.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Proposed publication rule: advisory `XC-CHOICES`, declare dimensions/neighbours/clustering algorithm, resolution where applicable, variance blocking, seed. Descriptive cell clusters do not establish condition effects.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "batchelor-integrate",
+      "rule_id": "BATCHELOR-INTEGRATE-BI-CHOICES",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/batchelor-integrate/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Proposed publication rule (advisory): BI-CHOICES: state batch definition, HVGs, d/k, merge options, plotting dimensions/seed; corrected coordinates are descriptive and original logcounts feed markers.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Proposed publication rule (advisory): BI-CHOICES: state batch definition, HVGs, d/k, merge options, plotting dimensions/seed; corrected coordinates are descriptive and original logcounts feed markers.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "scran-markers",
+      "rule_id": "SCRAN-MARKERS-SM-DESCRIPTIVE",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/scran-markers/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Proposed publication rule (advisory): SM-DESCRIPTIVE: cluster effect ranking is descriptive; route condition tests to muscat-pseudobulk; no pseudoreplicate condition inference.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Proposed publication rule (advisory): SM-DESCRIPTIVE: cluster effect ranking is descriptive; route condition tests to muscat-pseudobulk; no pseudoreplicate condition inference.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "aucell-score",
+      "rule_id": "AUCELL-SCORE-AU-ROUTE",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/aucell-score/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Declare gene-set source/ID matching, ranking assay, rank window and seed; no sample-level inference from cell scores. Per-cell activity routes to AUCell; bulk/pseudobulk sample scores route to GSVA (reversible coordinator decision 3).",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Declare gene-set source/ID matching, ranking assay, rank window and seed; no sample-level inference from cell scores. Per-cell activity routes to AUCell; bulk/pseudobulk sample scores route to GSVA (reversible coordinator decision 3).",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "singler-annotate",
+      "rule_id": "SINGLER-ANNOTATE-PUB-M-SINGLER-ANNOTATE-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/singler-annotate/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: uncertainty/pruned labels must be explicit; score is not a probability; package version/reference identity/options required. Preserve the upstream front_end_ecosystem, record backend_ecosystem neutral and informational OS_ECOSYSTEM_CROSSING (reversible coordinator decision 4).",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: uncertainty/pruned labels must be explicit; score is not a probability; package version/reference identity/options required. Preserve the upstream front_end_ecosystem, record backend_ecosystem neutral and informational OS_ECOSYSTEM_CROSSING (reversible coordinator decision 4).",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "muscat-pseudobulk",
+      "rule_id": "MUSCAT-PSEUDOBULK-PUB-M-MUSCAT-PSEUDOBULK-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/muscat-pseudobulk/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: sample-level inference, exact design/contrast/method/version and adjusted-P scope required; figures use full native tables and explicit display thresholds.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: sample-level inference, exact design/contrast/method/version and adjusted-P scope required; figures use full native tables and explicit display thresholds.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "speckle-propeller",
+      "rule_id": "SPECKLE-PROPELLER-PUB-M-SPECKLE-PROPELLER-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/speckle-propeller/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: name transform/trend/robust/version, sample unit and replication; report complete native P.Value/FDR table and descriptive proportions. Consult reference service for judgement choices; Preserve the upstream front_end_ecosystem with backend_ecosystem neutral and informational OS_ECOSYSTEM_CROSSING (reversible coordinator decision 4).",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: name transform/trend/robust/version, sample unit and replication; report complete native P.Value/FDR table and descriptive proportions. Consult reference service for judgement choices; Preserve the upstream front_end_ecosystem with backend_ecosystem neutral and informational OS_ECOSYSTEM_CROSSING (reversible coordinator decision 4).",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "cellchat-communication",
+      "rule_id": "CELLCHAT-COMMUNICATION-PUB-M-CELLCHAT-COMMUNICATION-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/cellchat-communication/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: report DB species/subset/hash, native estimator, overexpression implementation, permutations/seed and P cutoffs; describe transcriptomic inference rather than physical signalling. Replicated condition comparison requires a separate sample-aware workflow.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: report DB species/subset/hash, native estimator, overexpression implementation, permutations/seed and P cutoffs; describe transcriptomic inference rather than physical signalling. Replicated condition comparison requires a separate sample-aware workflow.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "monocle3-trajectory",
+      "rule_id": "MONOCLE3-TRAJECTORY-PUB-M-MONOCLE3-TRAJECTORY-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/monocle3-trajectory/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: root rationale, partition reachability, input embedding/preprocessing source, graph controls, tested gene scope and native graph_test multiplicity columns required.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: root rationale, partition reachability, input embedding/preprocessing source, graph controls, tested gene scope and native graph_test multiplicity columns required.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "slingshot-trajectory",
+      "rule_id": "SLINGSHOT-TRAJECTORY-PUB-M-SLINGSHOT-TRAJECTORY-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/slingshot-trajectory/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication proposal: describe existing embedding, root rationale, curve/GAM options, seed/RNG and native association test; pseudotime is relative and does not establish causal progression. Python-to-R label pending.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication proposal: describe existing embedding, root rationale, curve/GAM options, seed/RNG and native association test; pseudotime is relative and does not establish causal progression. Python-to-R label pending.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "wgcna-network",
+      "rule_id": "WGCNA-NETWORK-PUB-M-WGCNA-NETWORK-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/wgcna-network/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Proposed router row: `wgcna-network | normalized bulk expression -> exploratory coexpression modules and traits | skills/wgcna-network/scripts/run_wgcna_network.R | R | WGCNA`. Publication rule proposal: require module seal, scale/preprocessing/exclusions, explicit power and rationale, sample n, exploratory wording; block causal hub claims and missing choice declarations.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Proposed router row: `wgcna-network | normalized bulk expression -> exploratory coexpression modules and traits | skills/wgcna-network/scripts/run_wgcna_network.R | R | WGCNA`. Publication rule proposal: require module seal, scale/preprocessing/exclusions, explicit power and rationale, sample n, exploratory wording; block causal hub claims and missing choice declarations.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "maftools-landscape",
+      "rule_id": "MAFTOOLS-LANDSCAPE-PUB-M-MAFTOOLS-LANDSCAPE-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/maftools-landscape/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication rules proposal: require caller/build/filter audit, assay territory, observed tumor n, valid module lock; prohibit inferred mutation-free clinical-only samples and automatic TMB threshold claims. Registries are unchanged; awaiting independent S3.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication rules proposal: require caller/build/filter audit, assay territory, observed tumor n, valid module lock; prohibit inferred mutation-free clinical-only samples and automatic TMB threshold claims. Registries are unchanged; awaiting independent S3.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "immunedeconv-infiltration",
+      "rule_id": "IMMUNEDECONV-INFILTRATION-PUB-M-IMMUNEDECONV-INFILTRATION-001",
+      "category": "advisory",
+      "severity": "info",
+      "reporting_guidelines": [
+        "Package workflow and acceptance/exemplars/immunedeconv-infiltration/S3_REQUEST.md publication proposal"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Retain complete native result tables and identify metric, units and multiplicity scope; descriptive outputs are not condition inference."
+        ]
+      },
+      "artifact_aliases": {
+        "results/*.json": "machine",
+        "qc/qc_results.csv": "qc",
+        "draft/methods_results.md": "draft"
+      },
+      "artifact_expectations": [
+        "native objects and complete tables",
+        "QC and provenance",
+        "Methods with actual options",
+        "suite figures and captions"
+      ],
+      "required_diagnostics": [
+        "Publication rules proposal: require source/normalization/HGNC/biology declarations and valid lock; label native cell fractions as estimates, distinguish from score backends, block group-inference claims without separate design/test and block unavailable/licence-restricted methods. No registry installation; awaiting independent S3.",
+        "Valid module seal; review QC, captured native warnings and figure lint."
+      ],
+      "narrative_points": [
+        "Publication rules proposal: require source/normalization/HGNC/biology declarations and valid lock; label native cell fractions as estimates, distinguish from score backends, block group-inference claims without separate design/test and block unavailable/licence-restricted methods. No registry installation; awaiting independent S3.",
+        "Report package version, input identity, actual options and documented acceptance limitations."
+      ],
+      "causal_language": {
+        "forbidden": [
+          "unsupported causal or replicated-condition claims from descriptive cell results"
+        ],
+        "restricted_to": [
+          "the prespecified native workflow and documented sample unit"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-annotate",
+      "rule_id": "PUB-M-SCANPY_ANNOTATE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Report the full descriptive tables and measured cell/cluster denominators; these diagnostics are not inferential effect estimates"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft",
+        "cluster_annotation.csv",
+        "colour_registry.json"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review",
+        "Retain unresolved clusters; record the user marker panel, label map and expression layer",
+        "Show cluster sizes, panel scores, marker evidence, assigned names and assignment status"
+      ],
+      "narrative_points": [
+        "Marker-panel cluster naming is descriptive; supplied names are user decisions rather than validated cell identities",
+        "Report unresolved cells with their denominator and preserve the complete annotation object",
+        "Inherit any display_only flag; curated inputs must not support proportions, pseudobulk, markers or differential expression",
+        "Report exact user choices, locked package versions, seed and provenance; any figure-only cap must appear in its caption"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "validated cell type",
+          "curated cells establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive annotation or display/curation diagnostics"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-purity",
+      "rule_id": "PUB-M-SCANPY_PURITY-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Report the full descriptive tables and measured cell/cluster denominators; these diagnostics are not inferential effect estimates"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft",
+        "purity.csv",
+        "retained_cells.csv"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review",
+        "Record the selected graph or representation and all explicit purity, neighbour and island parameters",
+        "Check per-cell purity/island flags and retained IDs against the full input cell denominator",
+        "The output object is not silently subset; handoff and embedded state must retain display_only"
+      ],
+      "narrative_points": [
+        "Neighbour purity and island flags are display/curation diagnostics, not a validated cell classifier",
+        "Report n_removed/n_denominator and n_retained; any subset and subsequent rerun must be explicit",
+        "Curated cells must not support proportions, pseudobulk, markers or differential expression; use the original cohort",
+        "Report exact user choices, locked package versions, seed and provenance; any figure-only cap must appear in its caption"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "validated cell type",
+          "curated cells establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive annotation or display/curation diagnostics"
+        ]
+      }
+    },
+    {
+      "module": "scanpy-ingest",
+      "rule_id": "PUB-M-SCANPY_INGEST-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Engineering plan section 4.5: units, inputs, methods, multiplicity and traceability",
+        "Module references/method-basis.md and references/reporting-templates.md; locked-version acceptance remains required"
+      ],
+      "effect_table_policy": {
+        "primary_metrics": [],
+        "allow_no_effect_table": true,
+        "requirements": [
+          "Report the full descriptive tables and measured cell/cluster denominators; these diagnostics are not inferential effect estimates"
+        ]
+      },
+      "artifact_aliases": {
+        "tables/*.csv": "table",
+        "results/*.json": "machine",
+        "objects/handoff.json": "machine",
+        "provenance/*.json": "machine",
+        "qc/*.csv": "qc"
+      },
+      "artifact_expectations": [
+        "QC rule results",
+        "provenance",
+        "methods draft",
+        "projected_cells.csv",
+        "reference_coordinates.csv",
+        "cell_metadata.csv"
+      ],
+      "required_diagnostics": [
+        "Typed input and lineage validation",
+        "Nondegenerate module-specific result tables",
+        "Verified module lock and a real locked-container golden baseline",
+        "Shared R figure rendering and human visual review",
+        "Verify disjoint reference/query cells, gene order, compatible annotation and a shared representation basis",
+        "Assert unchanged fixed reference coordinates and report reference_max_abs_diff",
+        "Report projected-cell same-label reference-neighbour fractions and preserve unseen query labels",
+        "Projection outputs must retain display_only in handoff and embedded state"
+      ],
+      "narrative_points": [
+        "Fixed-reference query projection is display/curation only; same-label neighbour fractions are descriptive diagnostics",
+        "Report reference/query cell denominators, representation source and explicit ingest/neighbour choices",
+        "Do not infer cell proportions, marker differences, differential expression or validated cell identity from this projected display",
+        "Report exact user choices, locked package versions, seed and provenance; any figure-only cap must appear in its caption"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "proves causation",
+          "validated cell type",
+          "curated cells establish condition-level biological replication"
+        ],
+        "restricted_to": [
+          "descriptive annotation or display/curation diagnostics"
+        ]
+      }
+    },
+    {
+      "module": "drc-dose",
+      "rule_id": "PUB-M-DRC-DOSE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Name the prespecified log-logistic model and biological unit"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "effective dose table",
+        "dose response plot"
+      ],
+      "required_diagnostics": [
+        "Check ED estimates and intervals for non-finite values (DRC-01)",
+        "Review extrapolation and curve identifiability (DRC-02, DRC-03)"
+      ],
+      "narrative_points": [
+        "Report effective doses with intervals and the observed dose range",
+        "Describe zero-dose controls and residuals"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "lme4-lmm",
+      "rule_id": "PUB-M-LME4-LMM-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Give the Gaussian lme4 model formula and subject identifier"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "fixed effects table",
+        "subject profile plot"
+      ],
+      "required_diagnostics": [
+        "Check random-effect singularity (LMM-01)",
+        "Verify optimizer and derivative convergence (LMM-02)"
+      ],
+      "narrative_points": [
+        "Report fixed effects and variance components",
+        "Describe repeated measurements per subject and residual patterns"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "emmeans-contrast",
+      "rule_id": "PUB-M-EMMEANS-CONTRAST-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Identify the fitted lme4 model and emmeans degrees-of-freedom method"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "contrast table",
+        "marginal means plot"
+      ],
+      "required_diagnostics": [
+        "Check contrast estimability and empty factor cells (EMM-01)",
+        "Verify the adjustment for each inference family"
+      ],
+      "narrative_points": [
+        "Name the marginal means and pairwise contrast directions",
+        "Report intervals and the multiplicity rule"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "proda-diff",
+      "rule_id": "PUB-M-PRODA-DIFF-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Describe the two-group proDA dropout model, declared input scale and zero policy"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/feature_table.csv": "primary_table",
+        "results/*.json": "machine"
+      },
+      "artifact_expectations": [
+        "protein feature table",
+        "volcano plot"
+      ],
+      "required_diagnostics": [
+        "Review pending numerical acceptance and biological replication (PD-00, PD-01)",
+        "Check estimable adjusted P values, finite effects and convergence (PD-02, PD-03, PD-05)"
+      ],
+      "narrative_points": [
+        "Name target and reference groups and report log2 fold changes",
+        "Explain how proDA models intensity-dependent missingness without imputation"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "msstats-diff",
+      "rule_id": "PUB-M-MSSTATS-DIFF-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Describe the MSstats label-free feature input and biological replicates"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/feature_table.csv": "primary_table",
+        "results/*.json": "machine"
+      },
+      "artifact_expectations": [
+        "protein feature table",
+        "volcano plot"
+      ],
+      "required_diagnostics": [
+        "Review pending numerical acceptance and replication (MS-00, MS-01)",
+        "Check adjusted P values, finite effects and upstream model issues (MS-02, MS-03, MS-04)"
+      ],
+      "narrative_points": [
+        "Describe feature summarization to protein level",
+        "Report target versus reference log2 fold changes and adjusted P values"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "drc-calibrate",
+      "rule_id": "PUB-M-DRC-CALIBRATE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Name the logistic standard curve and plate quantification limits"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/results.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "calibration results table",
+        "standard curve plot"
+      ],
+      "required_diagnostics": [
+        "Identify withheld out-of-range samples (CAL-01)",
+        "Review undefined or excessive technical CV (CAL-02)"
+      ],
+      "narrative_points": [
+        "Report concentration or dilution titer estimates with intervals",
+        "Distinguish replicate wells from biological units"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "nlme-dose",
+      "rule_id": "PUB-M-NLME-DOSE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Specify the nlme dose model and scalar subject random effect"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "ED50 table",
+        "population curve plot"
+      ],
+      "required_diagnostics": [
+        "Compare the ED50 interval with tested doses (NLD-01)",
+        "Review the zero lower asymptote and residual independence (NLD-02)"
+      ],
+      "narrative_points": [
+        "Report population ED50 and its interval",
+        "Describe subject-level variation across repeated doses"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "omicstat-groupcompare",
+      "rule_id": "PUB-M-OMICSTAT-GROUPCOMPARE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "State the independent biological unit and prespecified group test"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "group comparison effect table",
+        "group comparison plot"
+      ],
+      "required_diagnostics": [
+        "Review technical aggregation (GPC-02)",
+        "Check for multiple unadjusted tests (GPC-03)"
+      ],
+      "narrative_points": [
+        "Give group summaries and biological sample sizes",
+        "Report comparisons and the adjustment across the declared family"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "omicstat-ddct",
+      "rule_id": "PUB-M-OMICSTAT-DDCT-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Identify the qPCR reference gene, calibrator group and delta-delta-Ct method"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/summary.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "target summary table",
+        "delta Ct plot"
+      ],
+      "required_diagnostics": [
+        "Verify evidence for reference stability and assay efficiency (DDC-02)",
+        "Check descriptive status and unadjusted families (DDC-03, DDC-04)"
+      ],
+      "narrative_points": [
+        "Report biological-unit delta Ct and target fold changes",
+        "Distinguish technical variation from biological inference"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "survival-expr",
+      "rule_id": "PUB-M-SURVIVAL-EXPR-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Specify the right-censored endpoint and continuous gene scaling"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "Cox effect table",
+        "hazard ratio plot"
+      ],
+      "required_diagnostics": [
+        "Review optimized cutoffs and withheld logrank tests (SRV-02)",
+        "Check proportional hazards and gene-family adjustment (SRV-03, SRV-04)"
+      ],
+      "narrative_points": [
+        "Report hazard ratios with intervals per declared expression unit",
+        "Label exploratory Kaplan-Meier splits"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "glmnet-coxsig",
+      "rule_id": "PUB-M-GLMNET-COXSIG-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Describe the glmnet LASSO-Cox training genes and cross-validation"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/coefficients.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "signature coefficients table",
+        "time-dependent ROC plot"
+      ],
+      "required_diagnostics": [
+        "Identify apparent training performance (CXS-02)",
+        "Check for uninformative risk splits (CXS-03)"
+      ],
+      "narrative_points": [
+        "Report frozen coefficients and risk grouping",
+        "Give time-specific AUC by training or validation cohort"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "reactomepa-ora",
+      "rule_id": "PUB-M-REACTOMEPA-ORA-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Identify the frozen Reactome annotation and eligible Entrez background"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/enrichment_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "enrichment table",
+        "Reactome ORA plot"
+      ],
+      "required_diagnostics": [
+        "Review mapping loss in the query and universe (RPA-02)",
+        "Check whether any term meets the significance criterion (RPA-03)"
+      ],
+      "narrative_points": [
+        "Give selected and background sizes after mapping",
+        "Report pathway over-representation with adjusted P values"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "dropletutils-emptydrops",
+      "rule_id": "PUB-M-DROPLETUTILS-EMPTYDROPS-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Describe the unfiltered raw droplet matrix and emptyDrops parameters"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/barcodes.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "barcode calls table",
+        "barcode rank plot"
+      ],
+      "required_diagnostics": [
+        "Check Monte Carlo resolution and absence of nonempty calls (EDP-02, EDP-03)",
+        "Review downstream QC requirements (EDP-04)"
+      ],
+      "narrative_points": [
+        "Report the ambient profile and nonempty barcode count",
+        "Distinguish droplet calling from downstream cell quality control"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "omicstat-samplesize",
+      "rule_id": "PUB-M-OMICSTAT-SAMPLESIZE-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Specify the planning design, target power and assumed effect"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/plan.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "selected plan table",
+        "power curve plot"
+      ],
+      "required_diagnostics": [
+        "Review candidate planning status (SSZ-90)",
+        "Exclude technical repeats from biological sample size (SSZ-91)"
+      ],
+      "narrative_points": [
+        "Report independent units required for the selected plan",
+        "Describe sensitivity to the planning scenarios"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "omicstat-agreement",
+      "rule_id": "PUB-M-OMICSTAT-AGREEMENT-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Name the agreement method, rater design and independent unit"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/effect_table.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "agreement effect table",
+        "diagnostics table"
+      ],
+      "required_diagnostics": [
+        "Review paired observations and acceptability criteria where applicable",
+        "Check sparse cells and bootstrap failures for kappa (OAG-06)"
+      ],
+      "narrative_points": [
+        "Report bias and limits for Bland-Altman analyses",
+        "Specify the ICC form or kappa variant when used"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "proc-roc",
+      "rule_id": "PUB-M-PROC-ROC-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Define the marker, outcome classes and independent unit for pROC"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/auc_summary.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "AUC summary table",
+        "ROC plot"
+      ],
+      "required_diagnostics": [
+        "Reconcile source counts and native AUC values (ROC-24)",
+        "Review participant flow and cutoff selection"
+      ],
+      "narrative_points": [
+        "Report AUC and identify paired DeLong comparisons",
+        "Label exploratory cutoffs separately from declared cutoffs"
+      ],
+      "causal_language": {}
+    },
+    {
+      "module": "scdblfinder-doublets",
+      "rule_id": "PUB-M-SCDBLFINDER-DOUBLETS-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Report scDblFinder version, library, expected doublet rate and seed"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/barcodes.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "barcode classification table",
+        "doublet score plot"
+      ],
+      "required_diagnostics": [
+        "Check for absent calls and missing expected rate (SDF-02, SDF-03)",
+        "Verify retention of all cells (SDF-04)"
+      ],
+      "narrative_points": [
+        "Report doublet counts and the engine score threshold",
+        "Explain that calls annotate cells and retain raw counts"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "confirmed doublet identity or automatic cell removal"
+        ],
+        "restricted_to": [
+          "scDblFinder scores and predicted classes in one library"
+        ]
+      }
+    },
+    {
+      "module": "decontx-ambient",
+      "rule_id": "PUB-M-DECONTX-AMBIENT-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Report celda decontX version, cluster source, convergence settings and seed"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/contamination.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "per-cell contamination table",
+        "contamination plot"
+      ],
+      "required_diagnostics": [
+        "Review single-cluster fits and zero corrected totals (DCX-02, DCX-03)",
+        "Check preservation of floating-point corrected counts (DCX-04)"
+      ],
+      "narrative_points": [
+        "Summarize estimated contamination by cluster",
+        "Describe retained raw counts and unrounded corrected values"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "complete removal of ambient RNA"
+        ],
+        "restricted_to": [
+          "model-estimated contamination per cell in one library"
+        ]
+      }
+    },
+    {
+      "module": "chipseeker-chromatin",
+      "rule_id": "PUB-M-CHIPSEEKER-CHROMATIN-001",
+      "category": "universal_hard",
+      "severity": "hard_error",
+      "reporting_guidelines": [
+        "Name the declared genome, TxDb version, annotation level and TSS window"
+      ],
+      "effect_table_policy": {},
+      "artifact_aliases": {
+        "tables/peak_annotation.csv": "primary_table"
+      },
+      "artifact_expectations": [
+        "peak annotation table",
+        "TSS distance plot"
+      ],
+      "required_diagnostics": [
+        "Count peaks on unknown sequences and those lacking a nearest feature (CSC-02, CSC-03)",
+        "Review the declared genome build (CSC-04)"
+      ],
+      "narrative_points": [
+        "Describe BED start conversion and overlap handling",
+        "Report genomic regions and signed distances to the nearest TSS"
+      ],
+      "causal_language": {
+        "forbidden": [
+          "regulation inferred from proximity or enrichment inferred from annotation"
+        ],
+        "restricted_to": [
+          "descriptive nearest-feature annotation"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "spec_version": "descdist.v1",
+  "analysis": "joint_standardization",
+  "id": "row_key",
+  "outcome": "score",
+  "group": "group",
+  "group_levels": [
+    "reference",
+    "comparison"
+  ],
+  "reference_group": "reference",
+  "strata": [
+    "age_band",
+    "sex"
+  ],
+  "standard_population": [
+    {
+      "age_band": "60s",
+      "sex": "F",
+      "weight": 0.25
+    },
+    {
+      "age_band": "60s",
+      "sex": "M",
+      "weight": 0.25
+    },
+    {
+      "age_band": "70s",
+      "sex": "F",
+      "weight": 0.25
+    },
+    {
+      "age_band": "70s",
+      "sex": "M",
+      "weight": 0.25
+    }
+  ],
+  "quantile_grid": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "cdf_grid": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "inference": {
+    "method": "none"
+  },
+  "unit": "native score points"
+}

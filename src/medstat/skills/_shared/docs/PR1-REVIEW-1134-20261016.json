@@ -1,0 +1,66 @@
+{
+  "schema_version": "medstat.review-1134.v1",
+  "date_utc": "2026-10-16",
+  "review_items": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "local_parent": "55cfa3f2c13213600d2bf8a714c4a79c3a995e46",
+  "expected_remote_parent": "15c9b844a46651bff95ca38e8cdb9cab63a9bfbd",
+  "runtime": "Isolated Linux R4.5.0 and Python3.12; Windows/R4.6 not certified",
+  "tests": {
+    "cli_boolean_checks": 198,
+    "cli_modules": 25,
+    "mi_actual_fit_checks": 22,
+    "python_pass": 187,
+    "python_subtests": 257,
+    "explicit_platform_skips": 12,
+    "did_real_smoke_pass": 105,
+    "failures": 0
+  },
+  "decisions": [
+    "Explicit false remains present until the actual YAML/CLI merge, then becomes the legacy disabled representation. Unsupported force=true remains rejected.",
+    "Every supplied case-flow count must be finite, nonnegative and integral. Missing optional counts remain missing.",
+    "Cox events come from the actual fit nevent; logistic events from its encoded y. Unsupported fractional/three-level outcomes are rejected.",
+    "Weighted MI Table1 count metadata excludes zero sampling weights. The existing fitted weighted means, variances, degrees of freedom, CI and P remain exactly unchanged.",
+    "The no-strata empty grp_ construction bug was found on this review path and separately authorized for minimal repair. Both with/without-strata are tested."
+  ],
+  "source_sha256": {
+    "mcp/publication.py": "bea9f6efdfb0c566f7508b9f762f8a492e6016357b64be822d0165ca38ba7898",
+    "mcp/test_case_flow_contract.py": "56c9d3dc974b4e67a842ab7c84970324debceedbfedc56ae9df975ae5d5e40a9",
+    "skills/_shared/scripts/mi_existing.R": "bd5d2b9105b25545ea0bfbe1f2eff6daaff1d7f38a30e782bc075848904faa50",
+    "skills/agreement/scripts/run_agreement.R": "8ab57e2d89660a301f5303eb2c00b45620a9b0c4625f42ccb6701e6b299cc918",
+    "skills/assoc-workflow/scripts/run_assoc.R": "fa5f42be024cfa42e6d9698380e40bd48e17b672a2607f1a1ce7d706bac8bf5e",
+    "skills/causal-mediation/scripts/run_mediation.R": "69bb6a4c16fd80a2843246d99157bc050008823dc1fb817c4835cedc452158c7",
+    "skills/competing-risks/scripts/run_cmprsk.R": "a2c531dddb63ef8ed072f6d0034e99f16b707d341ccf731cf18dfa2072c3d232",
+    "skills/corr-structure/scripts/run_corrstruct.R": "cf5c2e1b09bd1578509084612826a876dd5055540ab67d5775f8a3681d4e98df",
+    "skills/cpm-pipeline/scripts/run_cpm.R": "a13c469a0f6780ba6bdd1cd84e5177fb80bb19458980909aa335a6ea0063b61c",
+    "skills/did-analysis/scripts/run_did.R": "efc12bd4d46f4c200a4e27cd4953f8909a783607db43acf119c8b7ca3e6b3df3",
+    "skills/dose-response-meta/scripts/run_drmeta.R": "3c456d8a9506d0447d77fde94c0e3dc9cded525f952b0934b7ad34fbe1227c0d",
+    "skills/dta-meta/scripts/run_dtameta.R": "7c59b7302b176e04c3f38716fbe905a88bc03b25946ae5423b0801a90ae34dca",
+    "skills/hierarchical-endpoints/scripts/run_hce.R": "d01796855ffc83b01efd8b6a7078ea6218a2ab2e86502912a8679cfc6cb88435",
+    "skills/interaction-analysis/scripts/run_interaction.R": "6b6406cf8d0ebd3995edd250386a1ae3cc7b2a126889f1c4e1476f7ff569391e",
+    "skills/interval-censored-survival/scripts/run_icsurv.R": "9a9c5e6781680ee43c1033d4392d95e9b1e85ac648c7a14db476b1f66d03f89b",
+    "skills/its-analysis/scripts/run_its.R": "a080f6f4032f6eb6867a4b02d16eae9c3e895e0c5a4c82c0d6114aaf2856025c",
+    "skills/latent-class/scripts/run_lca.R": "8ade67bb3bb51f164e9f30433804a3ca2ca9ed85aa2119c0a4ec35d7a1360790",
+    "skills/longitudinal-change/scripts/run_longitudinal.R": "96ce4159bf4d07921879b3df808d84595fece6741d74f3fc63e5fdb02aee57ac",
+    "skills/meta-engine/scripts/run_meta.R": "182ffe769ec86ab0adc4882f56380db6ba90c7f97ff8e854b915bd530ae00191",
+    "skills/missing-data/scripts/run_mi.R": "9ac8b2ce4ae2659c00b11a978bbc752e129e5b599fa85ca3c78ae1bfb0f60a69",
+    "skills/network-meta/scripts/run_nma.R": "a1531a28fe55cae37a9b2f1ecce4f61049db4a4fc3922ea19cec601cde32e580",
+    "skills/ordinal-regression/scripts/run_ordinal.R": "9fc21c67bb53b3ef778c0a206b9877e447c951ccec0105bb6fadac7382338608",
+    "skills/propensity-score/scripts/run_ps.R": "3e55d328039cafa712230b9a0d567fbf86579a8adaa6d770d6d6e4943c467c2b",
+    "skills/quantile-regression/scripts/run_qreg.R": "64141da4fb89cc291b899c4672c2a1b722a2a76e4e5a9d21876a5c01ddad7e62",
+    "skills/recurrent-events/scripts/run_recur.R": "614bbcb2fad3c0692622546d2bfcdc0531f80ed274b52a3aa3d83cdd5a174ae4",
+    "skills/self-controlled/scripts/run_selfctrl.R": "a9bd8014d1f279a06a6c62c751cd30e56fcb8f6d134fbd90a91a74e3923a4e84",
+    "skills/survival-nonph/scripts/run_nonph.R": "a8964d1619af57e7433c71762ab3f178872cab45c4fdac13b99a84bb453be00c",
+    "skills/time-dependent-exposure/scripts/run_tde.R": "884d4012f0821b70a8d2f47e08f70d3bda031822eb6c92aaec55cbc7b47dbf7e",
+    "skills/_shared/tests/test_cli_false_spec.R": "d9308b8d3ae0817f20e291ad903982f85d3a6af0dee3b8b890fe0038a7e160d9",
+    "skills/_shared/tests/test_review_1134_counts.R": "04e51835085cfba78f0ca093003429938034e16031f07a0ee09cb68fb11ca15d"
+  },
+  "limitations": [
+    "Development verification; final review, merge and deployment remain external.",
+    "Only synthetic test generators and count-only acceptance are committed. No patient rows or cross-repository result fixtures."
+  ]
+}

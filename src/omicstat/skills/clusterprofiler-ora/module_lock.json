@@ -1,0 +1,42 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "clusterprofiler-ora",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/clusterprofiler-ora/scripts/clusterprofiler_ora_core.R": "7f5ecb5094e25604c213ba13b1296420fdde6d55bbdb71f153b48f78e4834955",
+    "skills/clusterprofiler-ora/scripts/clusterprofiler_ora_qc.R": "b057b1eff18d6cd25417afbfc810d12ac01919ea0817e235c5753e18438472a2",
+    "skills/clusterprofiler-ora/scripts/clusterprofiler_ora_report.R": "e9ca20812de9ea339171247740743e4ebee86a1e3bccd27327c8b96143303866",
+    "skills/clusterprofiler-ora/scripts/run_clusterprofiler_ora.R": "0d359a996a59379bc176774386e71ef05deef5d41a86b0c45db2e34817b95bdf",
+    "skills/clusterprofiler-ora/scripts/calls_registry.json": "5e687b2a4f5c3b2ae90efefc0b1c3b5aa3ffe5dc740312ab3360ac84f47b53cd",
+    "skills/clusterprofiler-ora/tests/golden_manifest.csv": "b9cb0a3bedaeef38d80faa833646803d1fdeef501fdb6464e0639f6d53a84ac8"
+  },
+  "doc_hashes": {
+    "skills/clusterprofiler-ora/SKILL.md": "c163dcebf2a13f4e611543e6789b39469bd920ede9096c83e69f23806483a52a",
+    "skills/clusterprofiler-ora/references/method-basis.md": "7e562f1726dedfd85e7208192253abba88d3683ee666a7f30c53a482203224c7",
+    "skills/clusterprofiler-ora/references/options.md": "afb97cbd06be9858063336e3bff6f91b1a6a22eb07a345f976bd7e660222c536",
+    "skills/clusterprofiler-ora/references/parameters.md": "970def6c42ef91827cefbdfc351edddf76161d5f32ff3505c093d2d0f24e47cc",
+    "skills/clusterprofiler-ora/references/qc-rules.md": "a7e7ba79bbcc8d412b24c019d0146e7ca152b869fd5617e9297add6ba1a98e03",
+    "skills/clusterprofiler-ora/references/reporting-templates.md": "74d247eb6aa2ed6538da0c6b4c4d4317d9566e28d54ddd4ab892ba5210a36fa8",
+    "skills/clusterprofiler-ora/references/troubleshooting.md": "da72363b539cee94bc0e4f463e3f19b535d653644cfee61a6a739a15970c7a7a",
+    "skills/clusterprofiler-ora/tests/run_smoke_test.R": "48e238f53db0527c1ba59e207c0b79760800da9d404595482a1f1c9be6dd3dee",
+    "acceptance/exemplars/clusterprofiler-ora/PACK.md": "4df39c553ed39f4c2f79e564b9deab513af002595765ec99bfb44462482a52fd"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "clusterProfiler": "4.20.0",
+    "enrichit": "0.2.1"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

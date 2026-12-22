@@ -1,0 +1,21 @@
+# requires: scDblFinder SingleCellExperiment BiocParallel Matrix jsonlite digest
+here<-dirname(normalizePath(sub('^--file=','',grep('^--file=',commandArgs(FALSE),value=TRUE)[1])))
+if(!requireNamespace('scDblFinder',quietly=TRUE)){cat('SKIP: scDblFinder is not installed in this image (needs omicstat-r:2026.12-gaps)\n');quit(status=0)}
+entry<-file.path(here,'../scripts/run_scdblfinder_doublets.R')
+fx<-tempfile();out<-tempfile();dir.create(fx)
+stopifnot(system2('Rscript',c(shQuote(file.path(here,'make_inputs.R')),shQuote(fx)))==0)
+base<-c('--format','rds','--dbr','0.05','--development-mode','--seed','20261207')
+stopifnot(system2('Rscript',c(shQuote(entry),shQuote(c('--input',file.path(fx,'counts.rds'),base,'--outdir',out))))==0)
+b<-utils::read.csv(file.path(out,'tables/barcodes.csv'),stringsAsFactors=FALSE)
+stopifnot(nrow(b)==540L,all(b$class%in%c('singlet','doublet')),all(is.finite(b$score)),!anyDuplicated(b$barcode));cat('PASS one row per cell with class and score\n')
+stopifnot(file.exists(file.path(out,'figures/doublet_score.png')),file.exists(file.path(out,'qc/qc_results.csv')));cat('PASS figure and QC table\n')
+h<-jsonlite::fromJSON(file.path(out,'objects/handoff.json'));stopifnot(isTRUE(h$state$doublets_annotated),!isTRUE(h$state$qc_complete));cat('PASS candidate annotation-only handoff\n')
+# refusal: fractional counts must stop with OS_INVALID_INPUT
+msg<-suppressWarnings(system2('Rscript',c(shQuote(entry),shQuote(c('--input',file.path(fx,'fractional.rds'),base,'--outdir',tempfile()))),stdout=TRUE,stderr=TRUE))
+stopifnot(any(grepl('OS_INVALID_INPUT',msg)));cat('PASS fractional counts refused\n')
+for(f in c('args.R','module_kit.R'))source(file.path(here,'..','..','_shared','scripts',f))
+gold<-file.path('tables',sort(list.files(file.path(out,'tables'))))
+if(Sys.getenv('OMICSTAT_WRITE_GOLDEN')=='1')os_golden_write(dirname(here),out,gold)
+gc<-os_golden_check(dirname(here),out);stopifnot(gc$status%in%c('PASS','SKIP'))
+cat(if(gc$status=='PASS')'PASS: golden' else 'SKIP: golden',paste(gc$problems,collapse=','),'\n')
+unlink(c(fx,out),recursive=TRUE)

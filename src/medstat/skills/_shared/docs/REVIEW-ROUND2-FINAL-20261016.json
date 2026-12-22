@@ -1,0 +1,290 @@
+{
+  "schema_version": "medstat.review-round2-acceptance.v1",
+  "date": "2026-10-16",
+  "status": "Local engineering complete; remote publication and production acceptance are separate.",
+  "scope": [
+    "1337Z findings 1-6",
+    "1404Z addendum findings 7-8"
+  ],
+  "actual_main": "4b9c372c4fabcee16383e7852aff0f69b8c3cc11",
+  "tests": {
+    "full_MCP_passed": 422,
+    "MCP_subtests_passed": 257,
+    "explicit_platform_R46_skips": 5,
+    "MCP_failed": 0,
+    "full_assoc_passed": 472,
+    "full_assoc_failed": 0,
+    "merged_PR4_quantile_checks_passed": 39,
+    "isolated_PR1_scheme_review_passed": 72,
+    "isolated_PR1_subtests_passed": 47,
+    "isolated_PR1_failed": 0,
+    "focused_content_passed": 106,
+    "focused_missing_gold_skip": 1,
+    "topic_contract_adapter_passed": 176,
+    "topic_skipped": 0,
+    "adapter_checksum_manifests_passed": 3,
+    "real_R_modules_passed": 6,
+    "real_R_original_CSV_byte_identical": 75,
+    "representative_modules": 34,
+    "representative_artifacts": 402,
+    "representative_pass": 256,
+    "representative_width_warning": 122,
+    "representative_formal_exclusions": 24,
+    "representative_blocked": 0,
+    "representative_original_CSV_byte_identical": 353
+  },
+  "source_binding": {
+    "frozen_full_tree_files": 645,
+    "final_frozen_manifest_sha256": "34b108662e1c5c32959ac4edbe2dd9fe32f47c38f8b1b907b94351976d1a6757",
+    "final_MCP_and_34_module_audit": "same immutable final full combination",
+    "assoc_run": "Earlier immutable combination; every R source and smoke-test byte is identical to final. Only Python text classification, its new tests and finite text-role policy changed afterward; final full MCP and all-artifact audit cover those changes.",
+    "six_R_runs": [
+      {
+        "module": "causal-mediation",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 8,
+        "all_R_source_bytes_equal_final": true
+      },
+      {
+        "module": "competing-risks",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 14,
+        "all_R_source_bytes_equal_final": true
+      },
+      {
+        "module": "its-analysis",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 16,
+        "all_R_source_bytes_equal_final": true
+      },
+      {
+        "module": "network-meta",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 16,
+        "all_R_source_bytes_equal_final": true
+      },
+      {
+        "module": "propensity-score",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 9,
+        "all_R_source_bytes_equal_final": true
+      },
+      {
+        "module": "self-controlled",
+        "real_R_exit_code": 0,
+        "selected_original_csv_byte_identical": 12,
+        "all_R_source_bytes_equal_final": true
+      }
+    ],
+    "unchanged_after_tests": true,
+    "final_changed_source": [
+      {
+        "path": "mcp/README.md",
+        "sha256": "66e60f0fab30599d7f3c5ba50c9d18229a1ae05250df449c1611834a2bfcff93",
+        "git_blob_sha": "d1ad7a03e50830a22cbc2e9658ec888f66d05422",
+        "bytes": 26978
+      },
+      {
+        "path": "mcp/content_gate.py",
+        "sha256": "a733748859f91bd8f9e56984c540bdb3f3e5b218af56280bd7d1f895b587bc72",
+        "git_blob_sha": "d647aeccf549d8c86afeee17abb1008cc6d97f0e",
+        "bytes": 62172
+      },
+      {
+        "path": "mcp/content_producer.py",
+        "sha256": "93b0fc8b3afe85cd410e07dd77d1c1516930c11699db27276215cdbbd1562449",
+        "git_blob_sha": "7a667bdc9bbb556f6951074ab92f678f2fe430c6",
+        "bytes": 39263
+      },
+      {
+        "path": "mcp/server.py",
+        "sha256": "3a2b8124f82fc00ddea3f088adc283cbc0f986a9f5c61cf1288cfd5eb3656e89",
+        "git_blob_sha": "e151a866dddaadcc34d97fdac10181d0fa2710bc",
+        "bytes": 111486
+      },
+      {
+        "path": "mcp/test_content_gate.py",
+        "sha256": "622cbbc0972d2771465e5c90a74415a0cd0f050f165bccc7cc0096227fd35ebb",
+        "git_blob_sha": "824cd5be272018102705df973a7fc199002ed07e",
+        "bytes": 19434
+      },
+      {
+        "path": "mcp/test_review.py",
+        "sha256": "ddef74a3d1e6e046d8548985c65afd224e5e07658e69c4f7ba4e2d8cf7541f65",
+        "git_blob_sha": "897a79b1acdf328295aa71e3189f500414cef17f",
+        "bytes": 38899
+      },
+      {
+        "path": "mcp/test_review_round2.py",
+        "sha256": "0cdc7e015721273c528dd6f298facff8907b5169875052aeabc3c8362b033cb4",
+        "git_blob_sha": "abe3d7f08f34dcfb5d193ebe466316e0a5db5d74",
+        "bytes": 11648
+      },
+      {
+        "path": "mcp/test_review_round2_scheme.py",
+        "sha256": "a2c6ec0a21b3b9c36374c31d3f33ea4bca0ba9a7a3e92d86ed9f60cae30428b5",
+        "git_blob_sha": "fe94bf7c85c2a0533ab84fff6dee23ce171fb81c",
+        "bytes": 5948
+      },
+      {
+        "path": "mcp/test_scheme.py",
+        "sha256": "b81658fe519b230a1d7c2c1c8abdd649e439d95ed7c21663552f3fb719f89813",
+        "git_blob_sha": "0eb13f5934f6b84f8093d0c2a441b41f86a098ab",
+        "bytes": 27330
+      },
+      {
+        "path": "skills/_shared/publication/figure_text_roles_v1.json",
+        "sha256": "fae9a503f095a7e1efb1e55ec6d33f49a2b4a0ea253301a87577cdd32b399aef",
+        "git_blob_sha": "1ae60c035039fb470d6728f5ebf658debc41c987",
+        "bytes": 6060
+      },
+      {
+        "path": "skills/_shared/scripts/content_gate.R",
+        "sha256": "3963632764934affcfd445237b384140f4b28d11d3eb2ca1ce4dd650d52f5294",
+        "git_blob_sha": "1e489e0ce5ebf30123cb2ee0ab1712e433ef894f",
+        "bytes": 43174
+      },
+      {
+        "path": "skills/assoc-workflow/scripts/assoc_core.R",
+        "sha256": "70fe6b7080b062c6a889156391cd91c3fad12f323b8caafffcf6f9529f002a75",
+        "git_blob_sha": "8afe54fc7af9a782272b058a481f9515822b5e7c",
+        "bytes": 132580
+      },
+      {
+        "path": "skills/assoc-workflow/scripts/assoc_qc.R",
+        "sha256": "e7a1318fa097045ac5507a5bf6fe52d71af66a9dd7c597f4a564b4bf7a6aaa3b",
+        "git_blob_sha": "b20f2adca4b45c0f1b04752a3ac2bfc7759fd4b4",
+        "bytes": 62201
+      },
+      {
+        "path": "skills/assoc-workflow/scripts/assoc_report.R",
+        "sha256": "7a73a0d2237d189d3a39c44a78b3b6cd9e2b02aa839e1510b43a56ed5f266914",
+        "git_blob_sha": "fd5ba322e1593edddafe8495d6022f64f318d727",
+        "bytes": 67595
+      },
+      {
+        "path": "skills/assoc-workflow/scripts/run_assoc.R",
+        "sha256": "1c6f49a3e9f608b9e12c3e1436a66496cde2cc7b644c3b151d5e815c6d5bd713",
+        "git_blob_sha": "f7be36390d20f592c7f5d159dbd9a4060d5e407e",
+        "bytes": 117404
+      },
+      {
+        "path": "skills/assoc-workflow/tests/QUANTILE-TIES-ACCEPTANCE.md",
+        "sha256": "c288d2cb047deb95bff6a3495abc472b3884def3d9846d8f11da161b1b25d838",
+        "git_blob_sha": "864b3edf6f7cd973794a8b3de36b7bd954f1d432",
+        "bytes": 1745
+      },
+      {
+        "path": "skills/assoc-workflow/tests/test_quantile_ties.R",
+        "sha256": "e4c02779426379905a51c260e07569d530021d4535ca95f0c92a551d0b7112fd",
+        "git_blob_sha": "cd9bc000cedf1ab61569c51d6d5f1d48f378bb86",
+        "bytes": 7331
+      },
+      {
+        "path": "skills/causal-mediation/scripts/mediation_report.R",
+        "sha256": "a6274633338df332917b0b4096873665b329e797da874bc13e4043d936e44f6c",
+        "git_blob_sha": "b13a68d544369aa9025024562f9542f214d4052c",
+        "bytes": 41203
+      },
+      {
+        "path": "skills/competing-risks/scripts/run_cmprsk.R",
+        "sha256": "69304906c88c16cb35be50157866ebb0b067e628a96fda187bac2fb548fe0ad9",
+        "git_blob_sha": "8f33b12ee33c91b040318627b95555feb872048c",
+        "bytes": 73639
+      },
+      {
+        "path": "skills/its-analysis/scripts/run_its.R",
+        "sha256": "27a7d77667286bdf88a1b32a61907ee9b89d3e34c7b0e2199a95424fca3f357b",
+        "git_blob_sha": "a1c834523408ee9f7e7f22d4da8fddfbc2f76536",
+        "bytes": 91357
+      },
+      {
+        "path": "skills/network-meta/scripts/nma_core.R",
+        "sha256": "daf3cfe4112e6d3a793f3fc17175c08272d249e25a39a8845a3b29dc11c659aa",
+        "git_blob_sha": "df9fb31b5fc3e77b2561daa324ba8a790fdd322e",
+        "bytes": 62494
+      },
+      {
+        "path": "skills/propensity-score/scripts/ps_core.R",
+        "sha256": "d5eaa1d93eaaae2e917ff03f335943ec788855cbffae724a23f3be4d0b679ad9",
+        "git_blob_sha": "552de8391bc2a9e00d7c4800642aebd13778eaac",
+        "bytes": 53394
+      },
+      {
+        "path": "skills/self-controlled/scripts/run_selfctrl.R",
+        "sha256": "f217a1c5b705d21f78e4fc4fce2b5288395813b4c18f9aa80fccad289db5169f",
+        "git_blob_sha": "8839c63b900844aef8df1661f1233973653bb759",
+        "bytes": 98521
+      }
+    ]
+  },
+  "decisions": [
+    "Every reported point estimate uses bound unit conversion and requested precision before CI availability formatting; withheld estimates remain NR.",
+    "Every PDF text block is audited, inside or outside geometry. Whole-page rectangles do not whitelist text.",
+    "Only full, contiguous, exact source-bound labels can wrap; arbitrary prefixes, changed words, extra words and disconnected fragments fail.",
+    "Fixed forest headers, numeric cells and source-bound legends remain structural; explanations are preserved in separate captions.",
+    "Design-only sample-size schemes do not acquire --data; explicit unsupported data remains an error. Other modules retain the frozen snapshot.",
+    "Failure records retain a bounded redacted stderr tail, never arbitrary rows, paths or credentials.",
+    "Sixteen-character directory names retain and verify all 64 hash characters, including force/idempotent paths; old full-hash directories remain usable.",
+    "Symlink permission refusal skips only the symlink case; traversal runs independently.",
+    "Existing 0815/1104 CI, family, withholding and privacy decisions remain in force. No estimator, interval, R dpi300, merge or deployment change.",
+    "Actual merged main PR4 Methods/quantile work is retained in the full original PR stack."
+  ],
+  "known_optional_HCE_blocks": {
+    "same_ten_blocked_paths": true,
+    "prior_rules_retained": true,
+    "additional_FT_F01_refusals": 6,
+    "blocks": {
+      "figures/trial_component_component_effect_forest.png": [
+        "FT-F01",
+        "FT-F04"
+      ],
+      "figures/trial_component_component_effect_forest.pdf": [
+        "FT-F01",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_loss_tie_cascade.pdf": [
+        "FT-F01",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_statistic_forest.png": [
+        "FT-F01",
+        "FT-F02",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_statistic_forest.pdf": [
+        "FT-F01",
+        "FT-F02",
+        "FT-F04"
+      ],
+      "figures/trial_component_win_loss_tie_cascade.png": [
+        "FT-F01",
+        "FT-F04"
+      ],
+      "tables/trial_component_hierarchical_composite.md": [
+        "FT-T07",
+        "FT-T08"
+      ],
+      "tables/trial_component_hierarchical_composite.display.csv": [
+        "FT-T07",
+        "FT-T08"
+      ],
+      "tables/trial_component_effects.md": [
+        "FT-T02",
+        "FT-T08"
+      ],
+      "tables/trial_component_effects.display.csv": [
+        "FT-T02",
+        "FT-T08"
+      ]
+    },
+    "note": "Six already-blocked optional figures also lack complete typed text roles under the stricter all-page audit. These optional HCE adapters remain outside the passing representative set; no rules are waived."
+  },
+  "limits": [
+    "Native isolated Linux R4.5.0 is not a native Windows or production R4.6 certification.",
+    "Five explicit skipped checks are one Windows route, two Windows junction cases and two unavailable native R4.6 tests.",
+    "Width warnings and the 24 formal excluded artifacts are not submission passes.",
+    "Human editorial/privacy/production review and owner merge/deploy decisions remain external."
+  ],
+  "privacy": "Changed source, synthetic tests and aggregate count receipts only. No patient rows or real cross-repository regression fixtures."
+}

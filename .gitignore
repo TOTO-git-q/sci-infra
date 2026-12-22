@@ -1,0 +1,11 @@
+/.venvs/
+/state/
+/runs/
+/models/*/
+/src/lab-evidence/state/
+/src/literature/libs/
+/*.generated.json
+/claude-mcp.json
+/CLAUDE.md.ready
+__pycache__/
+*.pyc

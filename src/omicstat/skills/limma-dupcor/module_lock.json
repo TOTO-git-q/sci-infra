@@ -1,0 +1,44 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "limma-dupcor",
+  "module_version": "1.1.0",
+  "code_hashes": {
+    "skills/limma-dupcor/scripts/limma_dupcor_core.R": "a6f59f7f1107e62e65fa64a4dfa705db5e164b162f4a2c1dbf490ac40f692c83",
+    "skills/limma-dupcor/scripts/limma_dupcor_qc.R": "2ef18574851c41fe43ffe47983b1904913d5395efeeda3b6cad266fa8a1f3d6a",
+    "skills/limma-dupcor/scripts/limma_dupcor_report.R": "ea1beb50213becdc81a23314870cb720fd846a2e9f68081074574ec49e951b8c",
+    "skills/limma-dupcor/scripts/run_limma_dupcor.R": "3581143dcc3d2456684498cb13e6481c8e56aeda39f58c7e9de7b9dc2652c204",
+    "skills/limma-dupcor/scripts/calls_registry.json": "ef410ba9cdb3329928809d6d0aea6bd3bcec12088b7c62cd360e3fc2710f5018",
+    "skills/limma-dupcor/tests/golden_manifest.csv": "a3405ebfbc271837882b98813ce7a70df4d6aaa2efce12400b3365c78d6e9517"
+  },
+  "doc_hashes": {
+    "skills/limma-dupcor/SKILL.md": "49685d76c32d8dbc76d2012f544449c0e4be2bd5e442909ce9e09f24c12be609",
+    "skills/limma-dupcor/references/method-basis.md": "5e301f400d22411e5827be8a3c810d54c8787f433d8f7d23b657e55443741492",
+    "skills/limma-dupcor/references/options.md": "d7d4ef71e2b1b68c6b0bbba5a84fb048ac7327612e6fa5835db2b45a8f0134a7",
+    "skills/limma-dupcor/references/parameters.md": "c188304b05900187791de9f9235dfe49b1b28cc6e1b8044c6b6387ba289f7299",
+    "skills/limma-dupcor/references/qc-rules.md": "251b5ba73d5338754c57bbe41a5a311d98c8c5cce9368d2f0cbfce54bf2b7e98",
+    "skills/limma-dupcor/references/reporting-templates.md": "7ae62f18a72a23a15c7aed4e0cd72f50141838f663b0b095ff34289610fe1997",
+    "skills/limma-dupcor/references/troubleshooting.md": "625b3056273e609bc5f59ffd9d07c949aa8736f919cd80cae26b0a39ae429849",
+    "skills/limma-dupcor/tests/fixtures/guide_yoruba.R": "999d929ecaf7ad4533b36491437ee056f5ffcb1df1d969cb5735f7819925bbc2",
+    "skills/limma-dupcor/tests/fixtures/make_illumina.R": "faa5479d73d5cfca27c78b4a455c2699f106847bea8b0f2af4e684751e79df80",
+    "skills/limma-dupcor/tests/run_smoke_test.R": "202a9487f287d3b4db11cd112a3dfb5a2c24c3aaf37d4c9fada25c8214cd2c80",
+    "acceptance/exemplars/limma-dupcor/PACK.md": "5f5b8fa45218a04ad3101c8b87110dd285c683276d36ed4ab4c5e525daafbe96"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "edgeR": "4.10.5",
+    "limma": "3.68.5"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

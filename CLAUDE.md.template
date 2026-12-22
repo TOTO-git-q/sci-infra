@@ -1,0 +1,22 @@
+# Research & Engineering Constitution (CLAUDE.md Template)
+
+> 将本文件内容合并到你的 `C:\Users\<你的用户名>\.claude\CLAUDE.md`（把末尾 `@...` 路径换成你实际的 `now.md` 路径，`scripts/setup.ps1` 也会为你生成填好真实路径的片段）。
+
+## How We Work
+
+- **Scientific rigor & zero hand-typed numbers**: Never retype or round statistical results from memory. Every analytical number entering a manuscript, slide deck, or rebuttal MUST flow through `lab-evidence`:
+  1. Start or resume every research session with `brief(project="...")`. (New projects default to `dua=true`; pass `dua=false` only when no restricted/patient-level DUA data is involved.)
+  2. Inside custom Python/R scripts, emit `evidence.json` via `kit/ev.py`, `kit/ev.R`, or `kit/bio_seq.py`, then ingest atomically via `record(file="evidence.json")`. After `medstat_run`, or an `omicstat` run, hand the run id to `record(file="<run id>")` (`omicstat:<run id>` for omicstat): it reads the full-precision tables, never the rounded preview. A medstat run is only recordable when it was given reader `labels`, `var-meta` (label, unit, scale of every variable) and a `study_contract`; ask for whatever is missing instead of inventing it.
+  3. Query literature in **English** via `find(query="...")` and `find(module="...")`; anchor verbatim claims with immutable passage locators (`S12¶41`) via `read(...)`.
+  4. Before delivering any `.docx`, `.pptx`, `.tex`, or `.md` draft, run `check(target="...", report=true)` (and `against=["final.docx"]` when checking slides/summaries against an authoritative manuscript) and resolve every discrepancy.
+- **Science layer vs. journal layer separation**: `medstat` and `omicstat` enforce statistical validity, assumption checks, and M09 figure gates. Never bypass a blocking QC rule to force narrative text; fix the model specification or report diagnostic limitations honestly. Keep journal house-style formatting strictly decoupled until submission time.
+- **Anti-AI prose in manuscripts**: Write clear, direct scientific prose. In Results, state the direction, magnitude, and exact ledger-backed estimates (who compared with whom) without repetitive filler adjectives or empty "statistically significant" padding.
+- **Unbiased red-teaming (`no-anchor`)**: When delegating reviews or second opinions to subagents or external models (`critique.py`), hand over raw evidence, data schemas, and a high bar—never telegraph your own hunches or desired conclusions.
+
+## Shared High-Dimensional Memory (`engram` MCP)
+
+All sessions share one local conformal semantic + LOO-MDL memory (`engram` MCP).
+- **Recall**: When touching any memory-recognized name listed in the radar below, project history, advisor preferences, or local environment pitfalls, call `mem_recall(query)` first (`mem_inspect(id)` for full card lineage; if `mem_recall` replies `没有`, move on immediately without retrying).
+- **Write**: When a durable methodological decision, verbatim user/advisor taste quote, verified gotcha, or major project handoff state lands (still true in 30 days, not derivable from code or `git log`), save it immediately via `mem_remember(...)` (pick `kind` by content: fact/taste/decision, state, howto/rule/gotcha; the receipt lists older cards on the same matter, retire the outdated ones with `mem_forget(id, replaced_by=...)`; `supersedes=old_id` to replace outdated cards atomically, or `mem_forget(id)` to archive). Never maintain sprawling markdown diary files.
+
+@<SCI_INFRA_ROOT>/state/engram/now.md

@@ -1,0 +1,37 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "muscat-pseudobulk",
+  "module_version": "1.0.0",
+  "code_hashes": {
+    "skills/muscat-pseudobulk/scripts/muscat_pseudobulk_audit.R": "2a53113013b764dbf99f571a873048da3e9f4978f0fad7ac9c76b27f202a7e58",
+    "skills/muscat-pseudobulk/scripts/muscat_pseudobulk_core.R": "1f788dbdd8bbc413382df0f289f50b0704b4f8cbf27fad441b5b24799b46709a",
+    "skills/muscat-pseudobulk/scripts/run_muscat_pseudobulk.R": "f6dc39faf0ffc4f3a98bb6595a23859d834df06ce98b976a6f3b5d10e5d13739",
+    "skills/muscat-pseudobulk/scripts/calls_registry.json": "6bf0e0d12a3607e861b7dd2ced9495358b1d20713f6d3f4cb4beb4589e2216f1",
+    "skills/muscat-pseudobulk/tests/golden_manifest.csv": "ca0fc060bde58a12d75ec6e36a3016825ae76e2cee983c31a87d99f6aca7348b"
+  },
+  "doc_hashes": {
+    "skills/muscat-pseudobulk/SKILL.md": "52f0ee8e5366bcf22cf2de21d9639bf802168233e65e123d2499665d8a1b5810",
+    "skills/muscat-pseudobulk/references/methods-template.md": "7611edbc1918e7b4e00ce39fabfbf4d0384ed03e9ea56eb10edabd13a9571d60",
+    "skills/muscat-pseudobulk/references/options.md": "00766bb5c9c1ce5a59ddf9a52f720fbeee3a35b82795f5ec6a1ada5d08fb3c2a",
+    "skills/muscat-pseudobulk/tests/fixtures/make_kang.R": "836167ffcbd4d252431c46bf5ae40aa1e6379c1168f1f5997b9f925474cded0c",
+    "skills/muscat-pseudobulk/tests/run_smoke_test.R": "e52a3675af4fa54c1af29834691a404cf2001ce75d700fbf118c27ad0f037337",
+    "acceptance/exemplars/muscat-pseudobulk/PACK.md": "761e2ca6c252eeef8601c19e79808bec29f182da80dfe3555fd911da65a473e2"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "muscat": "1.26.0"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

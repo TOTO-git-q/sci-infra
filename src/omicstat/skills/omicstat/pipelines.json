@@ -1,0 +1,6521 @@
+{
+ "schema": "omicstat.pipelines.v1",
+ "generated_by": "tools/build_pipelines.py",
+ "evidence": {
+  "source": "omicstat-corpus/exports/convergence_analytics.json",
+  "sha256": "42e906a414338581d7dddc13df3c08229ad5c1d8f7d3b57935b0e6cbd576cab3",
+  "papers": 797,
+  "extracted_pipelines": 2459,
+  "canonical_pipelines": 64,
+  "by_modality": {
+   "scrnaseq": 516,
+   "bulk_rnaseq": 500,
+   "bench_stats": 341,
+   "atac_chip": 184,
+   "spatial": 165,
+   "proteomics": 155,
+   "clinical_survival": 112,
+   "genomics_wes_wgs": 111,
+   "other": 102,
+   "lipidomics_metabolomics": 85,
+   "multiomics": 76,
+   "methylation": 65,
+   "microbiome": 47
+  },
+  "tool_counts": {
+   "source": "omicstat-corpus/pipeline_corpus.sqlite",
+   "sha256": "1406b58ef53e6809f9fb652f6ad5a568d55e553aa34901f694b57e25dec13f55",
+   "modules": [
+    "chipseeker-chromatin",
+    "decontx-ambient",
+    "omicstat-intensity-diff",
+    "scdblfinder-doublets",
+    "spatial-deconv"
+   ]
+  }
+ },
+ "conventions": {
+  "step": "module = default executable choice; alternatives = installed peers; planned = v2 gap modules; candidates = built modules not yet accepted (not routed; development mode only); upstream = work done before omicstat (FASTQ, alignment, calling); optional = context-dependent",
+  "edge.mode": "from_run = typed --from-run handoff (via = handoff object); file = a table passed as an ordinary input flag; co_occurrence = used in the same papers, no data handoff",
+  "empirical_count": "number of corpus pipelines containing that ordered module pair"
+ },
+ "planned_modules": {
+  "diffbind-peaks": {
+   "stage": "peak_motif_chromatin",
+   "tools": [
+    "diffbind",
+    "deseq2",
+    "edger"
+   ],
+   "note": "differential binding/accessibility from consensus peaks plus read counts",
+   "status": "planned_v2",
+   "uncovered_tool_count": 172
+  },
+  "signac-chromatin": {
+   "stage": "peak_motif_chromatin",
+   "tools": [
+    "signac",
+    "archr"
+   ],
+   "note": "single-cell ATAC / multiome chromatin assay",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "seurat-spatial": {
+   "stage": "qc",
+   "tools": [
+    "seurat",
+    "scanpy",
+    "squidpy"
+   ],
+   "note": "spot/cell QC, normalization and spatial domains",
+   "status": "planned_v2",
+   "uncovered_tool_count": 362
+  },
+  "dep-normalize": {
+   "stage": "normalization",
+   "tools": [
+    "dep",
+    "perseus",
+    "vsn"
+   ],
+   "note": "proteomics filtering, normalization and declared imputation",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "minfi-methylation": {
+   "stage": "normalization",
+   "tools": [
+    "minfi",
+    "champ",
+    "sesame"
+   ],
+   "note": "methylation array QC, normalization and M/beta values",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "dss-dmr": {
+   "stage": "differential_expr",
+   "tools": [
+    "dss",
+    "methylkit",
+    "dmrcate"
+   ],
+   "note": "differentially methylated loci/regions",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "velocity-fate": {
+   "stage": "trajectory_velocity",
+   "tools": [
+    "scvelo",
+    "cellrank"
+   ],
+   "note": "RNA velocity and fate probabilities",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "scenic-grn": {
+   "stage": "network_coexpr",
+   "tools": [
+    "scenic",
+    "scenic+",
+    "pyscenic"
+   ],
+   "note": "regulon inference and activity",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "metabo-normalize": {
+   "stage": "normalization",
+   "tools": [
+    "metaboanalyst"
+   ],
+   "note": "metabolite/lipid normalization, transformation, scaling and imputation",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "phyloseq-diversity": {
+   "stage": "statistical_modeling",
+   "tools": [
+    "vegan",
+    "phyloseq"
+   ],
+   "note": "alpha/beta diversity and PERMANOVA",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  },
+  "ancombc-diff": {
+   "stage": "differential_expr",
+   "tools": [
+    "ancombc",
+    "lefse",
+    "maaslin2",
+    "aldex2"
+   ],
+   "note": "compositional differential abundance",
+   "status": "planned_v2",
+   "uncovered_tool_count": 0
+  }
+ },
+ "candidate_modules": {
+  "omicstat-intensity-diff": {
+   "status": "candidate",
+   "routed": false,
+   "tools": [
+    "limma",
+    "moderated-t-test",
+    "welch-t-test",
+    "unpaired-heteroscedastic-t-test"
+   ],
+   "note": "two-group limma-trend or Welch test on an intensity matrix",
+   "corpus_pipelines": 40
+  },
+  "spatial-deconv": {
+   "status": "candidate",
+   "routed": false,
+   "tools": [
+    "spacexr",
+    "rctd"
+   ],
+   "note": "cell-type composition of spatial spots (RCTD)",
+   "corpus_pipelines": 17
+  }
+ },
+ "pipelines": [
+  {
+   "id": "CP-001-scrnaseq-core/seurat",
+   "modality": "scrnaseq",
+   "title": "scRNA-seq, Seurat lane (Seurat objects or a stated Seurat preference)",
+   "paper_count": 516,
+   "corpus_topology": "qc(seurat/scanpy) -> doublet(doubletfinder/scdblfinder) -> norm(seurat/sctransform) -> integ(harmony/seurat) -> cluster(seurat/scanpy) -> annot(seurat/singler) -> de(seurat/deseq2) -> enrich(clusterprofiler/seurat) -> stat(speckle/wilcoxon) -> traj(monocle3/slingshot) -> comm(cellchat/cellphonedb)",
+   "top_tests": [
+    [
+     "wilcoxon",
+     75
+    ],
+    [
+     "wilcoxon rank sum test",
+     17
+    ],
+    [
+     "spearman correlation",
+     12
+    ],
+    [
+     "mast",
+     11
+    ],
+    [
+     "pearson correlation",
+     11
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     19
+    ],
+    [
+     "benjamini-hochberg fdr",
+     8
+    ],
+    [
+     "bonferroni correction",
+     6
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "empty_droplets",
+     "module": "dropletutils-emptydrops",
+     "optional": true,
+     "note": "only for unfiltered (raw) droplet matrices"
+    },
+    {
+     "stage": "doublet_ambient",
+     "alternatives": [
+      "scdblfinder-doublets",
+      "decontx-ambient"
+     ],
+     "optional": true,
+     "note": "doublet calls and ambient-RNA correction read the raw counts of one library"
+    },
+    {
+     "stage": "qc",
+     "module": "seurat-qc"
+    },
+    {
+     "stage": "normalization_cluster",
+     "module": "seurat-cluster",
+     "note": "--normalization LogNormalize or SCTransform"
+    },
+    {
+     "stage": "batch_integration",
+     "module": "seurat-integrate",
+     "optional": true,
+     "note": "multiple batches; Harmony"
+    },
+    {
+     "stage": "annotation",
+     "module": "singler-annotate",
+     "alternatives": [
+      "seurat-modulescore"
+     ]
+    },
+    {
+     "stage": "markers",
+     "module": "seurat-markers",
+     "note": "descriptive cluster markers, not condition inference"
+    },
+    {
+     "stage": "enrichment",
+     "module": "clusterprofiler-ora",
+     "alternatives": [
+      "fgsea-prerank"
+     ],
+     "optional": true
+    },
+    {
+     "stage": "condition_de",
+     "module": "muscat-pseudobulk",
+     "optional": true,
+     "note": "samples are the replicates"
+    },
+    {
+     "stage": "proportions",
+     "module": "speckle-propeller",
+     "optional": true
+    },
+    {
+     "stage": "trajectory",
+     "module": "monocle3-trajectory",
+     "optional": true
+    },
+    {
+     "stage": "communication",
+     "module": "cellchat-communication",
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "seurat-qc",
+     "to": "seurat-cluster",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 153
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "seurat-integrate",
+     "mode": "from_run",
+     "via": "Seurat"
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 33
+    },
+    {
+     "from": "seurat-integrate",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "Seurat"
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "seurat-modulescore",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 23
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "seurat-markers",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 170
+    },
+    {
+     "from": "singler-annotate",
+     "to": "seurat-markers",
+     "mode": "from_run",
+     "via": "SingleCellExperiment",
+     "empirical_count": 13
+    },
+    {
+     "from": "seurat-markers",
+     "to": "clusterprofiler-ora",
+     "mode": "file",
+     "artifact": "marker table filtered to one cluster's gene list",
+     "empirical_count": 40
+    },
+    {
+     "from": "seurat-markers",
+     "to": "fgsea-prerank",
+     "mode": "file",
+     "artifact": "one cluster's full ranked marker statistic",
+     "empirical_count": 11
+    },
+    {
+     "from": "singler-annotate",
+     "to": "muscat-pseudobulk",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "singler-annotate",
+     "to": "speckle-propeller",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "monocle3-trajectory",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 12
+    },
+    {
+     "from": "singler-annotate",
+     "to": "cellchat-communication",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    }
+   ]
+  },
+  {
+   "id": "CP-001-scrnaseq-core/bioconductor",
+   "modality": "scrnaseq",
+   "title": "scRNA-seq, Bioconductor lane (SingleCellExperiment)",
+   "paper_count": 516,
+   "corpus_topology": "qc(seurat/scanpy) -> doublet(doubletfinder/scdblfinder) -> norm(seurat/sctransform) -> integ(harmony/seurat) -> cluster(seurat/scanpy) -> annot(seurat/singler) -> de(seurat/deseq2) -> enrich(clusterprofiler/seurat) -> stat(speckle/wilcoxon) -> traj(monocle3/slingshot) -> comm(cellchat/cellphonedb)",
+   "top_tests": [
+    [
+     "wilcoxon",
+     75
+    ],
+    [
+     "wilcoxon rank sum test",
+     17
+    ],
+    [
+     "spearman correlation",
+     12
+    ],
+    [
+     "mast",
+     11
+    ],
+    [
+     "pearson correlation",
+     11
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     19
+    ],
+    [
+     "benjamini-hochberg fdr",
+     8
+    ],
+    [
+     "bonferroni correction",
+     6
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "empty_droplets",
+     "module": "dropletutils-emptydrops",
+     "optional": true,
+     "note": "only for unfiltered droplet matrices"
+    },
+    {
+     "stage": "doublet_ambient",
+     "alternatives": [
+      "scdblfinder-doublets",
+      "decontx-ambient"
+     ],
+     "optional": true,
+     "note": "doublet calls and ambient-RNA correction read the raw counts of one library"
+    },
+    {
+     "stage": "qc",
+     "module": "scater-qc"
+    },
+    {
+     "stage": "normalization_cluster",
+     "module": "scran-cluster"
+    },
+    {
+     "stage": "batch_integration",
+     "module": "batchelor-integrate",
+     "optional": true
+    },
+    {
+     "stage": "annotation",
+     "module": "singler-annotate"
+    },
+    {
+     "stage": "markers",
+     "module": "scran-markers"
+    },
+    {
+     "stage": "scores",
+     "module": "aucell-score",
+     "optional": true
+    },
+    {
+     "stage": "condition_de",
+     "module": "muscat-pseudobulk",
+     "optional": true
+    },
+    {
+     "stage": "proportions",
+     "module": "speckle-propeller",
+     "optional": true
+    },
+    {
+     "stage": "trajectory",
+     "module": "slingshot-trajectory",
+     "optional": true
+    },
+    {
+     "stage": "communication",
+     "module": "cellchat-communication",
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "dropletutils-emptydrops",
+     "to": "scater-qc",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "scater-qc",
+     "to": "scran-cluster",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "scran-cluster",
+     "to": "batchelor-integrate",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "scran-cluster",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "batchelor-integrate",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "singler-annotate",
+     "to": "scran-markers",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "singler-annotate",
+     "to": "muscat-pseudobulk",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "singler-annotate",
+     "to": "speckle-propeller",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    },
+    {
+     "from": "scran-cluster",
+     "to": "slingshot-trajectory",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    }
+   ]
+  },
+  {
+   "id": "CP-001-scrnaseq-core/scverse",
+   "modality": "scrnaseq",
+   "title": "scRNA-seq, scverse lane (AnnData / .h5ad)",
+   "paper_count": 516,
+   "corpus_topology": "qc(seurat/scanpy) -> doublet(doubletfinder/scdblfinder) -> norm(seurat/sctransform) -> integ(harmony/seurat) -> cluster(seurat/scanpy) -> annot(seurat/singler) -> de(seurat/deseq2) -> enrich(clusterprofiler/seurat) -> stat(speckle/wilcoxon) -> traj(monocle3/slingshot) -> comm(cellchat/cellphonedb)",
+   "top_tests": [
+    [
+     "wilcoxon",
+     75
+    ],
+    [
+     "wilcoxon rank sum test",
+     17
+    ],
+    [
+     "spearman correlation",
+     12
+    ],
+    [
+     "mast",
+     11
+    ],
+    [
+     "pearson correlation",
+     11
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     19
+    ],
+    [
+     "benjamini-hochberg fdr",
+     8
+    ],
+    [
+     "bonferroni correction",
+     6
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "doublet_ambient",
+     "alternatives": [
+      "scdblfinder-doublets",
+      "decontx-ambient"
+     ],
+     "optional": true,
+     "note": "doublet calls and ambient-RNA correction read the raw counts of one library"
+    },
+    {
+     "stage": "qc",
+     "module": "scanpy-qc"
+    },
+    {
+     "stage": "normalization_cluster",
+     "module": "scanpy-cluster"
+    },
+    {
+     "stage": "batch_integration",
+     "module": "scvi-integrate",
+     "optional": true
+    },
+    {
+     "stage": "annotation",
+     "module": "scanpy-annotate",
+     "alternatives": [
+      "scanvi-annotate",
+      "singler-annotate"
+     ]
+    },
+    {
+     "stage": "markers",
+     "module": "scanpy-markers"
+    },
+    {
+     "stage": "condition_de",
+     "module": "muscat-pseudobulk",
+     "optional": true,
+     "note": "through singler-annotate (neutral back end)"
+    },
+    {
+     "stage": "trajectory",
+     "planned": [
+      "velocity-fate"
+     ],
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "scanpy-qc",
+     "to": "scanpy-cluster",
+     "mode": "from_run",
+     "via": "AnnData",
+     "empirical_count": 47
+    },
+    {
+     "from": "scanpy-cluster",
+     "to": "scvi-integrate",
+     "mode": "from_run",
+     "via": "AnnData"
+    },
+    {
+     "from": "scanpy-cluster",
+     "to": "scanpy-annotate",
+     "mode": "from_run",
+     "via": "AnnData",
+     "empirical_count": 13
+    },
+    {
+     "from": "scvi-integrate",
+     "to": "scanvi-annotate",
+     "mode": "from_run",
+     "via": "AnnData"
+    },
+    {
+     "from": "scvi-integrate",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "AnnData"
+    },
+    {
+     "from": "scanpy-cluster",
+     "to": "scanpy-markers",
+     "mode": "from_run",
+     "via": "AnnData",
+     "empirical_count": 26
+    },
+    {
+     "from": "singler-annotate",
+     "to": "muscat-pseudobulk",
+     "mode": "from_run",
+     "via": "SingleCellExperiment"
+    }
+   ]
+  },
+  {
+   "id": "CP-006-bulk_rnaseq-core",
+   "modality": "bulk_rnaseq",
+   "title": "Bulk RNA-seq from a gene x sample count matrix",
+   "paper_count": 500,
+   "corpus_topology": "qc(fastqc/trimmomatic) -> de(deseq2/edger) -> norm(edger/deseq2) -> cluster(pca/deseq2) -> deconv(cibersortx/immunedeconv) -> enrich(clusterprofiler/gsea) -> stat(r/wilcoxon)",
+   "top_tests": [
+    [
+     "deseq2 differential expression",
+     53
+    ],
+    [
+     "deseq2",
+     35
+    ],
+    [
+     "deseq2 wald test",
+     24
+    ],
+    [
+     "gsea",
+     22
+    ],
+    [
+     "pearson correlation",
+     19
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "fdr < 0.05",
+     21
+    ],
+    [
+     "benjamini-hochberg fdr",
+     15
+    ],
+    [
+     "benjamini-hochberg",
+     13
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "read_qc_quantification",
+     "upstream": "FASTQ QC, trimming, alignment/quantification (fastqc, trimmomatic, STAR, salmon)"
+    },
+    {
+     "stage": "qc",
+     "module": "deseq2-qc"
+    },
+    {
+     "stage": "batch",
+     "module": "sva-batch",
+     "optional": true,
+     "note": "surrogate variables or batch as a design covariate"
+    },
+    {
+     "stage": "differential_expr",
+     "module": "deseq2-wald",
+     "alternatives": [
+      "edger-qlf",
+      "limma-voom",
+      "deseq2-lrt"
+     ]
+    },
+    {
+     "stage": "enrichment",
+     "module": "clusterprofiler-ora",
+     "alternatives": [
+      "clusterprofiler-gsea",
+      "fgsea-prerank"
+     ]
+    },
+    {
+     "stage": "pathway_scores",
+     "module": "gsva-score",
+     "optional": true
+    },
+    {
+     "stage": "deconvolution",
+     "module": "immunedeconv-infiltration",
+     "optional": true,
+     "note": "human TPM supplied separately"
+    },
+    {
+     "stage": "network",
+     "module": "wgcna-network",
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "deseq2-qc",
+     "to": "deseq2-wald",
+     "mode": "from_run",
+     "via": "count_matrix",
+     "empirical_count": 11
+    },
+    {
+     "from": "deseq2-qc",
+     "to": "edger-qlf",
+     "mode": "from_run",
+     "via": "count_matrix"
+    },
+    {
+     "from": "deseq2-qc",
+     "to": "limma-voom",
+     "mode": "from_run",
+     "via": "count_matrix"
+    },
+    {
+     "from": "deseq2-qc",
+     "to": "deseq2-lrt",
+     "mode": "from_run",
+     "via": "count_matrix"
+    },
+    {
+     "from": "sva-batch",
+     "to": "deseq2-wald",
+     "mode": "from_run",
+     "via": "sample_table",
+     "empirical_count": 13
+    },
+    {
+     "from": "deseq2-wald",
+     "to": "clusterprofiler-ora",
+     "mode": "from_run",
+     "via": "feature_table",
+     "empirical_count": 42
+    },
+    {
+     "from": "edger-qlf",
+     "to": "clusterprofiler-ora",
+     "mode": "from_run",
+     "via": "feature_table"
+    },
+    {
+     "from": "deseq2-wald",
+     "to": "clusterprofiler-gsea",
+     "mode": "from_run",
+     "via": "ranked_list",
+     "empirical_count": 15
+    },
+    {
+     "from": "deseq2-wald",
+     "to": "fgsea-prerank",
+     "mode": "from_run",
+     "via": "ranked_list",
+     "empirical_count": 26
+    },
+    {
+     "from": "deseq2-wald",
+     "to": "gsva-score",
+     "mode": "from_run",
+     "via": "expression_matrix"
+    },
+    {
+     "from": "deseq2-qc",
+     "to": "wgcna-network",
+     "mode": "from_run",
+     "via": "expression_matrix"
+    }
+   ]
+  },
+  {
+   "id": "CP-011-bench_stats-core",
+   "modality": "bench_stats",
+   "title": "Laboratory statistics (qPCR, assays, dose-response)",
+   "paper_count": 341,
+   "corpus_topology": "norm(ddct/2-ddct) -> stat(graphpad-prism/anova)",
+   "top_tests": [
+    [
+     "anova",
+     143
+    ],
+    [
+     "wilcoxon",
+     34
+    ],
+    [
+     "unpaired two-tailed student's t-test",
+     27
+    ],
+    [
+     "kruskal-wallis",
+     26
+    ],
+    [
+     "t-test",
+     24
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "tukey's post hoc test",
+     6
+    ],
+    [
+     "tukey's multiple comparison test",
+     3
+    ],
+    [
+     "tukey's multiple-comparisons test",
+     3
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "design",
+     "module": "omicstat-samplesize",
+     "optional": true,
+     "note": "a priori, before data collection"
+    },
+    {
+     "stage": "normalization",
+     "module": "omicstat-ddct",
+     "optional": true,
+     "note": "qPCR Ct only"
+    },
+    {
+     "stage": "statistical_modeling",
+     "module": "omicstat-groupcompare",
+     "alternatives": [
+      "lme4-lmm",
+      "drc-dose",
+      "drc-calibrate",
+      "nlme-dose",
+      "omicstat-agreement",
+      "proc-roc"
+     ]
+    },
+    {
+     "stage": "contrasts",
+     "module": "emmeans-contrast",
+     "optional": true,
+     "note": "after lme4-lmm"
+    }
+   ],
+   "edges": [
+    {
+     "from": "omicstat-ddct",
+     "to": "omicstat-groupcompare",
+     "mode": "file",
+     "artifact": "per-biological-unit relative expression table",
+     "empirical_count": 14
+    },
+    {
+     "from": "lme4-lmm",
+     "to": "emmeans-contrast",
+     "mode": "from_run",
+     "via": "development_lmerMod"
+    }
+   ]
+  },
+  {
+   "id": "CP-016-atac_chip-core",
+   "modality": "atac_chip",
+   "title": "ATAC-seq / ChIP-seq from called peaks",
+   "paper_count": 184,
+   "corpus_topology": "qc(picard/samtools) -> cluster(signac/archr) -> integ(harmony/signac) -> norm(deeptools/signac) -> chrom(macs2/3/homer) -> de(deseq2/edger) -> enrich(clusterprofiler/great) -> annot(chipseeker/archr)",
+   "top_tests": [
+    [
+     "homer motif enrichment",
+     5
+    ],
+    [
+     "deseq2 test",
+     3
+    ],
+    [
+     "diffbind differential binding",
+     3
+    ],
+    [
+     "diffbind differential peak analysis",
+     3
+    ],
+    [
+     "pearson correlation",
+     3
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "fdr < 0.05",
+     7
+    ],
+    [
+     "benjamini-hochberg fdr",
+     5
+    ],
+    [
+     "fdr < 0.01",
+     3
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "read_qc_alignment",
+     "upstream": "read QC, alignment, duplicate removal (picard, samtools)"
+    },
+    {
+     "stage": "peak_calling",
+     "upstream": "peak calling and motifs (macs2/3, homer)"
+    },
+    {
+     "stage": "differential_binding",
+     "module": "edger-qlf",
+     "alternatives": [
+      "deseq2-wald"
+     ],
+     "planned": [
+      "diffbind-peaks"
+     ],
+     "note": "a user-supplied peak x sample count matrix is an ordinary count matrix"
+    },
+    {
+     "stage": "annotation",
+     "alternatives": [
+      "chipseeker-chromatin"
+     ],
+     "note": "peaks annotated against a declared hg38 or mm10 genome"
+    },
+    {
+     "stage": "enrichment",
+     "module": "clusterprofiler-ora",
+     "optional": true,
+     "note": "genes assigned to differential peaks"
+    },
+    {
+     "stage": "single_cell_chromatin",
+     "planned": [
+      "signac-chromatin"
+     ],
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "edger-qlf",
+     "to": "clusterprofiler-ora",
+     "mode": "file",
+     "artifact": "genes nearest to differential peaks (user annotation)"
+    }
+   ]
+  },
+  {
+   "id": "CP-021-spatial-core",
+   "modality": "spatial",
+   "title": "Spatial transcriptomics (spots / cells with coordinates)",
+   "paper_count": 165,
+   "corpus_topology": "norm(sctransform/scanpy) -> qc(seurat/scanpy) -> cluster(seurat/scanpy) -> deconv(cell2location/spacexr) -> annot(seurat/scanpy) -> integ(harmony/seurat) -> de(seurat/scanpy) -> stat(wilcoxon/lme4) -> comm(cellchat/commot) -> enrich(clusterprofiler/fgsea)",
+   "top_tests": [
+    [
+     "wilcoxon",
+     19
+    ],
+    [
+     "fisher's exact test",
+     4
+    ],
+    [
+     "spearman correlation",
+     4
+    ],
+    [
+     "two-sided mann-whitney u test",
+     3
+    ],
+    [
+     "deseq2",
+     2
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     3
+    ],
+    [
+     "fdr < 0.05",
+     3
+    ],
+    [
+     "benjamini-hochberg correction",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "qc_cluster",
+     "planned": [
+      "seurat-spatial"
+     ]
+    },
+    {
+     "stage": "deconvolution",
+     "candidates": [
+      "spatial-deconv"
+     ],
+     "note": "RCTD against a labelled single-cell reference"
+    },
+    {
+     "stage": "region_scores",
+     "module": "seurat-modulescore",
+     "optional": true,
+     "note": "non-spatial Seurat object only"
+    },
+    {
+     "stage": "enrichment",
+     "module": "fgsea-prerank",
+     "alternatives": [
+      "clusterprofiler-ora"
+     ],
+     "optional": true
+    }
+   ],
+   "edges": []
+  },
+  {
+   "id": "CP-026-proteomics-core",
+   "modality": "proteomics",
+   "title": "Proteomics (feature-level or protein-level intensities)",
+   "paper_count": 155,
+   "corpus_topology": "qc(r/dep) -> norm(dep/perseus) -> de(limma/perseus) -> stat(logistic-regression/wilcoxon) -> enrich(clusterprofiler/gsea) -> cluster(consensusclusterplus/pca)",
+   "top_tests": [
+    [
+     "t-test",
+     8
+    ],
+    [
+     "limma",
+     6
+    ],
+    [
+     "pearson correlation",
+     6
+    ],
+    [
+     "gsea",
+     4
+    ],
+    [
+     "kruskal-wallis",
+     4
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     10
+    ],
+    [
+     "adjusted p-value < 0.05",
+     3
+    ],
+    [
+     "fdr < 0.05",
+     3
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "qc_normalization",
+     "planned": [
+      "dep-normalize"
+     ]
+    },
+    {
+     "stage": "differential_expr",
+     "module": "msstats-diff",
+     "alternatives": [
+      "proda-diff",
+      "limma-array"
+     ],
+     "candidates": [
+      "omicstat-intensity-diff"
+     ],
+     "note": "omicstat-intensity-diff for a protein-level intensity matrix with one two-group contrast"
+    },
+    {
+     "stage": "targeted_tests",
+     "module": "omicstat-groupcompare",
+     "optional": true,
+     "note": "a few prespecified proteins"
+    },
+    {
+     "stage": "enrichment",
+     "module": "clusterprofiler-ora",
+     "alternatives": [
+      "fgsea-prerank"
+     ]
+    }
+   ],
+   "edges": [
+    {
+     "from": "msstats-diff",
+     "to": "clusterprofiler-ora",
+     "mode": "from_run",
+     "via": "feature_table"
+    },
+    {
+     "from": "proda-diff",
+     "to": "clusterprofiler-ora",
+     "mode": "from_run",
+     "via": "feature_table"
+    }
+   ]
+  },
+  {
+   "id": "CP-031-clinical_survival-core",
+   "modality": "clinical_survival",
+   "title": "Expression-linked survival and prognostic signatures",
+   "paper_count": 112,
+   "corpus_topology": "surv(survival/cox-proportional-hazards) -> enrich(gsva/ssgsea) -> stat(linear-regression/anova)",
+   "top_tests": [
+    [
+     "log-rank test",
+     43
+    ],
+    [
+     "cox proportional hazards regression",
+     22
+    ],
+    [
+     "fisher's exact test",
+     13
+    ],
+    [
+     "kruskal-wallis",
+     10
+    ],
+    [
+     "wilcoxon",
+     10
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg fdr",
+     2
+    ],
+    [
+     "benjamini-hochberg fdr correction",
+     2
+    ],
+    [
+     "fdr < 0.05",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "expression",
+     "module": "deseq2-qc",
+     "optional": true,
+     "note": "or any verified expression_matrix handoff"
+    },
+    {
+     "stage": "signature_scores",
+     "module": "gsva-score",
+     "optional": true
+    },
+    {
+     "stage": "survival_prognostic",
+     "module": "survival-expr",
+     "alternatives": [
+      "glmnet-coxsig"
+     ]
+    },
+    {
+     "stage": "discrimination",
+     "module": "proc-roc",
+     "optional": true
+    },
+    {
+     "stage": "group_tests",
+     "module": "omicstat-groupcompare",
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "deseq2-qc",
+     "to": "survival-expr",
+     "mode": "from_run",
+     "via": "expression_matrix"
+    },
+    {
+     "from": "deseq2-qc",
+     "to": "glmnet-coxsig",
+     "mode": "from_run",
+     "via": "expression_matrix"
+    },
+    {
+     "from": "gsva-score",
+     "to": "survival-expr",
+     "mode": "file",
+     "artifact": "per-sample pathway score table",
+     "empirical_count": 12
+    }
+   ]
+  },
+  {
+   "id": "CP-036-genomics_wes_wgs-core",
+   "modality": "genomics_wes_wgs",
+   "title": "Somatic mutations from WES/WGS",
+   "paper_count": 111,
+   "corpus_topology": "qc(picard/samtools) -> var(mutect2/gatk) -> stat(wilcoxon/fisher-exact-test) -> annot(annovar/vep)",
+   "top_tests": [
+    [
+     "fisher's exact test",
+     6
+    ],
+    [
+     "log-rank test",
+     3
+    ],
+    [
+     "linear mixed-effects regression",
+     2
+    ],
+    [
+     "two-sided fisher's exact test",
+     2
+    ],
+    [
+     "two-sided wilcoxon rank-sum test",
+     2
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg fdr",
+     3
+    ],
+    [
+     "benjamini-hochberg fdr for maftools",
+     1
+    ],
+    [
+     "false discovery rate (fdr < 0.1) ac",
+     1
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "read_qc_alignment",
+     "upstream": "read QC and alignment (picard, samtools, BWA)"
+    },
+    {
+     "stage": "variant_calling_annotation",
+     "upstream": "variant calling and annotation (Mutect2, GATK, VEP, ANNOVAR)"
+    },
+    {
+     "stage": "mutation_landscape",
+     "module": "maftools-landscape",
+     "note": "annotated MAF with declared caller/build/filters"
+    }
+   ],
+   "edges": []
+  },
+  {
+   "id": "CP-041-other-core",
+   "modality": "other",
+   "title": "Other count-based or assay-level designs (CRISPR screens, Hi-C, MPRA, flow)",
+   "paper_count": 102,
+   "corpus_topology": "qc(umi-tools/cutadapt) -> de(deseq2/limma) -> norm(deeptools/juicer) -> stat(graphpad-prism/mageck) -> enrich(fgsea/gsva) -> chrom(homer/macs2/3)",
+   "top_tests": [
+    [
+     "wilcoxon",
+     3
+    ],
+    [
+     "anova",
+     2
+    ],
+    [
+     "mann-whitney test",
+     2
+    ],
+    [
+     "deseq2 wald statistic for differential hi-c signal",
+     1
+    ],
+    [
+     "mpramodel linear/negative binomial activity and allelic skew test",
+     1
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "fdr < 0.05",
+     5
+    ],
+    [
+     "benjamini-hochberg fdr",
+     3
+    ],
+    [
+     "1% gfdr (log2fc) and 10% gfdr (log2",
+     1
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "preprocessing",
+     "upstream": "assay-specific preprocessing (umi-tools, cutadapt, juicer, flowjo)"
+    },
+    {
+     "stage": "differential",
+     "module": "deseq2-wald",
+     "alternatives": [
+      "edger-qlf"
+     ],
+     "optional": true,
+     "note": "count matrices only"
+    },
+    {
+     "stage": "statistical_modeling",
+     "module": "omicstat-groupcompare",
+     "optional": true
+    },
+    {
+     "stage": "pathway_scores",
+     "module": "gsva-score",
+     "optional": true
+    }
+   ],
+   "edges": []
+  },
+  {
+   "id": "CP-046-lipidomics_metabolomics-core",
+   "modality": "lipidomics_metabolomics",
+   "title": "Lipidomics / metabolomics intensity tables",
+   "paper_count": 85,
+   "corpus_topology": "qc(qc-filtering-imputation/graphpad-prism) -> norm(metaboanalyst/unspecified) -> annot(lipidsearch/progenesis-qi) -> de(limma/metaboanalyst) -> cluster(metaboanalyst/r-stats) -> stat(graphpad-prism/metaboanalyst) -> enrich(metaboanalyst/unspecified)",
+   "top_tests": [
+    [
+     "anova",
+     5
+    ],
+    [
+     "pearson correlation",
+     4
+    ],
+    [
+     "pca",
+     3
+    ],
+    [
+     "unpaired t-test",
+     3
+    ],
+    [
+     "wilcoxon",
+     3
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     2
+    ],
+    [
+     "benjamini-hochberg fdr correction",
+     2
+    ],
+    [
+     "benjamini-hochberg fdr (< 0.05) for",
+     1
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "identification",
+     "upstream": "peak picking and identification (LipidSearch, Progenesis QI, MS-DIAL)"
+    },
+    {
+     "stage": "normalization",
+     "planned": [
+      "metabo-normalize"
+     ]
+    },
+    {
+     "stage": "differential",
+     "module": "limma-array",
+     "alternatives": [
+      "omicstat-groupcompare"
+     ],
+     "candidates": [
+      "omicstat-intensity-diff"
+     ],
+     "note": "log-transformed normalized intensity matrix; omicstat-intensity-diff for a two-group intensity table with missing values; groupcompare for a few prespecified analytes"
+    },
+    {
+     "stage": "enrichment",
+     "module": "fgsea-prerank",
+     "optional": true,
+     "note": "--collection user with declared metabolite sets"
+    }
+   ],
+   "edges": [
+    {
+     "from": "limma-array",
+     "to": "fgsea-prerank",
+     "mode": "file",
+     "artifact": "ranked moderated statistics with metabolite identifiers"
+    }
+   ]
+  },
+  {
+   "id": "CP-051-multiomics-core",
+   "modality": "multiomics",
+   "title": "Single-cell multiome (RNA + chromatin) and paired assays",
+   "paper_count": 76,
+   "corpus_topology": "qc(seurat/signac) -> stat(r/spearman-correlation) -> doublet(scdblfinder/doubletfinder) -> norm(sctransform/seurat) -> de(seurat/deseq2) -> chrom(signac/macs2/3) -> cluster(seurat/signac) -> integ(seurat/harmony) -> enrich(clusterprofiler/gsva) -> annot(seurat/singler) -> net(scenic+/wgcna) -> traj(scvelo/monocle3)",
+   "top_tests": [
+    [
+     "spearman correlation",
+     3
+    ],
+    [
+     "wilcoxon",
+     3
+    ],
+    [
+     "clusterprofiler enrichgo",
+     2
+    ],
+    [
+     "gsea",
+     2
+    ],
+    [
+     "pearson correlation",
+     2
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg fdr",
+     2
+    ],
+    [
+     "fdr correction",
+     2
+    ],
+    [
+     "benjamini-hochberg procedure",
+     1
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "rna_qc",
+     "module": "seurat-qc"
+    },
+    {
+     "stage": "chromatin",
+     "planned": [
+      "signac-chromatin"
+     ]
+    },
+    {
+     "stage": "normalization_cluster",
+     "module": "seurat-cluster"
+    },
+    {
+     "stage": "batch_integration",
+     "module": "seurat-integrate",
+     "optional": true
+    },
+    {
+     "stage": "annotation",
+     "module": "singler-annotate"
+    },
+    {
+     "stage": "markers",
+     "module": "seurat-markers"
+    },
+    {
+     "stage": "regulons",
+     "module": "aucell-score",
+     "planned": [
+      "scenic-grn"
+     ],
+     "optional": true
+    },
+    {
+     "stage": "trajectory",
+     "module": "monocle3-trajectory",
+     "planned": [
+      "velocity-fate"
+     ],
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "seurat-qc",
+     "to": "seurat-cluster",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 153
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "seurat-integrate",
+     "mode": "from_run",
+     "via": "Seurat"
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "singler-annotate",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 33
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "seurat-markers",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 170
+    },
+    {
+     "from": "seurat-cluster",
+     "to": "monocle3-trajectory",
+     "mode": "from_run",
+     "via": "Seurat",
+     "empirical_count": 12
+    }
+   ]
+  },
+  {
+   "id": "CP-055-methylation-core",
+   "modality": "methylation",
+   "title": "DNA methylation (arrays or bisulfite sequencing)",
+   "paper_count": 65,
+   "corpus_topology": "qc(minfi/trim-galore) -> norm(minfi/champ) -> integ(limma/harmony) -> cluster(scanpy/pca) -> de(limma/dss) -> stat(r/fetal-brain-clock) -> annot(genomicranges/chipseeker) -> deconv(epidish/minfi) -> enrich(gprofiler/clusterprofiler)",
+   "top_tests": [
+    [
+     "two-sided fisher's exact test",
+     3
+    ],
+    [
+     "fisher's exact test (methylkit)",
+     2
+    ],
+    [
+     "linear model",
+     2
+    ],
+    [
+     "linear regression",
+     2
+    ],
+    [
+     "logistic regression",
+     2
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg",
+     3
+    ],
+    [
+     "benjamini-hochberg (fdr q < 0.05)",
+     2
+    ],
+    [
+     "benjamini-hochberg fdr (0.05)",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "qc_normalization",
+     "planned": [
+      "minfi-methylation"
+     ]
+    },
+    {
+     "stage": "batch",
+     "module": "sva-batch",
+     "optional": true
+    },
+    {
+     "stage": "differential",
+     "module": "limma-array",
+     "alternatives": [
+      "limma-dupcor"
+     ],
+     "planned": [
+      "dss-dmr"
+     ],
+     "note": "limma on M-values from a normalized array matrix"
+    },
+    {
+     "stage": "enrichment",
+     "module": "fgsea-prerank",
+     "alternatives": [
+      "clusterprofiler-ora"
+     ],
+     "optional": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "limma-array",
+     "to": "clusterprofiler-ora",
+     "mode": "file",
+     "artifact": "genes annotated to differentially methylated probes"
+    }
+   ]
+  },
+  {
+   "id": "CP-060-microbiome-core",
+   "modality": "microbiome",
+   "title": "Microbiome amplicon / shotgun abundance tables",
+   "paper_count": 47,
+   "corpus_topology": "qc(dada2/qiime2) -> annot(qiime2/dada2) -> cluster(qiime2/qiime) -> stat(vegan/phyloseq) -> de(lefse/deseq2) -> norm(zcompositions/qiime)",
+   "top_tests": [
+    [
+     "kruskal-wallis",
+     6
+    ],
+    [
+     "spearman correlation",
+     6
+    ],
+    [
+     "wilcoxon",
+     6
+    ],
+    [
+     "lefse",
+     5
+    ],
+    [
+     "permanova",
+     3
+    ]
+   ],
+   "top_multiple_testing": [
+    [
+     "benjamini-hochberg fdr (target q < ",
+     2
+    ],
+    [
+     "benjamini-hochberg correction acros",
+     1
+    ],
+    [
+     "benjamini-hochberg fdr < 0.05 (maas",
+     1
+    ]
+   ],
+   "steps": [
+    {
+     "stage": "asv_taxonomy",
+     "upstream": "denoising and taxonomy (DADA2, QIIME 2)"
+    },
+    {
+     "stage": "diversity",
+     "planned": [
+      "phyloseq-diversity"
+     ]
+    },
+    {
+     "stage": "alpha_diversity_tests",
+     "module": "omicstat-groupcompare",
+     "optional": true,
+     "note": "per-sample diversity index by group"
+    },
+    {
+     "stage": "differential_abundance",
+     "module": "deseq2-wald",
+     "planned": [
+      "ancombc-diff"
+     ],
+     "note": "count model only; compositional methods are planned"
+    }
+   ],
+   "edges": []
+  }
+ ],
+ "empirical_edges": [
+  {
+   "from": "seurat-cluster",
+   "to": "seurat-markers",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 170
+  },
+  {
+   "from": "seurat-qc",
+   "to": "seurat-cluster",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 153
+  },
+  {
+   "from": "seurat-integrate",
+   "to": "seurat-cluster",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 112
+  },
+  {
+   "from": "seurat-qc",
+   "to": "seurat-integrate",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 97
+  },
+  {
+   "from": "scanpy-qc",
+   "to": "scanpy-cluster",
+   "mode": "from_run",
+   "via": "AnnData",
+   "empirical_count": 47
+  },
+  {
+   "from": "deseq2-wald",
+   "to": "clusterprofiler-ora",
+   "mode": "from_run",
+   "via": "feature_table",
+   "empirical_count": 42
+  },
+  {
+   "from": "seurat-markers",
+   "to": "clusterprofiler-ora",
+   "mode": "file",
+   "artifact": "marker table filtered to one cluster's gene list",
+   "empirical_count": 40
+  },
+  {
+   "from": "seurat-cluster",
+   "to": "singler-annotate",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 33
+  },
+  {
+   "from": "scanpy-cluster",
+   "to": "scanpy-markers",
+   "mode": "from_run",
+   "via": "AnnData",
+   "empirical_count": 26
+  },
+  {
+   "from": "deseq2-wald",
+   "to": "fgsea-prerank",
+   "mode": "from_run",
+   "via": "ranked_list",
+   "empirical_count": 26
+  },
+  {
+   "from": "seurat-markers",
+   "to": "seurat-modulescore",
+   "mode": "file",
+   "artifact": "marker gene sets",
+   "empirical_count": 24
+  },
+  {
+   "from": "seurat-cluster",
+   "to": "seurat-modulescore",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 23
+  },
+  {
+   "from": "scanpy-qc",
+   "to": "scvi-integrate",
+   "mode": "from_run",
+   "via": "AnnData",
+   "empirical_count": 22
+  },
+  {
+   "from": "scvi-integrate",
+   "to": "scanpy-cluster",
+   "mode": "from_run",
+   "via": "AnnData",
+   "empirical_count": 22
+  },
+  {
+   "from": "seurat-markers",
+   "to": "cellchat-communication",
+   "mode": "co_occurrence",
+   "note": "same object family; CellChat reads the annotated object, not markers",
+   "empirical_count": 17
+  },
+  {
+   "from": "deseq2-wald",
+   "to": "clusterprofiler-gsea",
+   "mode": "from_run",
+   "via": "ranked_list",
+   "empirical_count": 15
+  },
+  {
+   "from": "omicstat-ddct",
+   "to": "omicstat-groupcompare",
+   "mode": "file",
+   "artifact": "per-biological-unit relative expression table",
+   "empirical_count": 14
+  },
+  {
+   "from": "sva-batch",
+   "to": "deseq2-wald",
+   "mode": "from_run",
+   "via": "sample_table",
+   "empirical_count": 13
+  },
+  {
+   "from": "scanpy-cluster",
+   "to": "scanpy-annotate",
+   "mode": "from_run",
+   "via": "AnnData",
+   "empirical_count": 13
+  },
+  {
+   "from": "singler-annotate",
+   "to": "seurat-markers",
+   "mode": "from_run",
+   "via": "SingleCellExperiment",
+   "empirical_count": 13
+  },
+  {
+   "from": "clusterprofiler-ora",
+   "to": "clusterprofiler-gsea",
+   "mode": "co_occurrence",
+   "note": "two enrichment views of one DE result",
+   "empirical_count": 12
+  },
+  {
+   "from": "gsva-score",
+   "to": "survival-expr",
+   "mode": "file",
+   "artifact": "per-sample pathway score table",
+   "empirical_count": 12
+  },
+  {
+   "from": "scater-qc",
+   "to": "seurat-cluster",
+   "mode": "co_occurrence",
+   "note": "papers mixing ecosystems; omicstat refuses this (OS_ECOSYSTEM_MIXED)",
+   "empirical_count": 12
+  },
+  {
+   "from": "seurat-cluster",
+   "to": "monocle3-trajectory",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 12
+  },
+  {
+   "from": "deseq2-qc",
+   "to": "deseq2-wald",
+   "mode": "from_run",
+   "via": "count_matrix",
+   "empirical_count": 11
+  },
+  {
+   "from": "seurat-markers",
+   "to": "fgsea-prerank",
+   "mode": "file",
+   "artifact": "one cluster's full ranked marker statistic",
+   "empirical_count": 11
+  },
+  {
+   "from": "seurat-cluster",
+   "to": "cellchat-communication",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 11
+  },
+  {
+   "from": "clusterprofiler-ora",
+   "to": "cellchat-communication",
+   "mode": "co_occurrence",
+   "note": "parallel downstream analyses",
+   "empirical_count": 10
+  },
+  {
+   "from": "seurat-modulescore",
+   "to": "seurat-markers",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 10
+  },
+  {
+   "from": "seurat-qc",
+   "to": "seurat-markers",
+   "mode": "from_run",
+   "via": "Seurat",
+   "empirical_count": 9
+  }
+ ],
+ "module_hits": {
+  "seurat-cluster": 356,
+  "seurat-qc": 316,
+  "seurat-markers": 252,
+  "deseq2-wald": 250,
+  "clusterprofiler-ora": 170,
+  "omicstat-groupcompare": 158,
+  "seurat-integrate": 153,
+  "fgsea-prerank": 107,
+  "scanpy-cluster": 97,
+  "gsva-score": 95,
+  "scanpy-qc": 93,
+  "seurat-modulescore": 91,
+  "cellchat-communication": 83,
+  "clusterprofiler-gsea": 78,
+  "scdblfinder-doublets": 69,
+  "survival-expr": 63,
+  "singler-annotate": 62,
+  "limma-voom": 59,
+  "sva-batch": 57,
+  "scvi-integrate": 54,
+  "omicstat-ddct": 47,
+  "edger-qlf": 46,
+  "omicstat-intensity-diff": 40,
+  "scanpy-markers": 40,
+  "chipseeker-chromatin": 39,
+  "monocle3-trajectory": 37,
+  "deseq2-qc": 33,
+  "wgcna-network": 32,
+  "aucell-score": 29,
+  "immunedeconv-infiltration": 26,
+  "lme4-lmm": 26,
+  "scater-qc": 26,
+  "clusterprofiler-compare": 25,
+  "batchelor-integrate": 24,
+  "limma-array": 24,
+  "slingshot-trajectory": 23,
+  "limma-dupcor": 21,
+  "speckle-propeller": 19,
+  "deseq2-lrt": 18,
+  "maftools-landscape": 17,
+  "scanpy-annotate": 17,
+  "spatial-deconv": 17,
+  "dropletutils-emptydrops": 16,
+  "muscat-pseudobulk": 16,
+  "scanvi-annotate": 15,
+  "decontx-ambient": 12,
+  "msstats-diff": 12,
+  "emmeans-contrast": 11,
+  "scran-markers": 10,
+  "limma-camera": 9,
+  "scran-cluster": 9,
+  "proc-roc": 4,
+  "reactomepa-ora": 4,
+  "scanpy-ingest": 4,
+  "glmnet-coxsig": 3,
+  "omicstat-samplesize": 3,
+  "omicstat-agreement": 2,
+  "drc-calibrate": 1,
+  "proda-diff": 1,
+  "drc-dose": 0,
+  "nlme-dose": 0,
+  "omicstat-selftest": 0,
+  "omicstat-selftest-py": 0,
+  "scanpy-purity": 0
+ },
+ "parameter_consensus": {
+  "aucell-score": {
+   "method": [
+    [
+     "aucell",
+     1
+    ],
+    [
+     "grnboost2",
+     1
+    ],
+    [
+     "rank-based scoring",
+     1
+    ]
+   ],
+   "grn_method": [
+    [
+     "grnboost2",
+     2
+    ]
+   ],
+   "gene_sets": [
+    [
+     "kegg",
+     1
+    ],
+    [
+     "msigdb hallmark",
+     1
+    ]
+   ]
+  },
+  "batchelor-integrate": {
+   "method": [
+    [
+     "fastmnn",
+     4
+    ],
+    [
+     "mnn",
+     2
+    ],
+    [
+     "mnncorrect",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "fastmnn",
+     3
+    ],
+    [
+     "multibatchnorm",
+     1
+    ]
+   ],
+   "k": [
+    [
+     "25",
+     1
+    ],
+    [
+     "5",
+     1
+    ]
+   ],
+   "d": [
+    [
+     "32",
+     1
+    ],
+    [
+     "57",
+     1
+    ]
+   ],
+   "n_pcs": [
+    [
+     "25",
+     1
+    ],
+    [
+     "50",
+     1
+    ]
+   ],
+   "n_features": [
+    [
+     "3000",
+     2
+    ]
+   ]
+  },
+  "cellchat-communication": {
+   "min_cells": [
+    [
+     "10",
+     15
+    ],
+    [
+     "13",
+     1
+    ],
+    [
+     "30",
+     1
+    ]
+   ],
+   "trim": [
+    [
+     "0.1",
+     4
+    ],
+    [
+     "0.05",
+     2
+    ],
+    [
+     "0.25",
+     1
+    ]
+   ],
+   "p_cutoff": [
+    [
+     "0.05",
+     6
+    ]
+   ],
+   "method": [
+    [
+     "truncated mean",
+     2
+    ],
+    [
+     "truncatedmean",
+     2
+    ],
+    [
+     "distance-aware truncated mean",
+     1
+    ]
+   ],
+   "prob_method": [
+    [
+     "trimean",
+     4
+    ],
+    [
+     "truncatedmean",
+     1
+    ]
+   ],
+   "database": [
+    [
+     "cellchatdb",
+     2
+    ],
+    [
+     "cellchatdb mouse",
+     1
+    ],
+    [
+     "cellchatdb v2",
+     1
+    ]
+   ],
+   "type": [
+    [
+     "truncatedmean",
+     3
+    ],
+    [
+     "trimean",
+     1
+    ]
+   ],
+   "logfc_threshold": [
+    [
+     "0.05",
+     2
+    ],
+    [
+     "0.1",
+     1
+    ],
+    [
+     "0.5",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "two-sided wilcoxon rank sum test",
+     1
+    ],
+    [
+     "wilcoxon rank-sum",
+     1
+    ]
+   ],
+   "n_permutations": [
+    [
+     "100",
+     1
+    ],
+    [
+     "10000",
+     1
+    ]
+   ]
+  },
+  "clusterprofiler-compare": {
+   "function": [
+    [
+     "comparecluster",
+     9
+    ],
+    [
+     "comparecluster, simplify",
+     2
+    ],
+    [
+     "comparecluster / enrichgo + simplify",
+     1
+    ]
+   ],
+   "ont": [
+    [
+     "all",
+     2
+    ],
+    [
+     "biological process",
+     2
+    ],
+    [
+     "bp",
+     2
+    ]
+   ],
+   "functions": [
+    [
+     "[\"compareCluster\", \"enrichGO\"]",
+     2
+    ],
+    [
+     "[\"enrichGO\", \"compareCluster\"]",
+     2
+    ],
+    [
+     "[\"gseGO\", \"enrichGO\", \"compareClusterResult\", \"simplify\"]",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     3
+    ]
+   ],
+   "ontology": [
+    [
+     "bp",
+     1
+    ],
+    [
+     "go",
+     1
+    ],
+    [
+     "mf",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     2
+    ],
+    [
+     "0.2",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bh",
+     2
+    ]
+   ],
+   "pAdjustMethod": [
+    [
+     "bh",
+     1
+    ],
+    [
+     "fdr",
+     1
+    ]
+   ],
+   "pvalueCutoff": [
+    [
+     "0.05",
+     2
+    ]
+   ],
+   "OrgDb": [
+    [
+     "org.hs.eg.db",
+     1
+    ],
+    [
+     "org.mm.eg.db",
+     1
+    ]
+   ]
+  },
+  "clusterprofiler-gsea": {
+   "function": [
+    [
+     "gsego",
+     7
+    ],
+    [
+     "gsea",
+     4
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     8
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bh",
+     5
+    ],
+    [
+     "benjamini-hochberg",
+     1
+    ],
+    [
+     "bonferroni",
+     1
+    ]
+   ],
+   "min_gs_size": [
+    [
+     "10",
+     3
+    ],
+    [
+     "3",
+     2
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "max_gs_size": [
+    [
+     "500",
+     3
+    ],
+    [
+     "800",
+     2
+    ],
+    [
+     "300",
+     1
+    ]
+   ],
+   "ranking_metric": [
+    [
+     "wald statistic",
+     2
+    ],
+    [
+     "-log(p.val)*signfc",
+     1
+    ],
+    [
+     "sign(log2fc) * -log10(p)",
+     1
+    ]
+   ],
+   "gene_sets": [
+    [
+     "msigdb hallmark via msigdbr v24.1.0",
+     2
+    ],
+    [
+     "[\"MSigDB v7.5.1 Hallmark\"]",
+     1
+    ],
+    [
+     "[\"Reactome\", \"GO\", \"Hallmarks\", \"KEGG\"]",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     4
+    ],
+    [
+     "bh",
+     1
+    ]
+   ],
+   "p_cutoff": [
+    [
+     "0.05",
+     5
+    ]
+   ],
+   "pvalue_cutoff": [
+    [
+     "0.05",
+     5
+    ]
+   ]
+  },
+  "clusterprofiler-ora": {
+   "padj_cutoff": [
+    [
+     "0.05",
+     32
+    ],
+    [
+     "0.01",
+     2
+    ],
+    [
+     "0.001",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "enrichgo",
+     12
+    ],
+    [
+     "enricher",
+     2
+    ],
+    [
+     "enrichgo; simplify",
+     1
+    ]
+   ],
+   "ontology": [
+    [
+     "go",
+     7
+    ],
+    [
+     "bp",
+     5
+    ],
+    [
+     "go biological process",
+     2
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     9
+    ],
+    [
+     "0.1",
+     1
+    ],
+    [
+     "0.2",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "hypergeometric",
+     5
+    ],
+    [
+     "fisher exact test",
+     2
+    ],
+    [
+     "hypergeometric test",
+     2
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     8
+    ],
+    [
+     "bh",
+     1
+    ],
+    [
+     "fdr",
+     1
+    ]
+   ],
+   "ont": [
+    [
+     "bp",
+     4
+    ],
+    [
+     "all",
+     3
+    ],
+    [
+     "biological process",
+     2
+    ]
+   ],
+   "databases": [
+    [
+     "[\"GO\", \"KEGG\"]",
+     4
+    ],
+    [
+     "[\"GO\", \"KEGG\", \"Reactome\"]",
+     3
+    ],
+    [
+     "[\"GO_BP\", \"KEGG\"]",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bh",
+     5
+    ],
+    [
+     "benjamini-hochberg",
+     2
+    ],
+    [
+     "fdr",
+     1
+    ]
+   ],
+   "database": [
+    [
+     "kegg",
+     3
+    ],
+    [
+     "reactome",
+     2
+    ],
+    [
+     "gene ontology",
+     1
+    ]
+   ]
+  },
+  "deseq2-lrt": {
+   "test": [
+    [
+     "lrt",
+     7
+    ],
+    [
+     "likelihood ratio test",
+     3
+    ],
+    [
+     "nbinomlrt",
+     2
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.01",
+     4
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "0.5",
+     2
+    ],
+    [
+     "1",
+     2
+    ]
+   ],
+   "reduced_model": [
+    [
+     "time",
+     2
+    ],
+    [
+     "~ 1",
+     2
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     2
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "tests": [
+    [
+     "[\"LRT\", \"Wald\"]",
+     2
+    ],
+    [
+     "default (paired) and lrt (multi-group)",
+     1
+    ]
+   ],
+   "full_model": [
+    [
+     "~ time",
+     1
+    ],
+    [
+     "~ timepoint",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     2
+    ]
+   ],
+   "min_counts": [
+    [
+     "10",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "complete_model": [
+    [
+     "time + genotype",
+     2
+    ]
+   ]
+  },
+  "deseq2-qc": {
+   "min_samples": [
+    [
+     "3",
+     2
+    ],
+    [
+     "4",
+     2
+    ],
+    [
+     "2",
+     1
+    ]
+   ],
+   "normalization": [
+    [
+     "median of ratios",
+     1
+    ],
+    [
+     "size-factor estimation + vst (blind = false)",
+     1
+    ],
+    [
+     "variancestabilizingtransformation",
+     1
+    ]
+   ],
+   "min_counts": [
+    [
+     "10",
+     1
+    ],
+    [
+     "20",
+     1
+    ],
+    [
+     "4",
+     1
+    ]
+   ],
+   "transformation": [
+    [
+     "regularized log2",
+     1
+    ],
+    [
+     "rlog",
+     1
+    ],
+    [
+     "vst",
+     1
+    ]
+   ],
+   "min_count": [
+    [
+     "10",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "min_sample_fraction": [
+    [
+     "0.5",
+     2
+    ]
+   ]
+  },
+  "deseq2-wald": {
+   "padj_cutoff": [
+    [
+     "0.05",
+     73
+    ],
+    [
+     "0.01",
+     7
+    ],
+    [
+     "0.1",
+     6
+    ]
+   ],
+   "test": [
+    [
+     "wald",
+     27
+    ],
+    [
+     "wald test",
+     11
+    ],
+    [
+     "two-sided wald test",
+     3
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "1",
+     21
+    ],
+    [
+     "0.5",
+     11
+    ],
+    [
+     "0.58",
+     3
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     31
+    ],
+    [
+     "0.01",
+     3
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     20
+    ],
+    [
+     "benjamini-hochberg fdr",
+     2
+    ],
+    [
+     "bh",
+     2
+    ]
+   ],
+   "padj_method": [
+    [
+     "benjamini-hochberg",
+     7
+    ],
+    [
+     "bh",
+     3
+    ]
+   ],
+   "p_cutoff": [
+    [
+     "0.05",
+     5
+    ],
+    [
+     "0.01",
+     1
+    ],
+    [
+     "0.5",
+     1
+    ]
+   ],
+   "fold_change_cutoff": [
+    [
+     "1.5",
+     3
+    ],
+    [
+     "2",
+     2
+    ],
+    [
+     "1.1",
+     1
+    ]
+   ],
+   "lfc_shrinkage": [
+    [
+     "apeglm",
+     3
+    ],
+    [
+     "[\"apeglm\", \"ashr\"]",
+     1
+    ],
+    [
+     "apeglm v1.30.0",
+     1
+    ]
+   ],
+   "design": [
+    [
+     "~condition",
+     2
+    ],
+    [
+     "patient + time + svs",
+     1
+    ],
+    [
+     "~ differentiation batch + condition",
+     1
+    ]
+   ]
+  },
+  "drc-calibrate": {},
+  "dropletutils-emptydrops": {
+   "fdr_cutoff": [
+    [
+     "0.001",
+     2
+    ],
+    [
+     "0.01",
+     2
+    ],
+    [
+     "0.1",
+     2
+    ]
+   ],
+   "function": [
+    [
+     "emptydrops",
+     3
+    ],
+    [
+     "barcoderanks",
+     1
+    ]
+   ]
+  },
+  "edger-qlf": {
+   "fdr_cutoff": [
+    [
+     "0.05",
+     14
+    ],
+    [
+     "0.01",
+     3
+    ]
+   ],
+   "test": [
+    [
+     "quasi-likelihood f-test",
+     6
+    ],
+    [
+     "glmqlftest",
+     4
+    ],
+    [
+     "qlf",
+     2
+    ]
+   ],
+   "normalization": [
+    [
+     "tmm",
+     4
+    ],
+    [
+     "cpm",
+     1
+    ],
+    [
+     "tmm with 1/normalizefactor",
+     1
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "0.5",
+     2
+    ],
+    [
+     "1",
+     2
+    ],
+    [
+     "0.3",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     3
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "glmqlftest",
+     1
+    ],
+    [
+     "glmtreat",
+     1
+    ],
+    [
+     "glmtreat, rpkmbygroup",
+     1
+    ]
+   ],
+   "design": [
+    [
+     "treatment/cell_type + differentiation_batch",
+     1
+    ],
+    [
+     "~ batch + condition",
+     1
+    ],
+    [
+     "~ genotype",
+     1
+    ]
+   ],
+   "blocking_factor": [
+    [
+     "sample_id",
+     2
+    ],
+    [
+     "tumor grade",
+     1
+    ]
+   ],
+   "min_samples": [
+    [
+     "3",
+     2
+    ],
+    [
+     "each replicate",
+     1
+    ]
+   ],
+   "model": [
+    [
+     "negative binomial glm (glmqlfit/glmqlftest)",
+     1
+    ],
+    [
+     "negative binomial quasi-likelihood f-test",
+     1
+    ],
+    [
+     "quasi-likelihood glm",
+     1
+    ]
+   ]
+  },
+  "emmeans-contrast": {
+   "adjustment": [
+    [
+     "tukey",
+     2
+    ]
+   ]
+  },
+  "fgsea-prerank": {
+   "fdr_cutoff": [
+    [
+     "0.05",
+     12
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     9
+    ],
+    [
+     "0.01",
+     1
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "gene_sets": [
+    [
+     "msigdb hallmark",
+     5
+    ],
+    [
+     "hallmark",
+     2
+    ],
+    [
+     "[\"Hallmark\", \"KEGG\"]",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bh",
+     4
+    ],
+    [
+     "benjamini-hochberg",
+     2
+    ]
+   ],
+   "nperm": [
+    [
+     "1000",
+     3
+    ],
+    [
+     "10000",
+     2
+    ],
+    [
+     "50000",
+     1
+    ]
+   ],
+   "maxSize": [
+    [
+     "500",
+     2
+    ],
+    [
+     "200",
+     1
+    ],
+    [
+     "5000",
+     1
+    ]
+   ],
+   "minSize": [
+    [
+     "15",
+     2
+    ],
+    [
+     "2",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "permutations": [
+    [
+     "1000",
+     4
+    ]
+   ],
+   "ranking_metric": [
+    [
+     "-log10(p) * sign(log2fc)",
+     1
+    ],
+    [
+     "deseq2 wald statistic",
+     1
+    ],
+    [
+     "directional msd",
+     1
+    ]
+   ],
+   "gene_set": [
+    [
+     "bader lab human_gobp_allpathways_nopfocr_no_go_iea_march_01_",
+     1
+    ],
+    [
+     "intronless genes",
+     1
+    ],
+    [
+     "lipstic signature",
+     1
+    ]
+   ]
+  },
+  "glmnet-coxsig": {
+   "cv_folds": [
+    [
+     "10",
+     2
+    ]
+   ]
+  },
+  "gsva-score": {
+   "method": [
+    [
+     "ssgsea",
+     30
+    ],
+    [
+     "z-score (upregulated minus downregulated)",
+     1
+    ]
+   ],
+   "gene_set": [
+    [
+     "17-gene nmd signature",
+     1
+    ],
+    [
+     "hallmark",
+     1
+    ],
+    [
+     "kamminga_ezh2_targets",
+     1
+    ]
+   ],
+   "gene_sets": [
+    [
+     "[\"SenMayo\", \"GenAge\", \"CellAge (senescence-inducing)\", \"SASP",
+     1
+    ],
+    [
+     "c2.cp.kegg.v7.1",
+     1
+    ],
+    [
+     "go-bp from msigdb c5 and net abundance",
+     1
+    ]
+   ],
+   "min_gene_set_size": [
+    [
+     "5",
+     2
+    ],
+    [
+     "15",
+     1
+    ]
+   ],
+   "kcdf": [
+    [
+     "gaussian",
+     3
+    ]
+   ],
+   "function": [
+    [
+     "gsva",
+     2
+    ],
+    [
+     "gsva (ssgsea)",
+     1
+    ]
+   ],
+   "min_overlapping_genes": [
+    [
+     "10",
+     2
+    ],
+    [
+     "5",
+     1
+    ]
+   ],
+   "normalization": [
+    [
+     "True",
+     1
+    ],
+    [
+     "tpm",
+     1
+    ],
+    [
+     "z-score",
+     1
+    ]
+   ],
+   "correlation": [
+    [
+     "pearson correlation between exhausted t-cell and fibrosis go",
+     1
+    ],
+    [
+     "spearman",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "t-test",
+     1
+    ],
+    [
+     "wilcoxon rank-sum",
+     1
+    ]
+   ]
+  },
+  "immunedeconv-infiltration": {
+   "method": [
+    [
+     "quantiseq",
+     3
+    ],
+    [
+     "mcp-counter",
+     1
+    ],
+    [
+     "timer",
+     1
+    ]
+   ],
+   "signature_matrix": [
+    [
+     "lm22",
+     3
+    ]
+   ],
+   "methods": [
+    [
+     "[\"MCPcounter\", \"CIBERSORT\"]",
+     1
+    ],
+    [
+     "[\"quantiseq\", \"mcp_counter\", \"xCell\", \"epic\"]",
+     1
+    ],
+    [
+     "quantiseq, cibersort, timer, mcpcounter, epic, xcell",
+     1
+    ]
+   ],
+   "batch_correction": [
+    [
+     "disabled",
+     1
+    ],
+    [
+     "s-mode",
+     1
+    ]
+   ],
+   "mode": [
+    [
+     "absolute",
+     2
+    ]
+   ],
+   "permutations": [
+    [
+     "100",
+     2
+    ]
+   ]
+  },
+  "limma-array": {
+   "fdr_cutoff": [
+    [
+     "0.05",
+     4
+    ],
+    [
+     "0.1",
+     2
+    ],
+    [
+     "0.01 or 0.05",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     5
+    ]
+   ],
+   "method": [
+    [
+     "lmfit + ebayes + toptable",
+     2
+    ],
+    [
+     "empirical bayes",
+     1
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "1",
+     1
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "comparison": [
+    [
+     "18 control vs 44 palbociclib-treated er+/her2- patients",
+     1
+    ],
+    [
+     "two-group unpaired",
+     1
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"age\", \"HIV status\", \"corticosteroid treatment\"]",
+     1
+    ],
+    [
+     "sex, age, monocyte subset proportions",
+     1
+    ]
+   ],
+   "p_adjust_method": [
+    [
+     "bh",
+     2
+    ]
+   ],
+   "design": [
+    [
+     "~0 + lesion_type and ~0 + morphology + lesion_type",
+     2
+    ]
+   ],
+   "test": [
+    [
+     "two-sided",
+     2
+    ]
+   ],
+   "voom": [
+    [
+     "False",
+     2
+    ]
+   ]
+  },
+  "limma-camera": {
+   "functions": [
+    [
+     "[\"fry\", \"camera\", \"kegga\"]",
+     1
+    ],
+    [
+     "[\"kegga\", \"cameraPR\", \"fry\"]",
+     1
+    ],
+    [
+     "fry, camera, barcodeplot",
+     1
+    ]
+   ],
+   "gene_sets": [
+    [
+     "msigdb",
+     1
+    ],
+    [
+     "msigdb v7.1 hallmark and kegg",
+     1
+    ]
+   ]
+  },
+  "limma-dupcor": {
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     4
+    ],
+    [
+     "benjamini-hochberg fdr",
+     1
+    ],
+    [
+     "bh",
+     1
+    ]
+   ],
+   "blocking_factor": [
+    [
+     "donor",
+     2
+    ],
+    [
+     "family id",
+     1
+    ],
+    [
+     "individual (replication cohort)",
+     1
+    ]
+   ],
+   "block": [
+    [
+     "participant",
+     2
+    ],
+    [
+     "bird id and brain region or hemisphere",
+     1
+    ],
+    [
+     "individual fly id",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     5
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"age\", \"sex\", \"FRiP\"]",
+     1
+    ],
+    [
+     "[\"plate ID\", \"SV1-SV4\"]",
+     1
+    ],
+    [
+     "[\"sex\", \"age\", \"deconvoluted_cell_type_proportions\"]",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.1",
+     2
+    ],
+    [
+     "0.01",
+     1
+    ],
+    [
+     "0.05",
+     1
+    ]
+   ],
+   "functions": [
+    [
+     "[\"duplicateCorrelation\", \"lmFit\"]",
+     1
+    ],
+    [
+     "[\"voom\", \"duplicateCorrelation\", \"lmFit\", \"contrasts.fit\", \"",
+     1
+    ],
+    [
+     "[\"voom\", \"duplicateCorrelation\", \"lmFit\"]",
+     1
+    ]
+   ],
+   "random_effect": [
+    [
+     "animal_id",
+     1
+    ],
+    [
+     "donor",
+     1
+    ],
+    [
+     "duplicatecorrelation for repeated measures/twins",
+     1
+    ]
+   ],
+   "adaptiveSpan": [
+    [
+     "True",
+     2
+    ]
+   ],
+   "model": [
+    [
+     "~0+sex",
+     1
+    ],
+    [
+     "~0+sex+xenium run",
+     1
+    ]
+   ]
+  },
+  "limma-voom": {
+   "padj_cutoff": [
+    [
+     "0.05",
+     15
+    ],
+    [
+     "0.01",
+     1
+    ],
+    [
+     "1.83e-18",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     8
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     7
+    ],
+    [
+     "bh",
+     1
+    ],
+    [
+     "fdr",
+     1
+    ]
+   ],
+   "normalization": [
+    [
+     "cpm",
+     2
+    ],
+    [
+     "tmm",
+     2
+    ],
+    [
+     "tmm + voom",
+     2
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "1",
+     3
+    ],
+    [
+     "0.25",
+     1
+    ],
+    [
+     "0.585",
+     1
+    ]
+   ],
+   "design": [
+    [
+     "intercept-only",
+     1
+    ],
+    [
+     "paired_in_vivo_vs_in_silico_mixture",
+     1
+    ],
+    [
+     "primary variable + all surrogate variables",
+     1
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"age\", \"mitochondria mapping rate\", \"gene assignment rate\",",
+     1
+    ],
+    [
+     "[\"experimental group\", \"hash pool\"]",
+     1
+    ],
+    [
+     "[\"sex\", \"BMI\"]",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "moderated t-test",
+     2
+    ],
+    [
+     "two-sided",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "voomwithqualityweights",
+     2
+    ]
+   ],
+   "covariate": [
+    [
+     "log2 total counts",
+     1
+    ],
+    [
+     "patient sex",
+     1
+    ]
+   ]
+  },
+  "lme4-lmm": {
+   "random_effect": [
+    [
+     "participant",
+     3
+    ],
+    [
+     "family id",
+     2
+    ],
+    [
+     "mouse",
+     1
+    ]
+   ],
+   "formula": [
+    [
+     "signature expression ~ zone sex + (1|sample) - 1",
+     2
+    ],
+    [
+     "gene expression ~ age + gender + (1|region)",
+     1
+    ],
+    [
+     "gene expression ~ age + gender + 9 cell fractions + (1|regio",
+     1
+    ]
+   ],
+   "fixed_effects": [
+    [
+     "[\"EXam_dummy\", \"EXpm_dummy\", \"time_x_group\"]",
+     1
+    ],
+    [
+     "[\"social position\", \"time\", \"interaction\"]",
+     1
+    ],
+    [
+     "[\"time\", \"group\", \"group_by_time\", \"age_at_enrollment\", \"sex",
+     1
+    ]
+   ],
+   "random_effects": [
+    [
+     "[\"individual\"]",
+     1
+    ],
+    [
+     "[\"mouse\", \"sequencing pool\"]",
+     1
+    ],
+    [
+     "mouse and imaging fields nested within mouse",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "bh",
+     2
+    ],
+    [
+     "benjamini-hochberg",
+     1
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"age\", \"sex\", \"FRiP\"]",
+     1
+    ],
+    [
+     "[\"age\", \"sex\", \"median 3' bias\"]",
+     1
+    ]
+   ],
+   "alpha": [
+    [
+     "0.05",
+     2
+    ]
+   ],
+   "bootstrap_iterations": [
+    [
+     "1000",
+     2
+    ]
+   ]
+  },
+  "maftools-landscape": {
+   "function": [
+    [
+     "extractsignatures",
+     1
+    ],
+    [
+     "lollipopplot",
+     1
+    ],
+    [
+     "somaticinteractions",
+     1
+    ]
+   ]
+  },
+  "monocle3-trajectory": {
+   "use_partition": [
+    [
+     "False",
+     5
+    ],
+    [
+     "True",
+     1
+    ]
+   ],
+   "root": [
+    [
+     "cd8_c02_ccr7",
+     1
+    ],
+    [
+     "earliest principal node in hsc population",
+     1
+    ],
+    [
+     "pi16+ detox-icaf",
+     1
+    ]
+   ],
+   "close_loop": [
+    [
+     "False",
+     4
+    ]
+   ],
+   "ncenter": [
+    [
+     "150",
+     1
+    ],
+    [
+     "200",
+     1
+    ]
+   ],
+   "geodesic_distance_ratio": [
+    [
+     "0.5",
+     2
+    ]
+   ],
+   "root_pr_nodes": [
+    [
+     "y_24",
+     1
+    ],
+    [
+     "y_4",
+     1
+    ]
+   ]
+  },
+  "msstats-diff": {
+   "imputation": [
+    [
+     "True",
+     1
+    ],
+    [
+     "model-based imputation",
+     1
+    ],
+    [
+     "none (pseudo l2fc/p-value for one-condition missing)",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "student's t-test",
+     1
+    ],
+    [
+     "welch's t-test",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     2
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     2
+    ]
+   ],
+   "normalization": [
+    [
+     "equalize medians + log2 transformation",
+     1
+    ],
+    [
+     "equalizing median intensities",
+     1
+    ]
+   ],
+   "summary_method": [
+    [
+     "tukey's median polish",
+     2
+    ]
+   ]
+  },
+  "muscat-pseudobulk": {
+   "padj_cutoff": [
+    [
+     "0.05",
+     3
+    ]
+   ],
+   "de_method": [
+    [
+     "deseq2 (pbds)",
+     1
+    ],
+    [
+     "edger_glmqlftest",
+     1
+    ]
+   ],
+   "min_cells_per_pair": [
+    [
+     "10",
+     2
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "0.25",
+     1
+    ],
+    [
+     "1",
+     1
+    ]
+   ]
+  },
+  "omicstat-ddct": {
+   "method": [
+    [
+     "2^-ddct",
+     10
+    ],
+    [
+     "ddct",
+     4
+    ],
+    [
+     "δδct",
+     3
+    ]
+   ],
+   "reference_gene": [
+    [
+     "gapdh",
+     5
+    ],
+    [
+     "beta-actin",
+     1
+    ],
+    [
+     "ppia",
+     1
+    ]
+   ],
+   "housekeeping_gene": [
+    [
+     "actb",
+     4
+    ],
+    [
+     "actin",
+     1
+    ],
+    [
+     "eif4a (at3g13920)",
+     1
+    ]
+   ],
+   "technical_replicates": [
+    [
+     "3",
+     3
+    ],
+    [
+     "2",
+     1
+    ]
+   ],
+   "housekeeping_genes": [
+    [
+     "[\"18S\", \"Hprt\"]",
+     1
+    ],
+    [
+     "[\"GAPDH\", \"ACTB\"]",
+     1
+    ],
+    [
+     "[\"GAPDH\", \"beta-ACTIN\"]",
+     1
+    ]
+   ],
+   "housekeeping": [
+    [
+     "18s rrna",
+     1
+    ],
+    [
+     "gapdh",
+     1
+    ],
+    [
+     "geometric mean of 18s and/or rplp0",
+     1
+    ]
+   ],
+   "n_replicates": [
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  "omicstat-groupcompare": {
+   "alpha": [
+    [
+     "0.05",
+     51
+    ],
+    [
+     "[0.05, 0.01]",
+     1
+    ]
+   ],
+   "p_cutoff": [
+    [
+     "0.05",
+     39
+    ]
+   ],
+   "summary": [
+    [
+     "mean ± sem",
+     5
+    ],
+    [
+     "mean ± sd",
+     4
+    ],
+    [
+     "mean +/- sd",
+     3
+    ]
+   ],
+   "normality_test": [
+    [
+     "shapiro-wilk",
+     6
+    ],
+    [
+     "True",
+     1
+    ],
+    [
+     "shapiro-wilk test",
+     1
+    ]
+   ],
+   "tails": [
+    [
+     "2",
+     5
+    ],
+    [
+     "2-tailed",
+     1
+    ],
+    [
+     "two-sided",
+     1
+    ]
+   ],
+   "tests": [
+    [
+     "[\"Student's t-test\", \"ANOVA\"]",
+     2
+    ],
+    [
+     "[\"t-test\", \"Mann-Whitney\", \"ANOVA\", \"Kruskal-Wallis\"]",
+     1
+    ],
+    [
+     "[\"two-tailed unpaired t test\", \"paired t test\", \"multiple t ",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "fdr",
+     2
+    ],
+    [
+     "benjamini-hochberg fdr",
+     1
+    ],
+    [
+     "bonferroni adjustment",
+     1
+    ]
+   ],
+   "posthoc": [
+    [
+     "bonferroni",
+     2
+    ],
+    [
+     "[\"Dunnett\", \"Sidak\"]",
+     1
+    ],
+    [
+     "dunn's test",
+     1
+    ]
+   ],
+   "two_sided": [
+    [
+     "True",
+     5
+    ]
+   ],
+   "post_hoc": [
+    [
+     "[\"Tukey\", \"Šidák\", \"Dunn\"]",
+     1
+    ],
+    [
+     "[\"Tukey's\", \"Dunn's\", \"Dunnett's T3\", \"Holm-Sidak's\"]",
+     1
+    ],
+    [
+     "dunnett",
+     1
+    ]
+   ]
+  },
+  "omicstat-samplesize": {
+   "two_sided": [
+    [
+     "True",
+     2
+    ]
+   ],
+   "alpha": [
+    [
+     "0.05",
+     2
+    ]
+   ],
+   "dropout_rate": [
+    [
+     "0.1",
+     1
+    ],
+    [
+     "0.2",
+     1
+    ]
+   ],
+   "power": [
+    [
+     "0.8",
+     2
+    ]
+   ]
+  },
+  "proc-roc": {},
+  "reactomepa-ora": {},
+  "scanpy-annotate": {},
+  "scanpy-cluster": {
+   "n_pcs": [
+    [
+     "50",
+     8
+    ],
+    [
+     "30",
+     7
+    ],
+    [
+     "40",
+     5
+    ]
+   ],
+   "clustering": [
+    [
+     "leiden",
+     18
+    ],
+    [
+     "louvain",
+     3
+    ],
+    [
+     "leidenalg v0.9.0",
+     1
+    ]
+   ],
+   "n_neighbors": [
+    [
+     "10",
+     9
+    ],
+    [
+     "15",
+     6
+    ],
+    [
+     "20",
+     4
+    ]
+   ],
+   "resolution": [
+    [
+     "1",
+     8
+    ],
+    [
+     "0.1",
+     4
+    ],
+    [
+     "0.5",
+     2
+    ]
+   ],
+   "algorithm": [
+    [
+     "leiden",
+     15
+    ],
+    [
+     "louvain",
+     1
+    ]
+   ],
+   "clustering_algorithm": [
+    [
+     "leiden",
+     9
+    ]
+   ],
+   "umap_min_dist": [
+    [
+     "0.3",
+     3
+    ],
+    [
+     "0.5",
+     3
+    ],
+    [
+     "0.2",
+     2
+    ]
+   ],
+   "dimred": [
+    [
+     "umap",
+     5
+    ],
+    [
+     "pca, umap",
+     1
+    ],
+    [
+     "umap initialized from paga",
+     1
+    ]
+   ],
+   "leiden_resolution": [
+    [
+     "0.5",
+     2
+    ],
+    [
+     "0.36",
+     1
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "n_hvgs": [
+    [
+     "5000",
+     2
+    ],
+    [
+     "2000",
+     1
+    ],
+    [
+     "4000",
+     1
+    ]
+   ]
+  },
+  "scanpy-ingest": {
+   "function": [
+    [
+     "ingest",
+     1
+    ],
+    [
+     "scanpy.tl.ingest",
+     1
+    ]
+   ]
+  },
+  "scanpy-markers": {
+   "test": [
+    [
+     "wilcoxon",
+     16
+    ],
+    [
+     "wilcoxon rank-sum",
+     5
+    ],
+    [
+     "t test",
+     2
+    ]
+   ],
+   "function": [
+    [
+     "rank_genes_groups",
+     4
+    ],
+    [
+     "sc.tl.rank_genes_groups",
+     2
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     4
+    ],
+    [
+     "0.001",
+     1
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "benjamini-hochberg",
+     4
+    ]
+   ],
+   "method": [
+    [
+     "wilcoxon",
+     3
+    ],
+    [
+     "t-test_overestim_var",
+     1
+    ]
+   ],
+   "logfc_threshold": [
+    [
+     "0",
+     1
+    ],
+    [
+     "0.25",
+     1
+    ],
+    [
+     "1",
+     1
+    ]
+   ],
+   "min_pct": [
+    [
+     "0.1",
+     2
+    ],
+    [
+     "0.25",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     2
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bh",
+     1
+    ],
+    [
+     "fdr",
+     1
+    ]
+   ],
+   "top_n_degs": [
+    [
+     "200",
+     1
+    ],
+    [
+     "50",
+     1
+    ]
+   ]
+  },
+  "scanpy-qc": {
+   "max_mt_pct": [
+    [
+     "20",
+     15
+    ],
+    [
+     "10",
+     7
+    ],
+    [
+     "5",
+     7
+    ]
+   ],
+   "min_genes": [
+    [
+     "200",
+     16
+    ],
+    [
+     "500",
+     10
+    ],
+    [
+     "300",
+     4
+    ]
+   ],
+   "min_cells_per_gene": [
+    [
+     "3",
+     8
+    ],
+    [
+     "5",
+     4
+    ],
+    [
+     "10",
+     3
+    ]
+   ],
+   "min_cells": [
+    [
+     "3",
+     11
+    ],
+    [
+     "5",
+     1
+    ],
+    [
+     "50",
+     1
+    ]
+   ],
+   "max_genes": [
+    [
+     "6000",
+     4
+    ],
+    [
+     "2500",
+     3
+    ],
+    [
+     "8000",
+     3
+    ]
+   ],
+   "min_counts": [
+    [
+     "1000",
+     4
+    ],
+    [
+     "500",
+     4
+    ],
+    [
+     "100",
+     1
+    ]
+   ],
+   "max_counts": [
+    [
+     "50000",
+     2
+    ],
+    [
+     "25000",
+     1
+    ],
+    [
+     "30000",
+     1
+    ]
+   ],
+   "min_umis": [
+    [
+     "1000",
+     5
+    ]
+   ],
+   "min_umi": [
+    [
+     "1000",
+     2
+    ],
+    [
+     "1500",
+     1
+    ],
+    [
+     "2000",
+     1
+    ]
+   ],
+   "n_hvgs": [
+    [
+     "2000",
+     1
+    ],
+    [
+     "3000",
+     1
+    ],
+    [
+     "4000",
+     1
+    ]
+   ]
+  },
+  "scanvi-annotate": {
+   "n_latent": [
+    [
+     "30",
+     2
+    ],
+    [
+     "50",
+     1
+    ]
+   ],
+   "n_layers": [
+    [
+     "2",
+     2
+    ]
+   ]
+  },
+  "scater-qc": {
+   "max_mt_pct": [
+    [
+     "10",
+     4
+    ],
+    [
+     "15",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "mad_threshold": [
+    [
+     "3",
+     6
+    ]
+   ],
+   "metrics": [
+    [
+     "[\"library size\", \"number of expressed genes\", \"mitochondrial",
+     1
+    ],
+    [
+     "[\"library_size\", \"detected_genes\", \"mitochondrial_rate\"]",
+     1
+    ],
+    [
+     "[\"library_size\", \"expressed_genes\", \"mitochondrial_proportio",
+     1
+    ]
+   ],
+   "min_genes": [
+    [
+     "1200",
+     1
+    ],
+    [
+     "1500",
+     1
+    ],
+    [
+     "500",
+     1
+    ]
+   ],
+   "min_umis": [
+    [
+     "1000",
+     1
+    ],
+    [
+     "3000",
+     1
+    ],
+    [
+     "400",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "addpercellqcmetrics",
+     1
+    ],
+    [
+     "isoutlier",
+     1
+    ]
+   ],
+   "functions": [
+    [
+     "[\"addPerCellQC\", \"isOutlier\"]",
+     1
+    ],
+    [
+     "percellqcmetrics, isoutlier",
+     1
+    ]
+   ],
+   "outlier_method": [
+    [
+     "isoutlier with subset argument",
+     1
+    ],
+    [
+     "skewness-adjusted multivariate outlyingness / mad (both tail",
+     1
+    ]
+   ],
+   "min_counts": [
+    [
+     "1500",
+     1
+    ],
+    [
+     "150000",
+     1
+    ]
+   ],
+   "mad_outliers": [
+    [
+     "3",
+     1
+    ],
+    [
+     "True",
+     1
+    ]
+   ]
+  },
+  "scran-cluster": {
+   "k": [
+    [
+     "100",
+     1
+    ],
+    [
+     "60",
+     1
+    ],
+    [
+     "7",
+     1
+    ]
+   ],
+   "method": [
+    [
+     "buildsnngraph",
+     1
+    ],
+    [
+     "louvain_jaccard",
+     1
+    ]
+   ],
+   "umap_min_dist": [
+    [
+     "0.2",
+     2
+    ]
+   ],
+   "umap_n_neighbors": [
+    [
+     "30",
+     1
+    ],
+    [
+     "50",
+     1
+    ]
+   ]
+  },
+  "scran-markers": {
+   "function": [
+    [
+     "findmarkers",
+     2
+    ],
+    [
+     "scoremarkers",
+     2
+    ]
+   ],
+   "test": [
+    [
+     "wilcoxon rank-sum test",
+     2
+    ],
+    [
+     "pairwise t-tests",
+     1
+    ]
+   ],
+   "direction": [
+    [
+     "up",
+     2
+    ]
+   ],
+   "min_proportion": [
+    [
+     "0.5",
+     2
+    ]
+   ],
+   "pval_type": [
+    [
+     "some",
+     2
+    ]
+   ],
+   "test_type": [
+    [
+     "t",
+     2
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     2
+    ]
+   ]
+  },
+  "scvi-integrate": {
+   "n_latent": [
+    [
+     "30",
+     13
+    ],
+    [
+     "10",
+     4
+    ],
+    [
+     "50",
+     4
+    ]
+   ],
+   "n_layers": [
+    [
+     "2",
+     12
+    ],
+    [
+     "4",
+     4
+    ],
+    [
+     "3",
+     1
+    ]
+   ],
+   "n_hvgs": [
+    [
+     "2000",
+     5
+    ],
+    [
+     "3000",
+     4
+    ],
+    [
+     "5000",
+     2
+    ]
+   ],
+   "batch_key": [
+    [
+     "sampleid",
+     3
+    ],
+    [
+     "individual donors",
+     1
+    ],
+    [
+     "sample",
+     1
+    ]
+   ],
+   "max_epochs": [
+    [
+     "1000",
+     2
+    ],
+    [
+     "400",
+     1
+    ],
+    [
+     "50",
+     1
+    ]
+   ],
+   "n_hidden": [
+    [
+     "128",
+     2
+    ],
+    [
+     "512",
+     2
+    ],
+    [
+     "256",
+     1
+    ]
+   ],
+   "dropout_rate": [
+    [
+     "0.1",
+     4
+    ],
+    [
+     "0.2",
+     1
+    ]
+   ],
+   "gene_likelihood": [
+    [
+     "nb",
+     3
+    ],
+    [
+     "zinb",
+     1
+    ]
+   ],
+   "categorical_covariates": [
+    [
+     "[\"GFS\"]",
+     1
+    ],
+    [
+     "[\"GFS_location\", \"Visium_slide\"]",
+     1
+    ],
+    [
+     "[\"gene panel\", \"collection source\"]",
+     1
+    ]
+   ],
+   "likelihood": [
+    [
+     "negative binomial",
+     2
+    ],
+    [
+     "negative-binomial",
+     1
+    ],
+    [
+     "negative_binomial",
+     1
+    ]
+   ]
+  },
+  "seurat-cluster": {
+   "n_pcs": [
+    [
+     "30",
+     56
+    ],
+    [
+     "20",
+     24
+    ],
+    [
+     "50",
+     17
+    ]
+   ],
+   "resolution": [
+    [
+     "0.5",
+     34
+    ],
+    [
+     "0.8",
+     24
+    ],
+    [
+     "0.6",
+     13
+    ]
+   ],
+   "algorithm": [
+    [
+     "louvain",
+     34
+    ],
+    [
+     "leiden",
+     8
+    ],
+    [
+     "slm",
+     3
+    ]
+   ],
+   "dimred": [
+    [
+     "umap",
+     15
+    ],
+    [
+     "[\"PCA\", \"UMAP\"]",
+     6
+    ],
+    [
+     "pca",
+     2
+    ]
+   ],
+   "clustering_algorithm": [
+    [
+     "louvain",
+     14
+    ],
+    [
+     "leiden",
+     4
+    ],
+    [
+     "snn modularity optimization",
+     2
+    ]
+   ],
+   "reduction": [
+    [
+     "umap",
+     12
+    ],
+    [
+     "harmony",
+     6
+    ],
+    [
+     "integrated.cca",
+     1
+    ]
+   ],
+   "clustering": [
+    [
+     "louvain",
+     12
+    ],
+    [
+     "findclusters",
+     3
+    ],
+    [
+     "leiden",
+     2
+    ]
+   ],
+   "umap": [
+    [
+     "True",
+     11
+    ],
+    [
+     "runumap",
+     1
+    ]
+   ],
+   "dims": [
+    [
+     "30",
+     4
+    ],
+    [
+     "1:11",
+     2
+    ],
+    [
+     "1:30",
+     2
+    ]
+   ],
+   "n_hvgs": [
+    [
+     "2000",
+     6
+    ],
+    [
+     "3000",
+     2
+    ],
+    [
+     "2500",
+     1
+    ]
+   ]
+  },
+  "seurat-integrate": {
+   "method": [
+    [
+     "cca",
+     20
+    ],
+    [
+     "rpca",
+     7
+    ],
+    [
+     "reciprocal_pca",
+     3
+    ]
+   ],
+   "n_pcs": [
+    [
+     "30",
+     8
+    ],
+    [
+     "15",
+     2
+    ],
+    [
+     "50",
+     2
+    ]
+   ],
+   "reduction": [
+    [
+     "rpca",
+     5
+    ],
+    [
+     "cca",
+     3
+    ],
+    [
+     "rlsi",
+     1
+    ]
+   ],
+   "dims": [
+    [
+     "30",
+     6
+    ],
+    [
+     "1:50",
+     1
+    ],
+    [
+     "2:30",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "integratelayers",
+     4
+    ],
+    [
+     "integratedata",
+     2
+    ],
+    [
+     "findtransferanchors",
+     1
+    ]
+   ],
+   "functions": [
+    [
+     "[\"FindIntegrationAnchors\", \"IntegrateData\"]",
+     3
+    ],
+    [
+     "findintegrationanchors, integratedata",
+     2
+    ],
+    [
+     "[\"SelectIntegrationFeatures\", \"FindIntegrationAnchors\", \"Int",
+     1
+    ]
+   ],
+   "integration_method": [
+    [
+     "cca",
+     3
+    ],
+    [
+     "cca (and reciprocal pca for gse144469)",
+     1
+    ],
+    [
+     "rpca (integratelayers)",
+     1
+    ]
+   ],
+   "n_features": [
+    [
+     "2000",
+     3
+    ],
+    [
+     "3000",
+     2
+    ]
+   ],
+   "n_anchors": [
+    [
+     "2000",
+     2
+    ],
+    [
+     "10000",
+     1
+    ],
+    [
+     "3000",
+     1
+    ]
+   ],
+   "resolution": [
+    [
+     "0.2",
+     1
+    ],
+    [
+     "0.5",
+     1
+    ],
+    [
+     "0.75",
+     1
+    ]
+   ]
+  },
+  "seurat-markers": {
+   "test": [
+    [
+     "wilcoxon",
+     31
+    ],
+    [
+     "wilcox",
+     26
+    ],
+    [
+     "mast",
+     17
+    ]
+   ],
+   "min_pct": [
+    [
+     "0.25",
+     34
+    ],
+    [
+     "0.1",
+     32
+    ],
+    [
+     "0.2",
+     6
+    ]
+   ],
+   "function": [
+    [
+     "findallmarkers",
+     34
+    ],
+    [
+     "findmarkers",
+     23
+    ],
+    [
+     "findmarker",
+     3
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     49
+    ],
+    [
+     "0.01",
+     11
+    ],
+    [
+     "0.0001",
+     1
+    ]
+   ],
+   "logfc_threshold": [
+    [
+     "0.25",
+     40
+    ],
+    [
+     "0.1",
+     7
+    ],
+    [
+     "0.5",
+     5
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "0.25",
+     8
+    ],
+    [
+     "0.5",
+     6
+    ],
+    [
+     "1",
+     6
+    ]
+   ],
+   "only_pos": [
+    [
+     "True",
+     19
+    ],
+    [
+     "False",
+     2
+    ]
+   ],
+   "multiple_testing": [
+    [
+     "bonferroni",
+     16
+    ],
+    [
+     "benjamini-hochberg",
+     2
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     9
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "padj_method": [
+    [
+     "bonferroni",
+     6
+    ],
+    [
+     "benjamini-hochberg",
+     1
+    ],
+    [
+     "bh",
+     1
+    ]
+   ]
+  },
+  "seurat-modulescore": {
+   "function": [
+    [
+     "addmodulescore",
+     42
+    ],
+    [
+     "cellcyclescoring",
+     2
+    ]
+   ],
+   "signatures": [
+    [
+     "[\"CSC\", \"SPP1+IFI30+ MP\", \"CXCL13+ T cell\"]",
+     1
+    ],
+    [
+     "[\"Nadeu gene signatures\"]",
+     1
+    ],
+    [
+     "[\"Neftel_cell_states\", \"S_phase\", \"G2M_phase\"]",
+     1
+    ]
+   ],
+   "gene_sets": [
+    [
+     "[\"GO:0006954\", \"GO:0042053\"]",
+     1
+    ],
+    [
+     "[\"M11099\", \"M1386\", \"M17905+M2513\"]",
+     1
+    ],
+    [
+     "[\"MSigDB v24.1.0\", \"Hallmark pancreas beta cells (MM3909)\"]",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "mann-whitney u-test",
+     1
+    ],
+    [
+     "two-tailed wilcoxon rank sum",
+     1
+    ],
+    [
+     "wilcoxon test",
+     1
+    ]
+   ],
+   "method": [
+    [
+     "addmodulescore + curated atlas signatures",
+     1
+    ],
+    [
+     "canonical markers + addmodulescore",
+     1
+    ]
+   ],
+   "n_control_genes": [
+    [
+     "100",
+     2
+    ]
+   ],
+   "cutoff": [
+    [
+     "75th percentile",
+     2
+    ]
+   ]
+  },
+  "seurat-qc": {
+   "max_mt_pct": [
+    [
+     "10",
+     66
+    ],
+    [
+     "5",
+     40
+    ],
+    [
+     "20",
+     33
+    ]
+   ],
+   "min_genes": [
+    [
+     "200",
+     66
+    ],
+    [
+     "500",
+     38
+    ],
+    [
+     "1000",
+     11
+    ]
+   ],
+   "max_genes": [
+    [
+     "8000",
+     16
+    ],
+    [
+     "6000",
+     11
+    ],
+    [
+     "2500",
+     10
+    ]
+   ],
+   "min_cells": [
+    [
+     "3",
+     32
+    ],
+    [
+     "2",
+     2
+    ],
+    [
+     "5",
+     2
+    ]
+   ],
+   "min_features": [
+    [
+     "200",
+     13
+    ],
+    [
+     "1000",
+     5
+    ],
+    [
+     "300",
+     5
+    ]
+   ],
+   "min_umis": [
+    [
+     "1000",
+     9
+    ],
+    [
+     "500",
+     7
+    ],
+    [
+     "300",
+     2
+    ]
+   ],
+   "min_cells_per_gene": [
+    [
+     "3",
+     10
+    ],
+    [
+     "10",
+     5
+    ],
+    [
+     "5",
+     2
+    ]
+   ],
+   "min_umi": [
+    [
+     "500",
+     12
+    ],
+    [
+     "100",
+     2
+    ],
+    [
+     "300",
+     2
+    ]
+   ],
+   "max_features": [
+    [
+     "6000",
+     6
+    ],
+    [
+     "5000",
+     3
+    ],
+    [
+     "8000",
+     3
+    ]
+   ],
+   "max_ribo_pct": [
+    [
+     "25",
+     3
+    ],
+    [
+     "50",
+     3
+    ],
+    [
+     "45",
+     2
+    ]
+   ]
+  },
+  "singler-annotate": {
+   "reference": [
+    [
+     "immgen",
+     4
+    ],
+    [
+     "blueprint-encode",
+     2
+    ],
+    [
+     "blueprintencode",
+     2
+    ]
+   ],
+   "references": [
+    [
+     "[\"Blueprint\", \"ENCODE\", \"in-house MCL/healthy B bulk RNA-seq",
+     1
+    ],
+    [
+     "[\"Blueprint/ENCODE\", \"DICE\", \"HPCA\", \"Monaco Immune\"]",
+     1
+    ],
+    [
+     "[\"HumanPrimaryCellAtlasData\", \"BlueprintEncodeData\", \"Databa",
+     1
+    ]
+   ],
+   "reference_db": [
+    [
+     "cellmarker",
+     1
+    ],
+    [
+     "cellmarker 2.0",
+     1
+    ]
+   ]
+  },
+  "slingshot-trajectory": {
+   "start_cluster": [
+    [
+     "1",
+     1
+    ],
+    [
+     "hsc",
+     1
+    ],
+    [
+     "normal tissue",
+     1
+    ]
+   ],
+   "n_pcs": [
+    [
+     "2",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "dist_method": [
+    [
+     "mnn",
+     1
+    ],
+    [
+     "scaled.diag",
+     1
+    ]
+   ],
+   "end_cluster": [
+    [
+     "mols",
+     1
+    ],
+    [
+     "proneu",
+     1
+    ]
+   ],
+   "root": [
+    [
+     "immature cluster",
+     1
+    ],
+    [
+     "proliferating_trophoblast_cluster",
+     1
+    ]
+   ],
+   "extend": [
+    [
+     "n",
+     2
+    ]
+   ],
+   "thresh": [
+    [
+     "0.001",
+     1
+    ],
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "stretch": [
+    [
+     "0",
+     1
+    ],
+    [
+     "2",
+     1
+    ]
+   ]
+  },
+  "speckle-propeller": {
+   "function": [
+    [
+     "propeller",
+     6
+    ],
+    [
+     "propeller.anova",
+     1
+    ]
+   ],
+   "transform": [
+    [
+     "logit",
+     3
+    ],
+    [
+     "arcsin",
+     1
+    ],
+    [
+     "asin",
+     1
+    ]
+   ],
+   "method": [
+    [
+     "ebayes on logit-transformed proportions",
+     1
+    ],
+    [
+     "limma robust empirical bayes",
+     1
+    ],
+    [
+     "propeller",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     2
+    ]
+   ],
+   "transformation": [
+    [
+     "arcsine-square-root",
+     1
+    ],
+    [
+     "logit",
+     1
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"dataset\"]",
+     1
+    ],
+    [
+     "[\"gender\", \"age\"]",
+     1
+    ]
+   ]
+  },
+  "survival-expr": {
+   "test": [
+    [
+     "log-rank test",
+     4
+    ],
+    [
+     "log-rank",
+     2
+    ],
+    [
+     "mantel-cox log-rank",
+     1
+    ]
+   ],
+   "covariates": [
+    [
+     "[\"SPP1 macrophage signature\", \"EMT status\", \"matrix CAFs\", \"",
+     1
+    ],
+    [
+     "[\"age\", \"HIV status\", \"corticosteroid/dexamethasone treatmen",
+     1
+    ],
+    [
+     "[\"sex\", \"age (>=65 or <65)\", \"tumor purity bins\"]",
+     1
+    ]
+   ],
+   "endpoints": [
+    [
+     "[\"OS\", \"PFS\"]",
+     1
+    ],
+    [
+     "[\"PFS\", \"OS\"]",
+     1
+    ],
+    [
+     "[\"RFS\", \"OS\"]",
+     1
+    ]
+   ],
+   "stratification": [
+    [
+     "er+ and er- cohorts; study strata",
+     1
+    ],
+    [
+     "hrr mutational status",
+     1
+    ],
+    [
+     "mean znf184 expression",
+     1
+    ]
+   ],
+   "endpoint": [
+    [
+     "overall survival",
+     2
+    ],
+    [
+     "drfs",
+     1
+    ]
+   ],
+   "tests": [
+    [
+     "[\"log-rank test\", \"univariate Cox regression\"]",
+     1
+    ],
+    [
+     "[\"log-rank\", \"cox_ph\"]",
+     1
+    ],
+    [
+     "[\"log-rank\", \"coxph\"]",
+     1
+    ]
+   ],
+   "cutoff": [
+    [
+     ">2nd iqr",
+     1
+    ],
+    [
+     "median",
+     1
+    ],
+    [
+     "median (50-percentile)",
+     1
+    ]
+   ],
+   "models": [
+    [
+     "[\"Kaplan-Meier\", \"Cox proportional hazards (ZBTB16 + ETP; ZB",
+     1
+    ],
+    [
+     "[\"univariate Cox\", \"multivariate Cox\"]",
+     1
+    ]
+   ],
+   "censoring_months": [
+    [
+     "120",
+     1
+    ],
+    [
+     "60",
+     1
+    ]
+   ]
+  },
+  "sva-batch": {
+   "function": [
+    [
+     "combat",
+     6
+    ],
+    [
+     "combat_seq",
+     3
+    ],
+    [
+     "combat-seq",
+     2
+    ]
+   ],
+   "method": [
+    [
+     "combat",
+     8
+    ],
+    [
+     "combat + pca",
+     1
+    ],
+    [
+     "combat default parameters",
+     1
+    ]
+   ],
+   "batch_var": [
+    [
+     "sample_id",
+     2
+    ],
+    [
+     "study site",
+     1
+    ]
+   ],
+   "n_batches": [
+    [
+     "2",
+     2
+    ],
+    [
+     "3",
+     1
+    ]
+   ],
+   "algorithm": [
+    [
+     "combat",
+     2
+    ]
+   ],
+   "covariate": [
+    [
+     "age_group_index (0-15, 15-26, 26-40, >=40)",
+     1
+    ],
+    [
+     "sv1",
+     1
+    ]
+   ],
+   "batch_variable": [
+    [
+     "data source",
+     1
+    ],
+    [
+     "treatment cohort",
+     1
+    ]
+   ],
+   "batch": [
+    [
+     "batch number",
+     1
+    ],
+    [
+     "profiling_method",
+     1
+    ]
+   ],
+   "n_sv": [
+    [
+     "1",
+     1
+    ],
+    [
+     "2",
+     1
+    ]
+   ],
+   "transform": [
+    [
+     "log10",
+     1
+    ],
+    [
+     "log2",
+     1
+    ]
+   ]
+  },
+  "wgcna-network": {
+   "network_type": [
+    [
+     "signed",
+     11
+    ],
+    [
+     "unsigned",
+     1
+    ]
+   ],
+   "min_module_size": [
+    [
+     "30",
+     4
+    ],
+    [
+     "10",
+     2
+    ],
+    [
+     "100",
+     1
+    ]
+   ],
+   "soft_power": [
+    [
+     "14",
+     2
+    ],
+    [
+     "12",
+     1
+    ],
+    [
+     "20",
+     1
+    ]
+   ],
+   "deepSplit": [
+    [
+     "2",
+     3
+    ],
+    [
+     "4",
+     1
+    ]
+   ],
+   "cor_type": [
+    [
+     "bicor",
+     2
+    ],
+    [
+     "pearson",
+     1
+    ]
+   ],
+   "correlation": [
+    [
+     "pearson",
+     3
+    ]
+   ],
+   "merge_cut_height": [
+    [
+     "0.15",
+     1
+    ],
+    [
+     "0.25",
+     1
+    ]
+   ],
+   "zsummary_cutoff": [
+    [
+     "2",
+     1
+    ],
+    [
+     "7.5",
+     1
+    ]
+   ],
+   "r2_cutoff": [
+    [
+     "0.8",
+     2
+    ]
+   ],
+   "clustering": [
+    [
+     "hierarchical",
+     1
+    ],
+    [
+     "hierarchical clustering of tom-based dissimilarity",
+     1
+    ]
+   ]
+  },
+  "chipseeker-chromatin": {
+   "function": [
+    [
+     "annotatePeak",
+     2
+    ]
+   ],
+   "promoter_tss_kb": [
+    [
+     "-2",
+     1
+    ],
+    [
+     "3",
+     1
+    ]
+   ],
+   "tssRegion": [
+    [
+     "(-3000, 3000)",
+     2
+    ]
+   ],
+   "annotation": [
+    [
+     "Gencode M18 mouse GTF",
+     1
+    ]
+   ],
+   "annotation_db": [
+    [
+     "TxDb.Hsapiens.UCSC.hg38.knownGene",
+     1
+    ]
+   ],
+   "enhancer_tool": [
+    [
+     "plyranges join_overlap_inner (FANTOM5)",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.01",
+     1
+    ]
+   ],
+   "flank_gene_distance_kb": [
+    [
+     "5",
+     1
+    ]
+   ],
+   "plot_function": [
+    [
+     "plotAnnoPie",
+     1
+    ]
+   ],
+   "promoter_tss_range": [
+    [
+     "-/+ 3 kb",
+     1
+    ]
+   ]
+  },
+  "decontx-ambient": {
+   "action": [
+    [
+     "removed clusters with high contamination / endothelial, astrocyte, or neuron markers",
+     1
+    ]
+   ],
+   "function": [
+    [
+     "decontX",
+     1
+    ]
+   ],
+   "operation": [
+    [
+     "ambient_rna_removal",
+     1
+    ]
+   ],
+   "package": [
+    [
+     "celda",
+     1
+    ]
+   ],
+   "params": [
+    [
+     "default",
+     1
+    ]
+   ],
+   "settings": [
+    [
+     "default",
+     1
+    ]
+   ],
+   "task": [
+    [
+     "ambient RNA removal",
+     1
+    ]
+   ]
+  },
+  "omicstat-intensity-diff": {
+   "multiple_testing": [
+    [
+     "Benjamini-Hochberg",
+     10
+    ],
+    [
+     "BH FDR",
+     1
+    ],
+    [
+     "Benjamini-Hochberg FDR",
+     1
+    ]
+   ],
+   "padj_cutoff": [
+    [
+     "0.05",
+     7
+    ],
+    [
+     "0.01",
+     1
+    ],
+    [
+     "0.1",
+     1
+    ]
+   ],
+   "fdr_cutoff": [
+    [
+     "0.05",
+     5
+    ],
+    [
+     "0.1",
+     2
+    ],
+    [
+     "0.01 or 0.05",
+     1
+    ]
+   ],
+   "method": [
+    [
+     "limma-trend",
+     2
+    ],
+    [
+     "lmFit + eBayes + topTable",
+     2
+    ],
+    [
+     "empirical Bayes moderation",
+     1
+    ]
+   ],
+   "test": [
+    [
+     "two-sided",
+     2
+    ],
+    [
+     "F-test with empirical Bayes variance shrinkage",
+     1
+    ],
+    [
+     "Welch's t-test (two-sided)",
+     1
+    ]
+   ],
+   "design": [
+    [
+     "~0 + lesion_type and ~0 + morphology + lesion_type",
+     2
+    ],
+    [
+     "2x2 factorial (WT/KO x HFD/FO)",
+     1
+    ],
+    [
+     "~0 + group (sex, diet, temperature)",
+     1
+    ]
+   ],
+   "abs_log2fc_cutoff": [
+    [
+     "0.5",
+     1
+    ],
+    [
+     "0.58",
+     1
+    ],
+    [
+     "1",
+     1
+    ]
+   ],
+   "block": [
+    [
+     "participant",
+     2
+    ]
+   ],
+   "fc_cutoff": [
+    [
+     "1.1 to 1.5",
+     1
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "voom": [
+    [
+     "false",
+     2
+    ]
+   ]
+  },
+  "scdblfinder-doublets": {
+   "function": [
+    [
+     "recoverDoublets",
+     2
+    ],
+    [
+     "scDblFinder",
+     2
+    ]
+   ],
+   "approach": [
+    [
+     "cluster-based",
+     2
+    ]
+   ],
+   "expected_doublet_rate": [
+    [
+     "0.8% per 1,000 nuclei",
+     1
+    ],
+    [
+     "based on cross-species doublet fraction",
+     1
+    ]
+   ],
+   "max_doublet_score": [
+    [
+     "0.3",
+     1
+    ],
+    [
+     "0.5",
+     1
+    ]
+   ],
+   "settings": [
+    [
+     "default",
+     2
+    ]
+   ],
+   "assumed_doublet_rate": [
+    [
+     "1% per 1000 nuclei",
+     1
+    ]
+   ],
+   "atac_aggregateFeatures": [
+    [
+     "true",
+     1
+    ]
+   ],
+   "atac_dims": [
+    [
+     "50",
+     1
+    ]
+   ],
+   "atac_k": [
+    [
+     "500",
+     1
+    ]
+   ],
+   "atac_methods": [
+    [
+     "scDblFinder, AMULET",
+     1
+    ]
+   ]
+  },
+  "spatial-deconv": {
+   "mode": [
+    [
+     "full",
+     4
+    ],
+    [
+     "doublet",
+     2
+    ]
+   ],
+   "doublet_mode": [
+    [
+     "doublet",
+     2
+    ],
+    [
+     "full",
+     2
+    ]
+   ],
+   "function": [
+    [
+     "run.RCTD",
+     1
+    ],
+    [
+     "runRctd",
+     1
+    ]
+   ],
+   "adjacent_spots": [
+    [
+     "6",
+     1
+    ]
+   ],
+   "doublets_removed_from_ref": [
+    [
+     "true",
+     1
+    ]
+   ],
+   "max_multi_types": [
+    [
+     "5",
+     1
+    ]
+   ],
+   "method": [
+    [
+     "RCTD",
+     1
+    ]
+   ],
+   "min_cells_per_type": [
+    [
+     "1",
+     1
+    ]
+   ],
+   "min_ref_counts": [
+    [
+     "5000",
+     1
+    ]
+   ],
+   "min_rna_counts": [
+    [
+     "100",
+     1
+    ]
+   ]
+  }
+ }
+}

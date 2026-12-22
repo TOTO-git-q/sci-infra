@@ -1,0 +1,100 @@
+{
+  "schema": "omicstat.module.v1",
+  "name": "chipseeker-chromatin",
+  "lane": "R",
+  "domain": "epigenomics",
+  "entry": "scripts/run_chipseeker_chromatin.R",
+  "version": "0.1.0",
+  "qc_prefix": "CSC",
+  "primary_package": "ChIPseeker",
+  "engine_packages": [
+    "ChIPseeker",
+    "GenomicRanges",
+    "GenomeInfoDb",
+    "TxDb.Hsapiens.UCSC.hg38.knownGene",
+    "TxDb.Mmusculus.UCSC.mm10.knownGene"
+  ],
+  "refdata": [],
+  "handoff": {
+    "inputs": [],
+    "outputs": [
+      "peak_annotation"
+    ]
+  },
+  "figure_builders": [
+    "os_diag_xy"
+  ],
+  "anchors": "tests/anchors.json",
+  "refusals": "tests/refusals.csv",
+  "routing": {
+    "order": 92,
+    "question": "Annotate ChIP-seq or ATAC peaks with the nearest transcript or gene, genomic region and distance to TSS using ChIPseeker and a declared hg38 or mm10 genome"
+  },
+  "publication": {
+    "rule_category": "universal_hard",
+    "reporting_guidelines": [
+      "Name the declared genome, TxDb version, annotation level and TSS window"
+    ],
+    "effect_table_policy": {},
+    "artifact_aliases": {
+      "tables/peak_annotation.csv": "primary_table"
+    },
+    "artifact_expectations": [
+      "peak annotation table",
+      "TSS distance plot"
+    ],
+    "required_diagnostics": [
+      "Count peaks on unknown sequences and those lacking a nearest feature (CSC-02, CSC-03)",
+      "Review the declared genome build (CSC-04)"
+    ],
+    "narrative_points": [
+      "Describe BED start conversion and overlap handling",
+      "Report genomic regions and signed distances to the nearest TSS"
+    ],
+    "causal_language": {
+      "forbidden": [
+        "regulation inferred from proximity or enrichment inferred from annotation"
+      ],
+      "restricted_to": [
+        "descriptive nearest-feature annotation"
+      ]
+    }
+  },
+  "status": "accepted",
+  "status_notes": [
+    "owner_accepted_2026_12_20"
+  ],
+  "reference": {
+    "enabled": true,
+    "added_at": "2026-12-07",
+    "order": 59,
+    "discovery_profile": {
+      "module": "chipseeker-chromatin",
+      "epmc_query": "METHODS:\"ChIPseeker\"",
+      "meta": false,
+      "signal_regex": "(?:ChIPseeker)",
+      "profile_status": "weak",
+      "validation_rounds": 0,
+      "note": "Owner accepted execution on 2026-12-20. Search terms have no screened corpus or curated evidence yet; no scientific default is inferred."
+    }
+  },
+  "inputs": [
+    {"flag": "--peaks", "default": "required", "required": true, "source": "Explicit peak-annotation contract", "description": "BED-like peak file: chrom, 0-based start, end; tab separated, no header", "type_label": "path", "role": "input"},
+    {"flag": "--genome", "default": "required", "required": true, "source": "Explicit peak-annotation contract", "description": "Declared genome build; selects the installed UCSC knownGene TxDb", "type_label": "hg38|mm10", "role": "scientific"},
+    {"flag": "--tss-upstream", "default": 3000, "required": false, "source": "ChIPseeker 1.48.1 formals (tssRegion)", "description": "Promoter window upstream of the TSS in bp", "type_label": "int in [0, 1000000]", "role": "scientific"},
+    {"flag": "--tss-downstream", "default": 3000, "required": false, "source": "ChIPseeker 1.48.1 formals (tssRegion)", "description": "Promoter window downstream of the TSS in bp", "type_label": "int in [0, 1000000]", "role": "scientific"},
+    {"flag": "--level", "default": "transcript", "required": false, "source": "ChIPseeker 1.48.1 formals", "description": "Annotate against transcripts or genes", "type_label": "transcript|gene", "role": "scientific"},
+    {"flag": "--overlap", "default": "TSS", "required": false, "source": "ChIPseeker 1.48.1 formals", "description": "TSS: nearest TSS; all: any overlapping gene is the nearest", "type_label": "TSS|all", "role": "scientific"},
+    {"flag": "--annotate-symbols", "default": "true", "required": false, "source": "ChIPseeker 1.48.1 formals (annoDb)", "description": "Add ENTREZID, ENSEMBL, SYMBOL and GENENAME from the org.db package", "type_label": "true|false", "role": "scientific"},
+    {"flag": "--journal", "default": "nature", "required": false, "source": "Figure preset", "description": "Figure preset", "type_label": "nature|cell|science|generic", "role": "presentation"},
+    {"flag": "--study-contract", "default": "none", "required": false, "source": "Explicit peak-annotation contract", "description": "Validated study contract", "type_label": "path", "role": "input"},
+    {"flag": "--development-mode", "default": false, "required": false, "source": "Explicit peak-annotation contract", "description": "Explicit candidate run", "conditional_required": true, "type_label": "switch", "role": "execution", "required_when": ["Optional and without effect: the module runs without it; older calls that still pass it work unchanged."]},
+    {"flag": "--seed", "default": 20261207, "required": false, "source": "Explicit peak-annotation contract", "description": "Recorded in provenance; annotation is deterministic", "type_label": "int in [0, 2147483646]", "role": "execution"},
+    {"flag": "--outdir", "default": "required", "required": true, "source": "Explicit peak-annotation contract", "description": "Empty output directory", "type_label": "path", "role": "execution"},
+    {"flag": "--spec", "default": null, "required": false, "source": "Explicit peak-annotation contract", "description": "Resolved replay spec"}
+  ],
+  "limits": {
+    "max_peaks": 500000,
+    "timeout_seconds": 1800
+  }
+}

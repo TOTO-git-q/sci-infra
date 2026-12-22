@@ -1,0 +1,40 @@
+{
+  "schema": "omicstat.module_lock.v2",
+  "module": "nlme-dose",
+  "module_version": "0.1.0",
+  "code_hashes": {
+    "skills/nlme-dose/scripts/nlme_dose_core.R": "77ab946e7c2ccd35fe4498d9eb595e4cff070bb7ccae9680a1d9a450159c1719",
+    "skills/nlme-dose/scripts/run_nlme_dose.R": "4e6c6906eda86e4d63432f73b2967d0c946e32385e326b3d16d85bc7e49e329d",
+    "skills/nlme-dose/scripts/calls_registry.json": "a61bc63efd9d02f0f25d415a2b5e769f1e5e1c95491089ffeeaf563959bc200f",
+    "skills/nlme-dose/references/source-evidence/VALIDATION_STATUS.json": "0ff336871ebd9f94aee931fd86811e4ece9f690199d66e80a314339e55f09188",
+    "skills/nlme-dose/references/source-evidence/provenance.json": "504a9a33f9a2502be8ff634ec41ff0cb52fb3a566e84bc55bf62845f4b189cce",
+    "skills/nlme-dose/tests/golden_manifest.csv": "7d7533ab527a34ed8e499b22b5291cd1a3613bfd0c076a560fd21eb554f47127"
+  },
+  "doc_hashes": {
+    "skills/nlme-dose/SKILL.md": "1432379dcf264f86c488012785d3f3d924e13a4603f9612f21a4509c7165ea1b",
+    "skills/nlme-dose/references/input-contract.md": "8ecd8c47a1b27c58898886c95864548214a5345550120ea24b137e49b5f87622",
+    "skills/nlme-dose/references/parameters.md": "1d465cf3f495856c2aea574fbb2db2d66793786bd7bb26a767f16cc967ad6b24",
+    "skills/nlme-dose/references/source-evidence/SKILL.md": "1fd8fc534cfb230937aebd36b816b658d86a522c74207bfe57555a7aa562503a",
+    "skills/nlme-dose/tests/anchors.R": "29c4329a40ac1b23b78ea47ecde41dc6ebab086366a24781e310e00a0bdbe6bf",
+    "skills/nlme-dose/tests/run_development_test.R": "9ea7cd434cac9fe046211a78277cfb8b921b6bea586012a559fd3687366237ce",
+    "skills/nlme-dose/tests/run_unit_scope_test.R": "4dbff8c555d128320da8ff7390a2b0db16493495dffcde0dfa452a0154a0c5b4"
+  },
+  "shared_runtime": {
+    "lane": "R",
+    "fingerprint": "f45c6e60c6110a151631055f4a4ec47a7a4ece3f4974294e1a69313c79da02cb",
+    "files": 67
+  },
+  "image_digest": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+  "packages": {
+    "stats": "4.6.1",
+    "nlme": "3.1.170"
+  },
+  "environment": {
+    "tier": "container",
+    "r": "4.6.1",
+    "bioconductor": "3.23",
+    "platform": "x86_64-pc-linux-gnu",
+    "image": "sha256:26ca587698cfbc053db82f7a04ac9f73b5bc0154ef00a2314fb50936d4e95200",
+    "env_version": "2026.12.1"
+  }
+}

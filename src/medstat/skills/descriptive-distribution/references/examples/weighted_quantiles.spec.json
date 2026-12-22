@@ -1,0 +1,24 @@
+{
+  "spec_version": "descdist.v1",
+  "analysis": "weighted_quantiles",
+  "id": "row_key",
+  "outcome": "score",
+  "weight": "fixed_weight",
+  "quantile_grid": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "cdf_grid": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "inference": {
+    "method": "none"
+  },
+  "unit": "native score points"
+}

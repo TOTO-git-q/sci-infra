@@ -1,0 +1,7 @@
+{
+  "schema": "omicstat.r-environment.v1",
+  "env_version": "2026.12.1",
+  "r": "r-env.json",
+  "python": "py/py-env.json",
+  "note": "Compatibility index. Lane definitions are authoritative; no package or image duplication."
+}
